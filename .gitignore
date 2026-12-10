@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.venv/
+__pycache__/
+
+# Agregados y crudos de las fuentes: no se suben (los crudos traen el código de tarjeta y el saldo)
+datos-locales/
+*.zip
+*.parquet

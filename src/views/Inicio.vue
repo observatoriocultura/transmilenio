@@ -1,0 +1,28 @@
+<script setup>
+import { RouterLink } from 'vue-router'
+</script>
+
+<template>
+  <h1>Datos del Convenio TransMilenio</h1>
+  <p class="entradilla">
+    Productos de datos del Convenio Interadministrativo 625 de 2026 entre la Secretaría Distrital de Cultura,
+    Recreación y Deporte (SCRD), TRANSMILENIO S. A. e IDIPRON. El convenio estudia el comportamiento, la cultura y
+    las percepciones de las personas usuarias del sistema.
+  </p>
+
+  <div class="rejilla rejilla--2" style="margin-top: 1.5rem">
+    <RouterLink to="/validaciones" class="tarjeta enlace-tarjeta">
+      <h2>Validaciones por estación</h2>
+      <p class="nota">
+        Validaciones diarias, perfil por hora y tipo de tarjeta en cada estación del componente troncal, a partir de
+        los datos abiertos de TransMilenio.
+      </p>
+    </RouterLink>
+  </div>
+</template>
+
+<style scoped>
+.enlace-tarjeta { text-decoration: none; color: inherit; display: block; }
+.enlace-tarjeta:hover { border-color: var(--acento); }
+.enlace-tarjeta h2 { color: var(--acento); }
+</style>

@@ -1,0 +1,24 @@
+{
+  "fuente": "https://validaciones.datosabiertos.transmilenio.gov.co/",
+  "componente": "troncal",
+  "desde": "2026-07-01",
+  "hasta": "2026-11-30",
+  "dias_incluidos": 150,
+  "dias_faltantes": [
+    "2026-07-11",
+    "2026-07-30",
+    "2026-07-31"
+  ],
+  "festivos": [
+    "2026-07-13",
+    "2026-07-20",
+    "2026-08-07",
+    "2026-08-17",
+    "2026-10-12",
+    "2026-11-02",
+    "2026-11-16"
+  ],
+  "estaciones": 156,
+  "validaciones_total": 225827906,
+  "generado": "2026-12-10T17:15Z"
+}

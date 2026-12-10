@@ -1,0 +1,1081 @@
+estacion_cod,perfil,validaciones,porcentaje
+02000,Adulto,3937952,44.69
+02000,Anónima,3443573,39.08
+02000,Adulto Mayor,680921,7.73
+02000,Adulto PV,245317,2.78
+02000,Apoyo Ciudadano,230048,2.61
+02000,Apoyo Ciudadano Reexpedición,174097,1.98
+02000,Discapacidad,99001,1.12
+02001,Adulto,522983,47.28
+02001,Anónima,408584,36.94
+02001,Adulto Mayor,87591,7.92
+02001,Adulto PV,37336,3.38
+02001,Apoyo Ciudadano,21882,1.98
+02001,Apoyo Ciudadano Reexpedición,18224,1.65
+02001,Discapacidad,9462,0.86
+02101,Adulto,1624328,50.79
+02101,Anónima,991344,31.0
+02101,Adulto Mayor,277267,8.67
+02101,Adulto PV,137130,4.29
+02101,Apoyo Ciudadano,74895,2.34
+02101,Apoyo Ciudadano Reexpedición,60275,1.88
+02101,Discapacidad,32870,1.03
+02102,Adulto,238295,49.93
+02102,Anónima,142684,29.9
+02102,Adulto Mayor,51862,10.87
+02102,Adulto PV,17220,3.61
+02102,Apoyo Ciudadano,12259,2.57
+02102,Apoyo Ciudadano Reexpedición,9151,1.92
+02102,Discapacidad,5748,1.2
+02103,Adulto,704563,50.79
+02103,Anónima,409157,29.5
+02103,Adulto Mayor,145251,10.47
+02103,Adulto PV,70492,5.08
+02103,Apoyo Ciudadano,26876,1.94
+02103,Apoyo Ciudadano Reexpedición,20411,1.47
+02103,Discapacidad,10366,0.75
+02104,Adulto,395999,46.93
+02104,Anónima,285337,33.82
+02104,Adulto Mayor,88412,10.48
+02104,Adulto PV,36156,4.29
+02104,Apoyo Ciudadano,18206,2.16
+02104,Apoyo Ciudadano Reexpedición,12612,1.49
+02104,Discapacidad,7012,0.83
+02105,Adulto,622230,48.71
+02105,Anónima,381492,29.86
+02105,Adulto Mayor,149476,11.7
+02105,Adulto PV,55044,4.31
+02105,Apoyo Ciudadano,32932,2.58
+02105,Apoyo Ciudadano Reexpedición,23653,1.85
+02105,Discapacidad,12570,0.98
+02200,Adulto,1329376,50.39
+02200,Anónima,773627,29.32
+02200,Adulto Mayor,260713,9.88
+02200,Adulto PV,108383,4.11
+02200,Apoyo Ciudadano,79906,3.03
+02200,Apoyo Ciudadano Reexpedición,59083,2.24
+02200,Discapacidad,27216,1.03
+02201,Adulto,527994,45.34
+02201,Anónima,423118,36.33
+02201,Adulto Mayor,103388,8.88
+02201,Adulto PV,37420,3.21
+02201,Apoyo Ciudadano,33973,2.92
+02201,Apoyo Ciudadano Reexpedición,25990,2.23
+02201,Discapacidad,12628,1.08
+02202,Adulto,1149982,50.15
+02202,Anónima,680467,29.67
+02202,Adulto Mayor,221300,9.65
+02202,Apoyo Ciudadano,78274,3.41
+02202,Adulto PV,75295,3.28
+02202,Apoyo Ciudadano Reexpedición,61403,2.68
+02202,Discapacidad,26517,1.16
+02204,Adulto,841072,51.28
+02204,Anónima,472896,28.83
+02204,Adulto Mayor,144618,8.82
+02204,Apoyo Ciudadano,62461,3.81
+02204,Adulto PV,52992,3.23
+02204,Apoyo Ciudadano Reexpedición,46371,2.83
+02204,Discapacidad,19610,1.2
+02205,Adulto,698514,48.97
+02205,Anónima,447754,31.39
+02205,Adulto Mayor,132205,9.27
+02205,Apoyo Ciudadano,49484,3.47
+02205,Adulto PV,43410,3.04
+02205,Apoyo Ciudadano Reexpedición,37696,2.64
+02205,Discapacidad,17237,1.21
+02300,Adulto,2347852,50.55
+02300,Anónima,1402454,30.2
+02300,Adulto Mayor,407595,8.78
+02300,Adulto PV,164835,3.55
+02300,Apoyo Ciudadano,148543,3.2
+02300,Apoyo Ciudadano Reexpedición,108124,2.33
+02300,Discapacidad,65082,1.4
+02302,Adulto,839823,52.06
+02302,Anónima,491643,30.48
+02302,Adulto Mayor,106140,6.58
+02302,Adulto PV,61327,3.8
+02302,Apoyo Ciudadano,54074,3.35
+02302,Apoyo Ciudadano Reexpedición,40098,2.49
+02302,Discapacidad,20023,1.24
+02303,Adulto,785741,50.04
+02303,Anónima,497053,31.65
+02303,Adulto Mayor,134569,8.57
+02303,Adulto PV,54920,3.5
+02303,Apoyo Ciudadano,46606,2.97
+02303,Apoyo Ciudadano Reexpedición,33763,2.15
+02303,Discapacidad,17631,1.12
+02304,Adulto,1111274,49.61
+02304,Anónima,757540,33.82
+02304,Adulto Mayor,152112,6.79
+02304,Adulto PV,74192,3.31
+02304,Apoyo Ciudadano,69598,3.11
+02304,Apoyo Ciudadano Reexpedición,49131,2.19
+02304,Discapacidad,26242,1.17
+02305,Adulto,2659,72.65
+02305,Adulto PV,396,10.82
+02305,Anónima,362,9.89
+02305,Apoyo Ciudadano Reexpedición,77,2.1
+02305,Adulto Mayor,70,1.91
+02305,Discapacidad,60,1.64
+02305,Apoyo Ciudadano,36,0.98
+02502,Adulto,792912,45.9
+02502,Anónima,701197,40.59
+02502,Adulto Mayor,115057,6.66
+02502,Adulto PV,54200,3.14
+02502,Apoyo Ciudadano,30639,1.77
+02502,Apoyo Ciudadano Reexpedición,21367,1.24
+02502,Discapacidad,12152,0.7
+03000,Adulto,3785477,53.92
+03000,Anónima,1852083,26.38
+03000,Adulto Mayor,614319,8.75
+03000,Apoyo Ciudadano,259363,3.69
+03000,Adulto PV,239924,3.42
+03000,Apoyo Ciudadano Reexpedición,167470,2.39
+03000,Discapacidad,102001,1.45
+03001,Adulto,541285,55.09
+03001,Anónima,258278,26.29
+03001,Adulto Mayor,87664,8.92
+03001,Adulto PV,42156,4.29
+03001,Apoyo Ciudadano,26868,2.73
+03001,Apoyo Ciudadano Reexpedición,15719,1.6
+03001,Discapacidad,10551,1.07
+03002,Adulto,826437,50.83
+03002,Anónima,475603,29.25
+03002,Adulto Mayor,146448,9.01
+03002,Adulto PV,62857,3.87
+03002,Apoyo Ciudadano,55467,3.41
+03002,Apoyo Ciudadano Reexpedición,35836,2.2
+03002,Discapacidad,23319,1.43
+03003,Adulto,164758,52.1
+03003,Anónima,84755,26.8
+03003,Adulto Mayor,30325,9.59
+03003,Adulto PV,14600,4.62
+03003,Apoyo Ciudadano,11072,3.5
+03003,Apoyo Ciudadano Reexpedición,7124,2.25
+03003,Discapacidad,3592,1.14
+03004,Adulto,47051,48.22
+03004,Anónima,33782,34.62
+03004,Adulto Mayor,7835,8.03
+03004,Adulto PV,3193,3.27
+03004,Apoyo Ciudadano,2866,2.94
+03004,Apoyo Ciudadano Reexpedición,1757,1.8
+03004,Discapacidad,1099,1.13
+03005,Adulto,458302,52.76
+03005,Anónima,225880,26.0
+03005,Adulto Mayor,78480,9.03
+03005,Apoyo Ciudadano,34962,4.02
+03005,Adulto PV,34580,3.98
+03005,Apoyo Ciudadano Reexpedición,26115,3.01
+03005,Discapacidad,10416,1.2
+03006,Adulto,769978,55.06
+03006,Anónima,317622,22.71
+03006,Adulto Mayor,151345,10.82
+03006,Adulto PV,55792,3.99
+03006,Apoyo Ciudadano,50552,3.61
+03006,Apoyo Ciudadano Reexpedición,36090,2.58
+03006,Discapacidad,17032,1.22
+03007,Adulto,113535,46.38
+03007,Anónima,80188,32.76
+03007,Adulto Mayor,27397,11.19
+03007,Apoyo Ciudadano,7846,3.21
+03007,Adulto PV,7575,3.09
+03007,Apoyo Ciudadano Reexpedición,5949,2.43
+03007,Discapacidad,2313,0.94
+03009,Adulto,499241,52.65
+03009,Anónima,246338,25.98
+03009,Adulto Mayor,97962,10.33
+03009,Adulto PV,35821,3.78
+03009,Apoyo Ciudadano,31044,3.27
+03009,Apoyo Ciudadano Reexpedición,23333,2.46
+03009,Discapacidad,14562,1.54
+03010,Adulto,413597,51.35
+03010,Anónima,225294,27.97
+03010,Adulto Mayor,76737,9.53
+03010,Apoyo Ciudadano,28696,3.56
+03010,Adulto PV,28404,3.53
+03010,Apoyo Ciudadano Reexpedición,20672,2.57
+03010,Discapacidad,12106,1.5
+03011,Adulto,474285,56.16
+03011,Anónima,189963,22.49
+03011,Adulto Mayor,84664,10.02
+03011,Adulto PV,34031,4.03
+03011,Apoyo Ciudadano,28687,3.4
+03011,Apoyo Ciudadano Reexpedición,20986,2.48
+03011,Discapacidad,11935,1.41
+03012,Adulto,532804,52.6
+03012,Anónima,276144,27.26
+03012,Adulto Mayor,89012,8.79
+03012,Adulto PV,37931,3.74
+03012,Apoyo Ciudadano,35952,3.55
+03012,Apoyo Ciudadano Reexpedición,24204,2.39
+03012,Discapacidad,16854,1.66
+03013,Adulto,267693,49.42
+03013,Anónima,171359,31.63
+03013,Adulto Mayor,45633,8.42
+03013,Adulto PV,18868,3.48
+03013,Apoyo Ciudadano,17974,3.32
+03013,Apoyo Ciudadano Reexpedición,13346,2.46
+03013,Discapacidad,6817,1.26
+03014,Adulto,80254,52.93
+03014,Anónima,37415,24.68
+03014,Adulto Mayor,15256,10.06
+03014,Adulto PV,6079,4.01
+03014,Apoyo Ciudadano,6025,3.97
+03014,Apoyo Ciudadano Reexpedición,4473,2.95
+03014,Discapacidad,2122,1.4
+04000,Adulto,3209020,48.53
+04000,Anónima,2220062,33.58
+04000,Adulto Mayor,692770,10.48
+04000,Adulto PV,160853,2.43
+04000,Apoyo Ciudadano,149848,2.27
+04000,Apoyo Ciudadano Reexpedición,96289,1.46
+04000,Discapacidad,83311,1.26
+04001,Adulto,255890,54.37
+04001,Anónima,130803,27.79
+04001,Adulto Mayor,43389,9.22
+04001,Adulto PV,14630,3.11
+04001,Apoyo Ciudadano,11222,2.38
+04001,Apoyo Ciudadano Reexpedición,8313,1.77
+04001,Discapacidad,6387,1.36
+04002,Adulto,373384,47.61
+04002,Anónima,245947,31.36
+04002,Adulto Mayor,96326,12.28
+04002,Adulto PV,23425,2.99
+04002,Apoyo Ciudadano,21091,2.69
+04002,Apoyo Ciudadano Reexpedición,13467,1.72
+04002,Discapacidad,10553,1.35
+04003,Adulto,650998,61.52
+04003,Anónima,171125,16.17
+04003,Adulto Mayor,107636,10.17
+04003,Apoyo Ciudadano,41793,3.95
+04003,Adulto PV,40070,3.79
+04003,Apoyo Ciudadano Reexpedición,32309,3.05
+04003,Discapacidad,14308,1.35
+04004,Adulto,251467,46.23
+04004,Anónima,181110,33.29
+04004,Adulto Mayor,63428,11.66
+04004,Adulto PV,15824,2.91
+04004,Apoyo Ciudadano,13717,2.52
+04004,Apoyo Ciudadano Reexpedición,9961,1.83
+04004,Discapacidad,8488,1.56
+04100,Adulto,403381,55.68
+04100,Anónima,154051,21.26
+04100,Adulto Mayor,81486,11.25
+04100,Apoyo Ciudadano,27910,3.85
+04100,Adulto PV,26399,3.64
+04100,Apoyo Ciudadano Reexpedición,18948,2.62
+04100,Discapacidad,12307,1.7
+04101,Adulto,440586,52.76
+04101,Anónima,246051,29.47
+04101,Adulto Mayor,69738,8.35
+04101,Adulto PV,28886,3.46
+04101,Apoyo Ciudadano,24050,2.88
+04101,Apoyo Ciudadano Reexpedición,16041,1.92
+04101,Discapacidad,9706,1.16
+04102,Adulto,644510,51.32
+04102,Anónima,389276,31.0
+04102,Adulto Mayor,116197,9.25
+04102,Adulto PV,42058,3.35
+04102,Apoyo Ciudadano,28473,2.27
+04102,Apoyo Ciudadano Reexpedición,22632,1.8
+04102,Discapacidad,12678,1.01
+04103,Adulto,164169,46.16
+04103,Anónima,117116,32.93
+04103,Adulto Mayor,38438,10.81
+04103,Apoyo Ciudadano,11719,3.3
+04103,Adulto PV,9488,2.67
+04103,Apoyo Ciudadano Reexpedición,8900,2.5
+04103,Discapacidad,5815,1.64
+04104,Adulto,624468,53.16
+04104,Anónima,322670,27.47
+04104,Adulto Mayor,108814,9.26
+04104,Apoyo Ciudadano,37401,3.18
+04104,Adulto PV,33940,2.89
+04104,Apoyo Ciudadano Reexpedición,30401,2.59
+04104,Discapacidad,16968,1.44
+04105,Adulto,214325,50.13
+04105,Anónima,124489,29.12
+04105,Adulto Mayor,47723,11.16
+04105,Apoyo Ciudadano,13515,3.16
+04105,Adulto PV,11282,2.64
+04105,Apoyo Ciudadano Reexpedición,9526,2.23
+04105,Discapacidad,6655,1.56
+04106,Adulto,160459,46.33
+04106,Anónima,117156,33.83
+04106,Adulto Mayor,37131,10.72
+04106,Apoyo Ciudadano,10538,3.04
+04106,Adulto PV,8625,2.49
+04106,Apoyo Ciudadano Reexpedición,7982,2.3
+04106,Discapacidad,4457,1.29
+04107,Adulto,63468,46.44
+04107,Anónima,50591,37.02
+04107,Adulto Mayor,10713,7.84
+04107,Apoyo Ciudadano,4003,2.93
+04107,Adulto PV,3490,2.55
+04107,Apoyo Ciudadano Reexpedición,3280,2.4
+04107,Discapacidad,1122,0.82
+04108,Adulto,481921,49.02
+04108,Anónima,308736,31.4
+04108,Adulto Mayor,95739,9.74
+04108,Adulto PV,30727,3.13
+04108,Apoyo Ciudadano,30547,3.11
+04108,Apoyo Ciudadano Reexpedición,20657,2.1
+04108,Discapacidad,14813,1.51
+05000,Adulto,4272777,49.75
+05000,Anónima,2677882,31.18
+05000,Adulto Mayor,515580,6.0
+05000,Apoyo Ciudadano,453461,5.28
+05000,Apoyo Ciudadano Reexpedición,295638,3.44
+05000,Adulto PV,192446,2.24
+05000,Discapacidad,180546,2.1
+05000,Estudiantil,2,0.0
+05001,Anónima,193588,42.08
+05001,Adulto,191042,41.53
+05001,Adulto Mayor,23494,5.11
+05001,Apoyo Ciudadano,19477,4.23
+05001,Apoyo Ciudadano Reexpedición,15077,3.28
+05001,Adulto PV,9422,2.05
+05001,Discapacidad,7946,1.73
+05002,Adulto,1146651,50.96
+05002,Anónima,692681,30.78
+05002,Adulto Mayor,138664,6.16
+05002,Apoyo Ciudadano,98917,4.4
+05002,Apoyo Ciudadano Reexpedición,71389,3.17
+05002,Adulto PV,63628,2.83
+05002,Discapacidad,38278,1.7
+05005,Adulto,495105,56.38
+05005,Anónima,228867,26.06
+05005,Adulto Mayor,64758,7.37
+05005,Adulto PV,35352,4.03
+05005,Apoyo Ciudadano,23905,2.72
+05005,Apoyo Ciudadano Reexpedición,17735,2.02
+05005,Discapacidad,12451,1.42
+05100,Adulto,2203948,51.36
+05100,Anónima,1284256,29.93
+05100,Adulto Mayor,427437,9.96
+05100,Apoyo Ciudadano,115210,2.68
+05100,Adulto PV,114880,2.68
+05100,Apoyo Ciudadano Reexpedición,74705,1.74
+05100,Discapacidad,70886,1.65
+05101,Adulto,117803,48.95
+05101,Anónima,74100,30.79
+05101,Adulto Mayor,30586,12.71
+05101,Adulto PV,7080,2.94
+05101,Apoyo Ciudadano,4392,1.82
+05101,Apoyo Ciudadano Reexpedición,3466,1.44
+05101,Discapacidad,3255,1.35
+05102,Adulto,391672,53.71
+05102,Anónima,192211,26.36
+05102,Adulto Mayor,72711,9.97
+05102,Adulto PV,22124,3.03
+05102,Apoyo Ciudadano,20976,2.88
+05102,Apoyo Ciudadano Reexpedición,16239,2.23
+05102,Discapacidad,13270,1.82
+05103,Adulto,393003,47.34
+05103,Anónima,285651,34.41
+05103,Adulto Mayor,74121,8.93
+05103,Adulto PV,23471,2.83
+05103,Apoyo Ciudadano,23095,2.78
+05103,Apoyo Ciudadano Reexpedición,18574,2.24
+05103,Discapacidad,12260,1.48
+05105,Adulto,951271,47.5
+05105,Anónima,672405,33.58
+05105,Adulto Mayor,165231,8.25
+05105,Apoyo Ciudadano,73496,3.67
+05105,Apoyo Ciudadano Reexpedición,53017,2.65
+05105,Adulto PV,48405,2.42
+05105,Discapacidad,38765,1.94
+05107,Adulto,493764,49.18
+05107,Anónima,340917,33.95
+05107,Adulto Mayor,62468,6.22
+05107,Apoyo Ciudadano,37499,3.73
+05107,Apoyo Ciudadano Reexpedición,27753,2.76
+05107,Adulto PV,27316,2.72
+05107,Discapacidad,14360,1.43
+06000,Adulto,3687475,62.37
+06000,Anónima,1133025,19.16
+06000,Adulto Mayor,458869,7.76
+06000,Apoyo Ciudadano,211743,3.58
+06000,Adulto PV,180935,3.06
+06000,Apoyo Ciudadano Reexpedición,155546,2.63
+06000,Discapacidad,84621,1.43
+06001,Adulto,469533,57.06
+06001,Anónima,208907,25.39
+06001,Adulto Mayor,62790,7.63
+06001,Adulto PV,28764,3.5
+06001,Apoyo Ciudadano,24113,2.93
+06001,Apoyo Ciudadano Reexpedición,19818,2.41
+06001,Discapacidad,8932,1.09
+06002,Adulto,510552,53.63
+06002,Anónima,275238,28.91
+06002,Adulto Mayor,76329,8.02
+06002,Adulto PV,30641,3.22
+06002,Apoyo Ciudadano,26820,2.82
+06002,Apoyo Ciudadano Reexpedición,21763,2.29
+06002,Discapacidad,10645,1.12
+06100,Adulto,553411,56.8
+06100,Anónima,242845,24.92
+06100,Adulto Mayor,80811,8.29
+06100,Adulto PV,34147,3.5
+06100,Apoyo Ciudadano,28973,2.97
+06100,Apoyo Ciudadano Reexpedición,23366,2.4
+06100,Discapacidad,10811,1.11
+06101,Adulto,749007,52.0
+06101,Anónima,443924,30.82
+06101,Adulto Mayor,109908,7.63
+06101,Adulto PV,44376,3.08
+06101,Apoyo Ciudadano,40150,2.79
+06101,Apoyo Ciudadano Reexpedición,33391,2.32
+06101,Discapacidad,19558,1.36
+06102,Adulto,543639,52.28
+06102,Anónima,286487,27.55
+06102,Adulto Mayor,106589,10.25
+06102,Apoyo Ciudadano,31451,3.02
+06102,Adulto PV,31082,2.99
+06102,Apoyo Ciudadano Reexpedición,23633,2.27
+06102,Discapacidad,16934,1.63
+06103,Adulto,556828,54.7
+06103,Anónima,282919,27.79
+06103,Adulto Mayor,78261,7.69
+06103,Adulto PV,33563,3.3
+06103,Apoyo Ciudadano,28745,2.82
+06103,Apoyo Ciudadano Reexpedición,23878,2.35
+06103,Discapacidad,13793,1.35
+06104,Adulto,330284,54.26
+06104,Anónima,185359,30.45
+06104,Adulto Mayor,36874,6.06
+06104,Adulto PV,21115,3.47
+06104,Apoyo Ciudadano,16026,2.63
+06104,Apoyo Ciudadano Reexpedición,12699,2.09
+06104,Discapacidad,6379,1.05
+06105,Adulto,187393,49.79
+06105,Anónima,120055,31.9
+06105,Adulto Mayor,32870,8.73
+06105,Adulto PV,12322,3.27
+06105,Apoyo Ciudadano,11539,3.07
+06105,Apoyo Ciudadano Reexpedición,8820,2.34
+06105,Discapacidad,3347,0.89
+06106,Adulto,403928,50.66
+06106,Anónima,255406,32.03
+06106,Adulto Mayor,61710,7.74
+06106,Adulto PV,26784,3.36
+06106,Apoyo Ciudadano,22522,2.82
+06106,Apoyo Ciudadano Reexpedición,17576,2.2
+06106,Discapacidad,9373,1.18
+06107,Adulto,404151,52.87
+06107,Anónima,218996,28.65
+06107,Adulto Mayor,66388,8.69
+06107,Adulto PV,26932,3.52
+06107,Apoyo Ciudadano,20949,2.74
+06107,Apoyo Ciudadano Reexpedición,16951,2.22
+06107,Discapacidad,10023,1.31
+06108,Adulto,142127,52.16
+06108,Anónima,67317,24.7
+06108,Adulto Mayor,31420,11.53
+06108,Apoyo Ciudadano,8646,3.17
+06108,Adulto PV,8484,3.11
+06108,Apoyo Ciudadano Reexpedición,8484,3.11
+06108,Discapacidad,6016,2.21
+06109,Adulto,312967,51.27
+06109,Anónima,158054,25.89
+06109,Adulto Mayor,58234,9.54
+06109,Apoyo Ciudadano,27932,4.58
+06109,Apoyo Ciudadano Reexpedición,22850,3.74
+06109,Adulto PV,17488,2.86
+06109,Discapacidad,12926,2.12
+06111,Adulto,803919,52.96
+06111,Anónima,470016,30.96
+06111,Adulto Mayor,87696,5.78
+06111,Adulto PV,64796,4.27
+06111,Apoyo Ciudadano,41324,2.72
+06111,Apoyo Ciudadano Reexpedición,33644,2.22
+06111,Discapacidad,16582,1.09
+06113,Adulto,1838,47.52
+06113,Anónima,1723,44.54
+06113,Adulto PV,198,5.12
+06113,Adulto Mayor,75,1.94
+06113,Apoyo Ciudadano,18,0.47
+06113,Apoyo Ciudadano Reexpedición,12,0.31
+06113,Discapacidad,4,0.1
+07000,Adulto,3666752,54.24
+07000,Anónima,1620506,23.97
+07000,Adulto Mayor,519070,7.68
+07000,Apoyo Ciudadano,376191,5.56
+07000,Apoyo Ciudadano Reexpedición,267861,3.96
+07000,Adulto PV,174286,2.58
+07000,Discapacidad,136061,2.01
+07001,Adulto,543353,50.94
+07001,Anónima,339347,31.81
+07001,Adulto Mayor,71890,6.74
+07001,Apoyo Ciudadano,35912,3.37
+07001,Adulto PV,33547,3.14
+07001,Apoyo Ciudadano Reexpedición,28112,2.64
+07001,Discapacidad,14534,1.36
+07002,Adulto,587076,50.85
+07002,Anónima,366034,31.7
+07002,Adulto Mayor,93190,8.07
+07002,Adulto PV,41373,3.58
+07002,Apoyo Ciudadano,32668,2.83
+07002,Apoyo Ciudadano Reexpedición,20516,1.78
+07002,Discapacidad,13780,1.19
+07003,Adulto,239761,48.29
+07003,Anónima,168633,33.96
+07003,Adulto Mayor,38149,7.68
+07003,Apoyo Ciudadano,16964,3.42
+07003,Adulto PV,13564,2.73
+07003,Apoyo Ciudadano Reexpedición,11868,2.39
+07003,Discapacidad,7607,1.53
+07004,Adulto,554954,48.91
+07004,Anónima,364917,32.16
+07004,Adulto Mayor,92757,8.18
+07004,Apoyo Ciudadano,43762,3.86
+07004,Adulto PV,30348,2.67
+07004,Apoyo Ciudadano Reexpedición,29898,2.64
+07004,Discapacidad,18002,1.59
+07005,Adulto,458777,47.78
+07005,Anónima,301923,31.44
+07005,Adulto Mayor,95314,9.93
+07005,Apoyo Ciudadano,37298,3.88
+07005,Apoyo Ciudadano Reexpedición,28426,2.96
+07005,Adulto PV,24110,2.51
+07005,Discapacidad,14384,1.5
+07006,Adulto,562474,59.62
+07006,Anónima,167121,17.71
+07006,Adulto Mayor,93560,9.92
+07006,Apoyo Ciudadano,41046,4.35
+07006,Apoyo Ciudadano Reexpedición,31634,3.35
+07006,Adulto PV,30334,3.22
+07006,Discapacidad,17306,1.83
+07007,Adulto,539157,50.49
+07007,Anónima,333525,31.23
+07007,Adulto Mayor,98585,9.23
+07007,Apoyo Ciudadano,30213,2.83
+07007,Adulto PV,29795,2.79
+07007,Apoyo Ciudadano Reexpedición,20893,1.96
+07007,Discapacidad,15772,1.48
+07008,Adulto,308549,48.29
+07008,Anónima,206519,32.32
+07008,Adulto Mayor,62381,9.76
+07008,Apoyo Ciudadano,20073,3.14
+07008,Adulto PV,17299,2.71
+07008,Apoyo Ciudadano Reexpedición,13920,2.18
+07008,Discapacidad,10234,1.6
+07010,Adulto,698334,50.59
+07010,Anónima,424736,30.77
+07010,Apoyo Ciudadano,77929,5.65
+07010,Adulto Mayor,66605,4.82
+07010,Apoyo Ciudadano Reexpedición,54455,3.94
+07010,Adulto PV,37045,2.68
+07010,Discapacidad,21323,1.54
+07101,Adulto,444701,62.56
+07101,Anónima,108499,15.26
+07101,Adulto Mayor,45277,6.37
+07101,Apoyo Ciudadano,39064,5.5
+07101,Apoyo Ciudadano Reexpedición,32778,4.61
+07101,Adulto PV,30625,4.31
+07101,Discapacidad,9863,1.39
+07102,Adulto,458453,55.91
+07102,Anónima,198492,24.21
+07102,Adulto Mayor,60568,7.39
+07102,Apoyo Ciudadano,35425,4.32
+07102,Adulto PV,27994,3.41
+07102,Apoyo Ciudadano Reexpedición,27715,3.38
+07102,Discapacidad,11306,1.38
+07103,Adulto,803466,49.86
+07103,Anónima,492512,30.56
+07103,Adulto Mayor,134111,8.32
+07103,Apoyo Ciudadano,62206,3.86
+07103,Apoyo Ciudadano Reexpedición,47249,2.93
+07103,Adulto PV,45135,2.8
+07103,Discapacidad,26855,1.67
+07104,Adulto,653091,48.02
+07104,Anónima,437524,32.17
+07104,Adulto Mayor,124299,9.14
+07104,Apoyo Ciudadano,49621,3.65
+07104,Apoyo Ciudadano Reexpedición,38375,2.82
+07104,Adulto PV,35296,2.6
+07104,Discapacidad,21911,1.61
+07105,Adulto,520743,50.5
+07105,Anónima,299960,29.09
+07105,Adulto Mayor,95204,9.23
+07105,Apoyo Ciudadano,34919,3.39
+07105,Adulto PV,33846,3.28
+07105,Apoyo Ciudadano Reexpedición,28927,2.81
+07105,Discapacidad,17644,1.71
+07106,Adulto,661357,48.63
+07106,Anónima,427628,31.45
+07106,Adulto Mayor,128926,9.48
+07106,Adulto PV,45743,3.36
+07106,Apoyo Ciudadano,43690,3.21
+07106,Apoyo Ciudadano Reexpedición,32340,2.38
+07106,Discapacidad,20187,1.48
+07107,Adulto,831613,55.49
+07107,Anónima,430870,28.75
+07107,Adulto Mayor,98234,6.55
+07107,Adulto PV,63720,4.25
+07107,Apoyo Ciudadano,36621,2.44
+07107,Apoyo Ciudadano Reexpedición,23290,1.55
+07107,Discapacidad,14373,0.96
+07108,Adulto,324878,51.47
+07108,Anónima,188154,29.81
+07108,Adulto Mayor,54858,8.69
+07108,Adulto PV,25173,3.99
+07108,Apoyo Ciudadano,18160,2.88
+07108,Apoyo Ciudadano Reexpedición,12683,2.01
+07108,Discapacidad,7341,1.16
+07109,Adulto,683469,51.34
+07109,Anónima,395077,29.68
+07109,Adulto Mayor,118359,8.89
+07109,Adulto PV,43743,3.29
+07109,Apoyo Ciudadano,42272,3.18
+07109,Apoyo Ciudadano Reexpedición,29094,2.19
+07109,Discapacidad,19161,1.44
+07110,Adulto,816376,51.06
+07110,Anónima,500737,31.32
+07110,Adulto Mayor,104391,6.53
+07110,Apoyo Ciudadano,60725,3.8
+07110,Adulto PV,49327,3.09
+07110,Apoyo Ciudadano Reexpedición,46723,2.92
+07110,Discapacidad,20603,1.29
+07111,Adulto,619794,47.6
+07111,Anónima,450670,34.61
+07111,Adulto Mayor,96937,7.45
+07111,Apoyo Ciudadano,45671,3.51
+07111,Apoyo Ciudadano Reexpedición,39305,3.02
+07111,Adulto PV,34017,2.61
+07111,Discapacidad,15629,1.2
+07112,Adulto,682364,53.18
+07112,Anónima,338041,26.34
+07112,Adulto Mayor,133241,10.38
+07112,Adulto PV,48184,3.76
+07112,Apoyo Ciudadano,35724,2.78
+07112,Apoyo Ciudadano Reexpedición,27154,2.12
+07112,Discapacidad,18436,1.44
+07113,Adulto,642811,51.69
+07113,Anónima,345912,27.81
+07113,Adulto Mayor,130459,10.49
+07113,Adulto PV,41913,3.37
+07113,Apoyo Ciudadano,34841,2.8
+07113,Apoyo Ciudadano Reexpedición,26758,2.15
+07113,Discapacidad,20969,1.69
+07200,Adulto,382087,41.24
+07200,Anónima,362484,39.13
+07200,Adulto Mayor,79842,8.62
+07200,Apoyo Ciudadano,35643,3.85
+07200,Apoyo Ciudadano Reexpedición,28758,3.1
+07200,Adulto PV,21550,2.33
+07200,Discapacidad,16021,1.73
+07201,Adulto,271825,48.7
+07201,Anónima,162121,29.05
+07201,Adulto Mayor,53106,9.52
+07201,Apoyo Ciudadano,24379,4.37
+07201,Apoyo Ciudadano Reexpedición,20205,3.62
+07201,Adulto PV,16947,3.04
+07201,Discapacidad,9545,1.71
+07503,Anónima,2228958,43.61
+07503,Adulto,2214790,43.34
+07503,Adulto Mayor,316289,6.19
+07503,Adulto PV,115130,2.25
+07503,Apoyo Ciudadano,114397,2.24
+07503,Apoyo Ciudadano Reexpedición,73746,1.44
+07503,Discapacidad,47372,0.93
+07504,Adulto,1597047,47.7
+07504,Anónima,1306343,39.02
+07504,Adulto Mayor,170520,5.09
+07504,Apoyo Ciudadano,94570,2.82
+07504,Adulto PV,89312,2.67
+07504,Apoyo Ciudadano Reexpedición,57276,1.71
+07504,Discapacidad,32725,0.98
+07505,Anónima,697243,46.01
+07505,Adulto,635585,41.94
+07505,Adulto Mayor,74211,4.9
+07505,Adulto PV,38549,2.54
+07505,Apoyo Ciudadano,34309,2.26
+07505,Apoyo Ciudadano Reexpedición,21658,1.43
+07505,Discapacidad,13908,0.92
+07506,Anónima,218352,45.87
+07506,Adulto,182693,38.38
+07506,Adulto Mayor,25056,5.26
+07506,Apoyo Ciudadano,19523,4.1
+07506,Apoyo Ciudadano Reexpedición,11980,2.52
+07506,Adulto PV,10763,2.26
+07506,Discapacidad,7662,1.61
+08000,Adulto,2561626,49.17
+08000,Anónima,1270751,24.39
+08000,Apoyo Ciudadano Reexpedición,404357,7.76
+08000,Apoyo Ciudadano,390076,7.49
+08000,Adulto Mayor,370840,7.12
+08000,Discapacidad,126296,2.42
+08000,Adulto PV,85276,1.64
+08001,Adulto,144938,46.94
+08001,Anónima,82938,26.86
+08001,Adulto Mayor,24060,7.79
+08001,Apoyo Ciudadano,20999,6.8
+08001,Apoyo Ciudadano Reexpedición,19504,6.32
+08001,Discapacidad,9269,3.0
+08001,Adulto PV,7080,2.29
+08002,Adulto,151584,46.5
+08002,Anónima,80840,24.8
+08002,Adulto Mayor,32018,9.82
+08002,Apoyo Ciudadano,21930,6.73
+08002,Apoyo Ciudadano Reexpedición,19076,5.85
+08002,Discapacidad,12978,3.98
+08002,Adulto PV,7537,2.31
+08100,Adulto,40,33.61
+08100,Anónima,35,29.41
+08100,Apoyo Ciudadano,19,15.97
+08100,Apoyo Ciudadano Reexpedición,14,11.76
+08100,Adulto Mayor,7,5.88
+08100,Discapacidad,4,3.36
+09000,Adulto,3320644,52.28
+09000,Anónima,1420475,22.37
+09000,Apoyo Ciudadano,455292,7.17
+09000,Adulto Mayor,454355,7.15
+09000,Apoyo Ciudadano Reexpedición,412871,6.5
+09000,Discapacidad,151554,2.39
+09000,Adulto PV,135979,2.14
+09001,Adulto,910726,47.23
+09001,Anónima,561996,29.14
+09001,Adulto Mayor,148088,7.68
+09001,Apoyo Ciudadano,111761,5.8
+09001,Apoyo Ciudadano Reexpedición,100067,5.19
+09001,Discapacidad,50442,2.62
+09001,Adulto PV,45363,2.35
+09002,Adulto,164515,39.6
+09002,Anónima,160561,38.65
+09002,Adulto Mayor,26919,6.48
+09002,Apoyo Ciudadano,23321,5.61
+09002,Apoyo Ciudadano Reexpedición,20899,5.03
+09002,Discapacidad,10793,2.6
+09002,Adulto PV,8410,2.02
+09003,Adulto,112515,38.94
+09003,Anónima,107737,37.28
+09003,Adulto Mayor,22405,7.75
+09003,Apoyo Ciudadano,18413,6.37
+09003,Apoyo Ciudadano Reexpedición,13969,4.83
+09003,Discapacidad,7435,2.57
+09003,Adulto PV,6501,2.25
+09004,Adulto,532698,41.75
+09004,Anónima,441498,34.6
+09004,Adulto Mayor,102085,8.0
+09004,Apoyo Ciudadano,78926,6.19
+09004,Apoyo Ciudadano Reexpedición,65241,5.11
+09004,Discapacidad,27834,2.18
+09004,Adulto PV,27792,2.18
+09005,Adulto,422283,46.39
+09005,Anónima,293578,32.25
+09005,Apoyo Ciudadano,56245,6.18
+09005,Apoyo Ciudadano Reexpedición,52986,5.82
+09005,Adulto Mayor,48097,5.28
+09005,Adulto PV,19062,2.09
+09005,Discapacidad,18105,1.99
+09100,Adulto,514620,48.69
+09100,Anónima,261338,24.73
+09100,Adulto Mayor,107389,10.16
+09100,Apoyo Ciudadano,60889,5.76
+09100,Apoyo Ciudadano Reexpedición,53382,5.05
+09100,Discapacidad,29924,2.83
+09100,Adulto PV,29293,2.77
+09101,Anónima,218392,39.08
+09101,Adulto,205115,36.7
+09101,Adulto Mayor,50489,9.03
+09101,Apoyo Ciudadano,30562,5.47
+09101,Apoyo Ciudadano Reexpedición,23311,4.17
+09101,Discapacidad,17376,3.11
+09101,Adulto PV,13596,2.43
+09103,Adulto,422092,43.7
+09103,Anónima,311717,32.27
+09103,Adulto Mayor,95487,9.89
+09103,Apoyo Ciudadano,48677,5.04
+09103,Apoyo Ciudadano Reexpedición,40591,4.2
+09103,Discapacidad,24055,2.49
+09103,Adulto PV,23220,2.4
+09104,Adulto,705415,50.32
+09104,Anónima,289317,20.64
+09104,Adulto Mayor,168291,12.0
+09104,Apoyo Ciudadano,84475,6.03
+09104,Apoyo Ciudadano Reexpedición,79598,5.68
+09104,Discapacidad,43249,3.08
+09104,Adulto PV,31648,2.26
+09105,Adulto,314216,44.04
+09105,Anónima,217663,30.51
+09105,Adulto Mayor,82943,11.62
+09105,Apoyo Ciudadano,34947,4.9
+09105,Apoyo Ciudadano Reexpedición,26875,3.77
+09105,Discapacidad,21691,3.04
+09105,Adulto PV,15164,2.13
+09106,Adulto,228930,46.16
+09106,Anónima,138606,27.95
+09106,Adulto Mayor,58394,11.77
+09106,Apoyo Ciudadano,23182,4.67
+09106,Apoyo Ciudadano Reexpedición,21317,4.3
+09106,Discapacidad,12852,2.59
+09106,Adulto PV,12646,2.55
+09107,Adulto,347528,43.15
+09107,Anónima,264236,32.81
+09107,Adulto Mayor,79566,9.88
+09107,Apoyo Ciudadano,37167,4.62
+09107,Apoyo Ciudadano Reexpedición,32753,4.07
+09107,Discapacidad,25011,3.11
+09107,Adulto PV,19082,2.37
+09110,Adulto,630465,43.44
+09110,Anónima,545205,37.56
+09110,Adulto Mayor,122758,8.46
+09110,Apoyo Ciudadano,51891,3.57
+09110,Apoyo Ciudadano Reexpedición,41548,2.86
+09110,Adulto PV,33003,2.27
+09110,Discapacidad,26640,1.84
+09114,Adulto,855378,50.39
+09114,Anónima,540481,31.84
+09114,Adulto Mayor,133328,7.85
+09114,Adulto PV,62094,3.66
+09114,Apoyo Ciudadano,47762,2.81
+09114,Apoyo Ciudadano Reexpedición,36231,2.13
+09114,Discapacidad,22147,1.3
+09122,Adulto,1239603,49.9
+09122,Anónima,808037,32.52
+09122,Adulto Mayor,194774,7.84
+09122,Apoyo Ciudadano,78968,3.18
+09122,Adulto PV,72615,2.92
+09122,Apoyo Ciudadano Reexpedición,56453,2.27
+09122,Discapacidad,33926,1.37
+09123,Adulto,491871,48.85
+09123,Anónima,325807,32.36
+09123,Adulto Mayor,87496,8.69
+09123,Apoyo Ciudadano,33292,3.31
+09123,Adulto PV,29887,2.97
+09123,Apoyo Ciudadano Reexpedición,23679,2.35
+09123,Discapacidad,14793,1.47
+09125,Adulto,940598,46.0
+09125,Anónima,709830,34.72
+09125,Adulto Mayor,192415,9.41
+09125,Apoyo Ciudadano,64014,3.13
+09125,Adulto PV,60144,2.94
+09125,Apoyo Ciudadano Reexpedición,46997,2.3
+09125,Discapacidad,30621,1.5
+09126,Adulto,873920,46.53
+09126,Anónima,592843,31.56
+09126,Adulto Mayor,214223,11.41
+09126,Apoyo Ciudadano,61821,3.29
+09126,Adulto PV,53376,2.84
+09126,Apoyo Ciudadano Reexpedición,44679,2.38
+09126,Discapacidad,37413,1.99
+09127,Adulto,1231686,49.08
+09127,Anónima,779343,31.06
+09127,Adulto Mayor,217020,8.65
+09127,Apoyo Ciudadano,101343,4.04
+09127,Adulto PV,71647,2.86
+09127,Apoyo Ciudadano Reexpedición,66096,2.63
+09127,Discapacidad,42309,1.69
+09128,Adulto,561486,39.78
+09128,Anónima,560614,39.72
+09128,Adulto Mayor,121867,8.63
+09128,Apoyo Ciudadano,60877,4.31
+09128,Apoyo Ciudadano Reexpedición,54310,3.85
+09128,Discapacidad,27443,1.94
+09128,Adulto PV,24767,1.75
+09129,Adulto,161587,42.53
+09129,Anónima,128850,33.91
+09129,Adulto Mayor,48513,12.77
+09129,Apoyo Ciudadano,13500,3.55
+09129,Apoyo Ciudadano Reexpedición,11285,2.97
+09129,Adulto PV,8503,2.24
+09129,Discapacidad,7702,2.03
+09130,Adulto,990814,50.69
+09130,Anónima,627093,32.08
+09130,Adulto Mayor,153997,7.88
+09130,Adulto PV,69315,3.55
+09130,Apoyo Ciudadano,51941,2.66
+09130,Apoyo Ciudadano Reexpedición,36947,1.89
+09130,Discapacidad,24711,1.26
+09131,Adulto,366143,46.66
+09131,Anónima,249547,31.8
+09131,Adulto Mayor,88728,11.31
+09131,Apoyo Ciudadano,25083,3.2
+09131,Adulto PV,21809,2.78
+09131,Apoyo Ciudadano Reexpedición,18384,2.34
+09131,Discapacidad,14999,1.91
+10000,Adulto,2604891,48.89
+10000,Anónima,1348235,25.3
+10000,Adulto Mayor,449293,8.43
+10000,Apoyo Ciudadano,360747,6.77
+10000,Apoyo Ciudadano Reexpedición,350854,6.58
+10000,Discapacidad,135959,2.55
+10000,Adulto PV,78511,1.47
+10001,Adulto,994797,58.79
+10001,Anónima,271058,16.02
+10001,Adulto Mayor,150958,8.92
+10001,Apoyo Ciudadano,94560,5.59
+10001,Apoyo Ciudadano Reexpedición,91926,5.43
+10001,Adulto PV,47881,2.83
+10001,Discapacidad,41065,2.43
+10002,Adulto,1494539,58.76
+10002,Anónima,364279,14.32
+10002,Adulto Mayor,242512,9.54
+10002,Apoyo Ciudadano Reexpedición,164395,6.46
+10002,Apoyo Ciudadano,156044,6.14
+10002,Discapacidad,65311,2.57
+10002,Adulto PV,56205,2.21
+10003,Adulto,187850,49.52
+10003,Anónima,107290,28.28
+10003,Adulto Mayor,40316,10.63
+10003,Apoyo Ciudadano Reexpedición,13744,3.62
+10003,Apoyo Ciudadano,13432,3.54
+10003,Adulto PV,10181,2.68
+10003,Discapacidad,6561,1.73
+10004,Adulto,195454,40.9
+10004,Anónima,171235,35.83
+10004,Adulto Mayor,52905,11.07
+10004,Apoyo Ciudadano,19524,4.09
+10004,Apoyo Ciudadano Reexpedición,17230,3.61
+10004,Discapacidad,11284,2.36
+10004,Adulto PV,10275,2.15
+10005,Adulto,288683,49.37
+10005,Anónima,162728,27.83
+10005,Adulto Mayor,49241,8.42
+10005,Apoyo Ciudadano Reexpedición,27515,4.71
+10005,Apoyo Ciudadano,26398,4.51
+10005,Adulto PV,16635,2.85
+10005,Discapacidad,13504,2.31
+10006,Adulto,1321595,45.91
+10006,Anónima,989194,34.36
+10006,Adulto Mayor,235166,8.17
+10006,Apoyo Ciudadano,115786,4.02
+10006,Apoyo Ciudadano Reexpedición,100457,3.49
+10006,Adulto PV,68454,2.38
+10006,Discapacidad,47995,1.67
+10007,Adulto,726664,50.24
+10007,Anónima,396181,27.39
+10007,Adulto Mayor,147172,10.18
+10007,Apoyo Ciudadano,59608,4.12
+10007,Apoyo Ciudadano Reexpedición,50205,3.47
+10007,Adulto PV,38589,2.67
+10007,Discapacidad,27882,1.93
+10008,Adulto,375472,48.83
+10008,Anónima,229136,29.8
+10008,Adulto Mayor,69171,9.0
+10008,Apoyo Ciudadano,33384,4.34
+10008,Apoyo Ciudadano Reexpedición,27355,3.56
+10008,Adulto PV,19899,2.59
+10008,Discapacidad,14547,1.89
+10009,Adulto,1276087,57.46
+10009,Anónima,537849,24.22
+10009,Adulto Mayor,134254,6.05
+10009,Apoyo Ciudadano,93459,4.21
+10009,Adulto PV,73468,3.31
+10009,Apoyo Ciudadano Reexpedición,72463,3.26
+10009,Discapacidad,33217,1.5
+10010,Adulto,333709,45.78
+10010,Anónima,215258,29.53
+10010,Adulto Mayor,76775,10.53
+10010,Apoyo Ciudadano,32089,4.4
+10010,Apoyo Ciudadano Reexpedición,31344,4.3
+10010,Discapacidad,21619,2.97
+10010,Adulto PV,18212,2.5
+12000,Adulto,192876,53.65
+12000,Anónima,105202,29.26
+12000,Adulto Mayor,20220,5.62
+12000,Adulto PV,13642,3.79
+12000,Apoyo Ciudadano,13358,3.72
+12000,Apoyo Ciudadano Reexpedición,9201,2.56
+12000,Discapacidad,5006,1.39
+12001,Adulto,304431,58.44
+12001,Anónima,113460,21.78
+12001,Adulto Mayor,36222,6.95
+12001,Apoyo Ciudadano,22673,4.35
+12001,Adulto PV,18382,3.53
+12001,Apoyo Ciudadano Reexpedición,17059,3.27
+12001,Discapacidad,8662,1.66
+12002,Adulto,247267,55.08
+12002,Anónima,120278,26.79
+12002,Adulto Mayor,28417,6.33
+12002,Apoyo Ciudadano,17912,3.99
+12002,Adulto PV,12635,2.81
+12002,Apoyo Ciudadano Reexpedición,12426,2.77
+12002,Discapacidad,10026,2.23
+12003,Adulto,293059,46.59
+12003,Anónima,222822,35.43
+12003,Adulto Mayor,52611,8.36
+12003,Apoyo Ciudadano,21057,3.35
+12003,Apoyo Ciudadano Reexpedición,15348,2.44
+12003,Adulto PV,14609,2.32
+12003,Discapacidad,9450,1.5
+12004,Adulto,319627,44.23
+12004,Anónima,266821,36.92
+12004,Adulto Mayor,60308,8.35
+12004,Apoyo Ciudadano,27081,3.75
+12004,Apoyo Ciudadano Reexpedición,20118,2.78
+12004,Adulto PV,16249,2.25
+12004,Discapacidad,12456,1.72
+12007,Adulto,344962,49.37
+12007,Anónima,232580,33.29
+12007,Adulto Mayor,43505,6.23
+12007,Apoyo Ciudadano,26139,3.74
+12007,Adulto PV,21993,3.15
+12007,Apoyo Ciudadano Reexpedición,19964,2.86
+12007,Discapacidad,9521,1.36
+14001,Adulto,356657,42.89
+14001,Anónima,321905,38.71
+14001,Adulto Mayor,70622,8.49
+14001,Apoyo Ciudadano,28442,3.42
+14001,Apoyo Ciudadano Reexpedición,20326,2.44
+14001,Adulto PV,18770,2.26
+14001,Discapacidad,14929,1.8
+14004,Adulto,539421,47.98
+14004,Anónima,382894,34.06
+14004,Adulto Mayor,110273,9.81
+14004,Adulto PV,35651,3.17
+14004,Apoyo Ciudadano,25822,2.3
+14004,Apoyo Ciudadano Reexpedición,15343,1.36
+14004,Discapacidad,14747,1.31
+14005,Adulto,773943,49.64
+14005,Anónima,547587,35.12
+14005,Adulto Mayor,103954,6.67
+14005,Adulto PV,56587,3.63
+14005,Apoyo Ciudadano,37416,2.4
+14005,Apoyo Ciudadano Reexpedición,22711,1.46
+14005,Discapacidad,16797,1.08
+15001,Adulto,121677,54.63
+15001,Anónima,61003,27.39
+15001,Adulto Mayor,12740,5.72
+15001,Apoyo Ciudadano,10338,4.64
+15001,Apoyo Ciudadano Reexpedición,7010,3.15
+15001,Adulto PV,5922,2.66
+15001,Discapacidad,4041,1.81
+15002,Adulto,223848,54.34
+15002,Anónima,101971,24.75
+15002,Adulto Mayor,25222,6.12
+15002,Apoyo Ciudadano,22393,5.44
+15002,Apoyo Ciudadano Reexpedición,17365,4.22
+15002,Adulto PV,13343,3.24
+15002,Discapacidad,7804,1.89
+15003,Adulto,115657,50.09
+15003,Anónima,72457,31.38
+15003,Adulto Mayor,12525,5.42
+15003,Apoyo Ciudadano,10639,4.61
+15003,Apoyo Ciudadano Reexpedición,8348,3.62
+15003,Adulto PV,7118,3.08
+15003,Discapacidad,4147,1.8
+50003,Adulto,17685,60.47
+50003,Adulto Mayor,2820,9.64
+50003,Anónima,2576,8.81
+50003,Apoyo Ciudadano,2033,6.95
+50003,Apoyo Ciudadano Reexpedición,1575,5.39
+50003,Discapacidad,1472,5.03
+50003,Adulto PV,1086,3.71
+50004,Adulto Mayor,1,100.0
+50006,Adulto,1,100.0
+50008,Adulto,2453000,64.15
+50008,Anónima,609181,15.93
+50008,Adulto Mayor,349985,9.15
+50008,Apoyo Ciudadano,143727,3.76
+50008,Adulto PV,105881,2.77
+50008,Apoyo Ciudadano Reexpedición,101021,2.64
+50008,Discapacidad,60797,1.59
+57503,Adulto,1156412,52.28
+57503,Anónima,743518,33.61
+57503,Adulto Mayor,124101,5.61
+57503,Apoyo Ciudadano,69528,3.14
+57503,Adulto PV,54241,2.45
+57503,Apoyo Ciudadano Reexpedición,40018,1.81
+57503,Discapacidad,24278,1.1
