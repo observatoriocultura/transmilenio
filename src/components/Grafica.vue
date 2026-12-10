@@ -38,7 +38,7 @@ function tema() {
   }
   return {
     colors: [v('--serie-1'), v('--serie-2'), v('--serie-3')],
-    chart: { backgroundColor: 'transparent', style: { fontFamily: 'inherit' }, spacing: [8, 8, 8, 0] },
+    chart: { backgroundColor: 'transparent', style: { fontFamily: 'inherit' }, spacing: [8, 8, 8, 8] },
     title: { text: null },
     credits: { enabled: false },
     legend: { itemStyle: { color: v('--texto'), fontWeight: '500' }, itemHoverStyle: { color: v('--texto') } },

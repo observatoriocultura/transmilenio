@@ -1,18 +1,20 @@
 <script setup>
-import { RouterLink, RouterView } from 'vue-router'
+import { RouterView } from 'vue-router'
+
+const logo = `${import.meta.env.BASE_URL}marca/logo-transmilenio-blanco.png`
 </script>
 
 <template>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
   <header class="cabecera">
     <div class="contenedor cabecera__fila">
-      <RouterLink to="/" class="marca">
-        <span class="marca__titulo">Convenio TransMilenio</span>
-        <span class="marca__sub">Observatorio de Culturas · SCRD</span>
-      </RouterLink>
-      <nav aria-label="Principal">
-        <RouterLink to="/validaciones">Validaciones</RouterLink>
-      </nav>
+      <div class="marca">
+        <img class="marca__logo" :src="logo" alt="TransMilenio" width="54" height="44" />
+        <span class="marca__texto">
+          <span class="marca__titulo">Convenio TransMilenio</span>
+          <span class="marca__sub">Observatorio de Culturas · SCRD</span>
+        </span>
+      </div>
     </div>
   </header>
   <main id="contenido" class="contenedor">

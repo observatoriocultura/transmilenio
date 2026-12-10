@@ -11,6 +11,12 @@ const router = createRouter({
       component: () => import('./views/Validaciones.vue'),
       meta: { titulo: 'Validaciones por estación' },
     },
+    {
+      path: '/comparabilidad',
+      name: 'comparabilidad',
+      component: () => import('./views/Comparabilidad.vue'),
+      meta: { titulo: 'Comparabilidad de los pares' },
+    },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   scrollBehavior: () => ({ top: 0 }),

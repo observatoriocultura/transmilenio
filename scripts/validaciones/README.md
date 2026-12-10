@@ -7,6 +7,9 @@ Bajan los datos abiertos del [portal de validaciones de TransMilenio](https://va
 | `descargar_agregar.py` | Baja un día a la vez las validaciones del troncal (unos 128 MB comprimidos por día) y el archivo de torniquetes (unos 2 MB), los agrega y borra el crudo. Es reanudable y deja un registro de cada día en `registro.csv`. El portal no tiene API y responde 429 si se baja seguido: el script espera 3 minutos entre archivos. |
 | `resumenes_mensuales.py` | Baja los resúmenes mensuales en Excel (estación × acceso × 15 min × día, desde 2012), sin perfil ni torniquete. Sirve para series largas. |
 | `exportar_sitio.py` | Lee los agregados y escribe los CSV y el JSON del tablero en `public/datos/validaciones/`. |
+| `comparabilidad.py` | Indicadores por estación y por par (volumen, ritmo semanal, perfil horario, perfil de usuario, carga por torniquete) y la proporción semanal entre las dos estaciones de cada par. |
+| `exportar_comparabilidad.py` | Escribe `public/datos/comparabilidad/comparabilidad.json`, que lee la página `/comparabilidad`: variación semanal y tendencia de la proporción de cada par, en todo el día y por franja (hora pico y resto del día). |
+| `verificar_hash.py` | Revisa sobre los archivos diarios originales si el código de la tarjeta se mantiene entre estaciones y entre días. Solo imprime conteos y proporciones: ningún código sale del script. |
 
 ## Tablas agregadas (`datos-locales/agregados/<tabla>/AAAAMMDD.parquet`)
 
@@ -25,3 +28,5 @@ La llave para cruzar validaciones y torniquetes es el código de estación (`est
 |---|---|---|
 | `TM_AGREGADOS` | `datos-locales/agregados` | Carpeta de los parquet agregados |
 | `TM_CRUDOS` | `datos-locales/crudos` | Carpeta temporal de los archivos descargados |
+| `TM_SALIDAS` | `datos-locales/salidas` | CSV intermedios de `comparabilidad.py` |
+| `TM_CAPA_ESTACIONES` | `datos-locales/estaciones_troncales.csv` | Capa de estaciones troncales de TransMilenio (vagones, accesos, largo y ancho) |

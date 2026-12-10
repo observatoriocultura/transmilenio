@@ -1,0 +1,1312 @@
+{
+ "desde": "2026-07-01",
+ "hasta": "2026-11-30",
+ "semanas": [
+  "2026-06-29",
+  "2026-07-06",
+  "2026-07-13",
+  "2026-07-20",
+  "2026-07-27",
+  "2026-08-03",
+  "2026-08-10",
+  "2026-08-17",
+  "2026-08-24",
+  "2026-08-31",
+  "2026-09-07",
+  "2026-09-14",
+  "2026-09-21",
+  "2026-09-28",
+  "2026-10-05",
+  "2026-10-12",
+  "2026-10-19",
+  "2026-10-26",
+  "2026-11-02",
+  "2026-11-09",
+  "2026-11-16",
+  "2026-11-23"
+ ],
+ "estaciones": {
+  "02200": {
+   "nombre": "Alcalá",
+   "dias_habiles": 102,
+   "val_habil": 22365.0,
+   "cv_habil_pct": 9.4,
+   "razon_sabado": 0.55,
+   "razon_domingo": 0.21,
+   "hora_pico": 17,
+   "pct_hora_pico": 12.0,
+   "pct_5a9": 30.0,
+   "pct_16a20": 35.8,
+   "perfiles": {
+    "adulto": 50.7,
+    "anonima": 28.9,
+    "adulto_mayor": 9.9,
+    "apoyo_ciudadano": 5.2,
+    "discapacidad": 1.0,
+    "adulto_pv": 4.2
+   },
+   "horario": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.11,
+    2.47,
+    9.05,
+    11.07,
+    7.44,
+    4.75,
+    3.84,
+    3.6,
+    3.66,
+    4.11,
+    4.41,
+    6.77,
+    10.98,
+    11.99,
+    8.06,
+    4.77,
+    1.9,
+    0.8,
+    0.23,
+    0.01
+   ],
+   "semanal": [
+    17755.0,
+    19243.0,
+    19576.0,
+    19430.0,
+    19492.0,
+    20451.0,
+    20456.0,
+    23766.0,
+    23585.0,
+    23815.0,
+    23909.0,
+    23476.0,
+    23651.0,
+    23562.0,
+    21429.0,
+    23041.0,
+    24065.0,
+    24200.0,
+    24172.0,
+    24012.0,
+    23439.0,
+    23266.0
+   ]
+  },
+  "02300": {
+   "nombre": "Calle 100",
+   "dias_habiles": 102,
+   "val_habil": 41181.0,
+   "cv_habil_pct": 5.1,
+   "razon_sabado": 0.42,
+   "razon_domingo": 0.14,
+   "hora_pico": 17,
+   "pct_hora_pico": 18.2,
+   "pct_5a9": 7.3,
+   "pct_16a20": 51.8,
+   "perfiles": {
+    "adulto": 50.7,
+    "anonima": 29.9,
+    "adulto_mayor": 8.8,
+    "apoyo_ciudadano": 5.5,
+    "discapacidad": 1.4,
+    "adulto_pv": 3.6
+   },
+   "horario": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.07,
+    0.65,
+    1.51,
+    2.2,
+    2.95,
+    3.67,
+    4.32,
+    4.89,
+    5.14,
+    5.42,
+    5.68,
+    7.93,
+    14.49,
+    18.21,
+    12.66,
+    6.45,
+    2.29,
+    1.07,
+    0.41,
+    0.01
+   ],
+   "semanal": [
+    37886.0,
+    39563.0,
+    40828.0,
+    42531.0,
+    41759.0,
+    42849.0,
+    40610.0,
+    42022.0,
+    40956.0,
+    41175.0,
+    41517.0,
+    41616.0,
+    41060.0,
+    41186.0,
+    39184.0,
+    40725.0,
+    42377.0,
+    42246.0,
+    42089.0,
+    42337.0,
+    40330.0,
+    40642.0
+   ]
+  },
+  "04000": {
+   "nombre": "Portal 80",
+   "dias_habiles": 102,
+   "val_habil": 52568.0,
+   "cv_habil_pct": 4.6,
+   "razon_sabado": 0.71,
+   "razon_domingo": 0.37,
+   "hora_pico": 7,
+   "pct_hora_pico": 16.3,
+   "pct_5a9": 49.8,
+   "pct_16a20": 15.4,
+   "perfiles": {
+    "adulto": 49.2,
+    "anonima": 32.9,
+    "adulto_mayor": 10.5,
+    "apoyo_ciudadano": 3.7,
+    "discapacidad": 1.2,
+    "adulto_pv": 2.5
+   },
+   "horario": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.36,
+    7.6,
+    15.95,
+    16.26,
+    9.98,
+    6.96,
+    5.29,
+    4.47,
+    4.01,
+    3.86,
+    3.5,
+    3.5,
+    4.46,
+    4.9,
+    3.67,
+    2.42,
+    1.1,
+    0.53,
+    0.19,
+    0.01
+   ],
+   "semanal": [
+    47877.0,
+    47611.0,
+    49808.0,
+    50921.0,
+    50846.0,
+    53606.0,
+    52664.0,
+    54430.0,
+    53285.0,
+    54549.0,
+    53756.0,
+    53277.0,
+    52959.0,
+    53962.0,
+    50947.0,
+    51934.0,
+    53769.0,
+    54305.0,
+    54836.0,
+    53616.0,
+    53184.0,
+    52845.0
+   ]
+  },
+  "06111": {
+   "nombre": "Universidades",
+   "dias_habiles": 102,
+   "val_habil": 12899.0,
+   "cv_habil_pct": 21.0,
+   "razon_sabado": 0.49,
+   "razon_domingo": 0.24,
+   "hora_pico": 17,
+   "pct_hora_pico": 13.7,
+   "pct_5a9": 13.5,
+   "pct_16a20": 42.5,
+   "perfiles": {
+    "adulto": 53.5,
+    "anonima": 30.8,
+    "adulto_mayor": 5.5,
+    "apoyo_ciudadano": 4.8,
+    "discapacidad": 1.1,
+    "adulto_pv": 4.4
+   },
+   "horario": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.69,
+    2.68,
+    4.25,
+    3.96,
+    2.61,
+    2.62,
+    2.89,
+    3.6,
+    5.43,
+    6.32,
+    6.4,
+    8.35,
+    12.52,
+    13.69,
+    10.37,
+    5.93,
+    3.85,
+    3.03,
+    0.78,
+    0.01
+   ],
+   "semanal": [
+    7845.0,
+    7555.0,
+    8091.0,
+    10376.0,
+    10408.0,
+    14358.0,
+    13760.0,
+    16149.0,
+    13576.0,
+    13803.0,
+    16193.0,
+    16637.0,
+    12596.0,
+    10488.0,
+    12034.0,
+    13089.0,
+    13061.0,
+    15636.0,
+    15716.0,
+    15407.0,
+    13115.0,
+    12488.0
+   ]
+  },
+  "09000": {
+   "nombre": "Portal Usme",
+   "dias_habiles": 102,
+   "val_habil": 50570.0,
+   "cv_habil_pct": 3.2,
+   "razon_sabado": 0.74,
+   "razon_domingo": 0.35,
+   "hora_pico": 6,
+   "pct_hora_pico": 20.3,
+   "pct_5a9": 58.7,
+   "pct_16a20": 7.2,
+   "perfiles": {
+    "adulto": 52.9,
+    "anonima": 21.5,
+    "adulto_mayor": 7.2,
+    "apoyo_ciudadano": 13.8,
+    "discapacidad": 2.4,
+    "adulto_pv": 2.2
+   },
+   "horario": [
+    0.0,
+    0.0,
+    0.0,
+    0.55,
+    7.35,
+    16.81,
+    20.34,
+    13.44,
+    8.15,
+    5.54,
+    4.42,
+    4.11,
+    3.78,
+    2.83,
+    2.33,
+    2.41,
+    2.66,
+    2.08,
+    1.44,
+    1.0,
+    0.49,
+    0.21,
+    0.06,
+    0.01
+   ],
+   "semanal": [
+    48694.0,
+    47650.0,
+    49154.0,
+    49920.0,
+    49570.0,
+    52236.0,
+    50816.0,
+    52034.0,
+    51165.0,
+    51862.0,
+    51584.0,
+    51384.0,
+    50888.0,
+    50860.0,
+    49983.0,
+    49713.0,
+    51436.0,
+    51299.0,
+    52011.0,
+    51205.0,
+    49139.0,
+    49525.0
+   ]
+  },
+  "09001": {
+   "nombre": "Molinos",
+   "dias_habiles": 102,
+   "val_habil": 15066.0,
+   "cv_habil_pct": 5.0,
+   "razon_sabado": 0.77,
+   "razon_domingo": 0.4,
+   "hora_pico": 6,
+   "pct_hora_pico": 21.3,
+   "pct_5a9": 58.8,
+   "pct_16a20": 8.0,
+   "perfiles": {
+    "adulto": 47.7,
+    "anonima": 28.4,
+    "adulto_mayor": 7.7,
+    "apoyo_ciudadano": 11.1,
+    "discapacidad": 2.6,
+    "adulto_pv": 2.4
+   },
+   "horario": [
+    0.0,
+    0.0,
+    0.0,
+    0.05,
+    5.7,
+    15.54,
+    21.26,
+    13.96,
+    8.07,
+    5.6,
+    4.44,
+    3.98,
+    3.85,
+    3.07,
+    2.54,
+    2.46,
+    2.71,
+    2.37,
+    1.7,
+    1.19,
+    0.88,
+    0.42,
+    0.19,
+    0.03
+   ],
+   "semanal": [
+    13225.0,
+    13563.0,
+    13989.0,
+    14038.0,
+    14251.0,
+    14818.0,
+    15027.0,
+    15432.0,
+    15122.0,
+    15569.0,
+    15444.0,
+    15574.0,
+    15575.0,
+    15667.0,
+    15418.0,
+    15462.0,
+    15645.0,
+    15551.0,
+    15591.0,
+    15458.0,
+    15204.0,
+    14949.0
+   ]
+  },
+  "09005": {
+   "nombre": "Danubio",
+   "dias_habiles": 102,
+   "val_habil": 6951.0,
+   "cv_habil_pct": 3.6,
+   "razon_sabado": 0.84,
+   "razon_domingo": 0.46,
+   "hora_pico": 6,
+   "pct_hora_pico": 20.9,
+   "pct_5a9": 59.0,
+   "pct_16a20": 8.0,
+   "perfiles": {
+    "adulto": 47.5,
+    "anonima": 30.9,
+    "adulto_mayor": 5.3,
+    "apoyo_ciudadano": 12.1,
+    "discapacidad": 2.0,
+    "adulto_pv": 2.2
+   },
+   "horario": [
+    0.0,
+    0.0,
+    0.0,
+    0.17,
+    6.66,
+    16.89,
+    20.88,
+    13.19,
+    8.08,
+    5.45,
+    4.34,
+    4.03,
+    3.71,
+    2.7,
+    2.35,
+    2.46,
+    2.99,
+    2.4,
+    1.52,
+    1.06,
+    0.68,
+    0.31,
+    0.12,
+    0.01
+   ],
+   "semanal": [
+    6631.0,
+    6652.0,
+    6781.0,
+    6780.0,
+    6795.0,
+    6782.0,
+    6396.0,
+    7129.0,
+    6979.0,
+    7138.0,
+    7072.0,
+    7045.0,
+    6967.0,
+    7057.0,
+    7038.0,
+    7024.0,
+    7119.0,
+    7162.0,
+    7220.0,
+    7150.0,
+    6906.0,
+    6986.0
+   ]
+  }
+ },
+ "pares": [
+  {
+   "id": "02200-02300",
+   "tratamiento": "02200",
+   "control": "02300",
+   "razon_volumen": 0.54,
+   "dif_horario_pp": 23.8,
+   "corr_semanal": 0.44,
+   "cv_razon_semanal_pct": 8.5,
+   "tendencia_razon_pct_mes": 4.8,
+   "tendencia_trat_pct_mes": 5.3,
+   "tendencia_ctrl_pct_mes": 0.5,
+   "razon_semanal": [
+    0.469,
+    0.486,
+    0.479,
+    0.457,
+    0.467,
+    0.477,
+    0.504,
+    0.566,
+    0.576,
+    0.578,
+    0.576,
+    0.564,
+    0.576,
+    0.572,
+    0.547,
+    0.566,
+    0.568,
+    0.573,
+    0.574,
+    0.567,
+    0.581,
+    0.572
+   ],
+   "desde_17_ago": {
+    "semanas": 15,
+    "corr_semanal": 0.88,
+    "cv_razon_semanal_pct": 1.4,
+    "razon_media": 0.57,
+    "tendencia_razon_pct_mes": 0.1,
+    "razon_volumen": 0.57,
+    "dif_horario_pp": 23.4
+   },
+   "placebo": {
+    "todo": {
+     "ventana_semanas": 4,
+     "limite_pct": 13.0,
+     "fechas": [
+      {
+       "semana": "2026-07-27",
+       "efecto_pct": 6.2,
+       "supera": false
+      },
+      {
+       "semana": "2026-08-03",
+       "efecto_pct": 12.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-08-10",
+       "efecto_pct": 18.1,
+       "supera": true
+      },
+      {
+       "semana": "2026-08-17",
+       "efecto_pct": 20.6,
+       "supera": true
+      },
+      {
+       "semana": "2026-08-24",
+       "efecto_pct": 14.3,
+       "supera": true
+      },
+      {
+       "semana": "2026-08-31",
+       "efecto_pct": 8.4,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-07",
+       "efecto_pct": 3.1,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-14",
+       "efecto_pct": -1.6,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-21",
+       "efecto_pct": -1.5,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-28",
+       "efecto_pct": -1.8,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-05",
+       "efecto_pct": -1.5,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-12",
+       "efecto_pct": 1.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-19",
+       "efecto_pct": 1.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-26",
+       "efecto_pct": 1.9,
+       "supera": false
+      },
+      {
+       "semana": "2026-11-02",
+       "efecto_pct": 1.9,
+       "supera": false
+      }
+     ],
+     "n_fechas": 15,
+     "n_supera": 3,
+     "max_efecto_pct": 20.6,
+     "mde_pct": 19.0
+    },
+    "desde_17_ago": {
+     "ventana_semanas": 4,
+     "limite_pct": 2.0,
+     "fechas": [
+      {
+       "semana": "2026-09-14",
+       "efecto_pct": -1.6,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-21",
+       "efecto_pct": -1.5,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-28",
+       "efecto_pct": -1.8,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-05",
+       "efecto_pct": -1.5,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-12",
+       "efecto_pct": 1.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-19",
+       "efecto_pct": 1.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-26",
+       "efecto_pct": 1.9,
+       "supera": false
+      },
+      {
+       "semana": "2026-11-02",
+       "efecto_pct": 1.9,
+       "supera": false
+      }
+     ],
+     "n_fechas": 8,
+     "n_supera": 0,
+     "max_efecto_pct": 1.9,
+     "mde_pct": 2.9
+    }
+   },
+   "franjas": {
+    "pico": {
+     "todo": {
+      "cv_razon_semanal_pct": 8.6,
+      "tendencia_razon_pct_mes": 4.8
+     },
+     "desde_17_ago": {
+      "cv_razon_semanal_pct": 1.9,
+      "tendencia_razon_pct_mes": -0.0
+     }
+    },
+    "fuera_pico": {
+     "todo": {
+      "cv_razon_semanal_pct": 8.4,
+      "tendencia_razon_pct_mes": 4.9
+     },
+     "desde_17_ago": {
+      "cv_razon_semanal_pct": 1.9,
+      "tendencia_razon_pct_mes": 0.5
+     }
+    }
+   },
+   "pct_pico": [
+    65.8,
+    59.1
+   ],
+   "mensual": [
+    {
+     "mes": "2026-07",
+     "razon_volumen": 0.47,
+     "dif_horario_pp": 24.8
+    },
+    {
+     "mes": "2026-08",
+     "razon_volumen": 0.53,
+     "dif_horario_pp": 24.5
+    },
+    {
+     "mes": "2026-09",
+     "razon_volumen": 0.57,
+     "dif_horario_pp": 23.8
+    },
+    {
+     "mes": "2026-10",
+     "razon_volumen": 0.57,
+     "dif_horario_pp": 23.2
+    },
+    {
+     "mes": "2026-11",
+     "razon_volumen": 0.57,
+     "dif_horario_pp": 23.2
+    }
+   ],
+   "puesto_control": 25,
+   "estaciones_comparadas": 144,
+   "puesto_min": 18,
+   "puesto_max": 44,
+   "mas_parecidas": "Calle 127 (0.28); Toberin (0.29); Temporal Marly (0.39)"
+  },
+  {
+   "id": "09005-09001",
+   "tratamiento": "09005",
+   "control": "09001",
+   "razon_volumen": 0.46,
+   "dif_horario_pp": 2.8,
+   "corr_semanal": 0.74,
+   "cv_razon_semanal_pct": 3.5,
+   "tendencia_razon_pct_mes": -1.1,
+   "tendencia_trat_pct_mes": 1.4,
+   "tendencia_ctrl_pct_mes": 2.5,
+   "razon_semanal": [
+    0.501,
+    0.49,
+    0.485,
+    0.483,
+    0.477,
+    0.458,
+    0.426,
+    0.462,
+    0.461,
+    0.458,
+    0.458,
+    0.452,
+    0.447,
+    0.45,
+    0.456,
+    0.454,
+    0.455,
+    0.461,
+    0.463,
+    0.463,
+    0.454,
+    0.467
+   ],
+   "desde_17_ago": {
+    "semanas": 15,
+    "corr_semanal": 0.57,
+    "cv_razon_semanal_pct": 1.2,
+    "razon_media": 0.46,
+    "tendencia_razon_pct_mes": 0.3,
+    "razon_volumen": 0.46,
+    "dif_horario_pp": 2.8
+   },
+   "placebo": {
+    "todo": {
+     "ventana_semanas": 4,
+     "limite_pct": 5.0,
+     "fechas": [
+      {
+       "semana": "2026-07-27",
+       "efecto_pct": -7.1,
+       "supera": true
+      },
+      {
+       "semana": "2026-08-03",
+       "efecto_pct": -6.7,
+       "supera": true
+      },
+      {
+       "semana": "2026-08-10",
+       "efecto_pct": -5.0,
+       "supera": true
+      },
+      {
+       "semana": "2026-08-17",
+       "efecto_pct": -0.1,
+       "supera": false
+      },
+      {
+       "semana": "2026-08-24",
+       "efecto_pct": 0.5,
+       "supera": false
+      },
+      {
+       "semana": "2026-08-31",
+       "efecto_pct": 0.6,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-07",
+       "efecto_pct": 0.1,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-14",
+       "efecto_pct": -1.8,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-21",
+       "efecto_pct": -1.2,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-28",
+       "efecto_pct": 0.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-05",
+       "efecto_pct": 1.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-12",
+       "efecto_pct": 1.5,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-19",
+       "efecto_pct": 1.8,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-26",
+       "efecto_pct": 1.3,
+       "supera": false
+      },
+      {
+       "semana": "2026-11-02",
+       "efecto_pct": 1.1,
+       "supera": false
+      }
+     ],
+     "n_fechas": 15,
+     "n_supera": 3,
+     "max_efecto_pct": 7.1,
+     "mde_pct": 7.2
+    },
+    "desde_17_ago": {
+     "ventana_semanas": 4,
+     "limite_pct": 1.7,
+     "fechas": [
+      {
+       "semana": "2026-09-14",
+       "efecto_pct": -1.8,
+       "supera": true
+      },
+      {
+       "semana": "2026-09-21",
+       "efecto_pct": -1.2,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-28",
+       "efecto_pct": 0.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-05",
+       "efecto_pct": 1.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-12",
+       "efecto_pct": 1.5,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-19",
+       "efecto_pct": 1.8,
+       "supera": true
+      },
+      {
+       "semana": "2026-10-26",
+       "efecto_pct": 1.3,
+       "supera": false
+      },
+      {
+       "semana": "2026-11-02",
+       "efecto_pct": 1.1,
+       "supera": false
+      }
+     ],
+     "n_fechas": 8,
+     "n_supera": 2,
+     "max_efecto_pct": 1.8,
+     "mde_pct": 2.4
+    }
+   },
+   "franjas": {
+    "pico": {
+     "todo": {
+      "cv_razon_semanal_pct": 3.2,
+      "tendencia_razon_pct_mes": -0.1
+     },
+     "desde_17_ago": {
+      "cv_razon_semanal_pct": 1.7,
+      "tendencia_razon_pct_mes": 1.2
+     }
+    },
+    "fuera_pico": {
+     "todo": {
+      "cv_razon_semanal_pct": 5.8,
+      "tendencia_razon_pct_mes": -3.1
+     },
+     "desde_17_ago": {
+      "cv_razon_semanal_pct": 2.6,
+      "tendencia_razon_pct_mes": -1.5
+     }
+    }
+   },
+   "pct_pico": [
+    67.0,
+    66.8
+   ],
+   "mensual": [
+    {
+     "mes": "2026-07",
+     "razon_volumen": 0.49,
+     "dif_horario_pp": 3.8
+    },
+    {
+     "mes": "2026-08",
+     "razon_volumen": 0.45,
+     "dif_horario_pp": 3.4
+    },
+    {
+     "mes": "2026-09",
+     "razon_volumen": 0.45,
+     "dif_horario_pp": 2.9
+    },
+    {
+     "mes": "2026-10",
+     "razon_volumen": 0.46,
+     "dif_horario_pp": 3.0
+    },
+    {
+     "mes": "2026-11",
+     "razon_volumen": 0.46,
+     "dif_horario_pp": 3.4
+    }
+   ],
+   "puesto_control": 4,
+   "estaciones_comparadas": 144,
+   "puesto_min": 1,
+   "puesto_max": 11,
+   "mas_parecidas": "Patio Bonito (0.38); Santa Lucía (0.50); PERDOMO (0.51)"
+  },
+  {
+   "id": "04000-09000",
+   "tratamiento": "04000",
+   "control": "09000",
+   "razon_volumen": 1.04,
+   "dif_horario_pp": 20.1,
+   "corr_semanal": 0.87,
+   "cv_razon_semanal_pct": 2.2,
+   "tendencia_razon_pct_mes": 1.2,
+   "tendencia_trat_pct_mes": 1.7,
+   "tendencia_ctrl_pct_mes": 0.5,
+   "razon_semanal": [
+    0.983,
+    0.999,
+    1.013,
+    1.02,
+    1.026,
+    1.026,
+    1.036,
+    1.046,
+    1.041,
+    1.052,
+    1.042,
+    1.037,
+    1.041,
+    1.061,
+    1.019,
+    1.045,
+    1.045,
+    1.059,
+    1.054,
+    1.047,
+    1.082,
+    1.067
+   ],
+   "desde_17_ago": {
+    "semanas": 15,
+    "corr_semanal": 0.74,
+    "cv_razon_semanal_pct": 1.4,
+    "razon_media": 1.05,
+    "tendencia_razon_pct_mes": 0.7,
+    "razon_volumen": 1.05,
+    "dif_horario_pp": 19.9
+   },
+   "placebo": {
+    "todo": {
+     "ventana_semanas": 4,
+     "limite_pct": 3.1,
+     "fechas": [
+      {
+       "semana": "2026-07-27",
+       "efecto_pct": 3.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-08-03",
+       "efecto_pct": 2.3,
+       "supera": false
+      },
+      {
+       "semana": "2026-08-10",
+       "efecto_pct": 2.2,
+       "supera": false
+      },
+      {
+       "semana": "2026-08-17",
+       "efecto_pct": 1.8,
+       "supera": false
+      },
+      {
+       "semana": "2026-08-24",
+       "efecto_pct": 0.9,
+       "supera": false
+      },
+      {
+       "semana": "2026-08-31",
+       "efecto_pct": 0.5,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-07",
+       "efecto_pct": 0.1,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-14",
+       "efecto_pct": -0.6,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-21",
+       "efecto_pct": -0.2,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-28",
+       "efecto_pct": -0.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-05",
+       "efecto_pct": -0.3,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-12",
+       "efecto_pct": 1.1,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-19",
+       "efecto_pct": 1.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-26",
+       "efecto_pct": 1.7,
+       "supera": false
+      },
+      {
+       "semana": "2026-11-02",
+       "efecto_pct": 2.0,
+       "supera": false
+      }
+     ],
+     "n_fechas": 15,
+     "n_supera": 0,
+     "max_efecto_pct": 3.0,
+     "mde_pct": 4.4
+    },
+    "desde_17_ago": {
+     "ventana_semanas": 4,
+     "limite_pct": 1.9,
+     "fechas": [
+      {
+       "semana": "2026-09-14",
+       "efecto_pct": -0.6,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-21",
+       "efecto_pct": -0.2,
+       "supera": false
+      },
+      {
+       "semana": "2026-09-28",
+       "efecto_pct": -0.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-05",
+       "efecto_pct": -0.3,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-12",
+       "efecto_pct": 1.1,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-19",
+       "efecto_pct": 1.0,
+       "supera": false
+      },
+      {
+       "semana": "2026-10-26",
+       "efecto_pct": 1.7,
+       "supera": false
+      },
+      {
+       "semana": "2026-11-02",
+       "efecto_pct": 2.0,
+       "supera": true
+      }
+     ],
+     "n_fechas": 8,
+     "n_supera": 1,
+     "max_efecto_pct": 2.0,
+     "mde_pct": 2.8
+    }
+   },
+   "franjas": {
+    "pico": {
+     "todo": {
+      "cv_razon_semanal_pct": 2.2,
+      "tendencia_razon_pct_mes": 1.1
+     },
+     "desde_17_ago": {
+      "cv_razon_semanal_pct": 1.2,
+      "tendencia_razon_pct_mes": 0.2
+     }
+    },
+    "fuera_pico": {
+     "todo": {
+      "cv_razon_semanal_pct": 2.6,
+      "tendencia_razon_pct_mes": 1.4
+     },
+     "desde_17_ago": {
+      "cv_razon_semanal_pct": 2.3,
+      "tendencia_razon_pct_mes": 1.7
+     }
+    }
+   },
+   "pct_pico": [
+    65.2,
+    65.9
+   ],
+   "mensual": [
+    {
+     "mes": "2026-07",
+     "razon_volumen": 1.01,
+     "dif_horario_pp": 20.9
+    },
+    {
+     "mes": "2026-08",
+     "razon_volumen": 1.04,
+     "dif_horario_pp": 19.8
+    },
+    {
+     "mes": "2026-09",
+     "razon_volumen": 1.04,
+     "dif_horario_pp": 19.4
+    },
+    {
+     "mes": "2026-10",
+     "razon_volumen": 1.04,
+     "dif_horario_pp": 20.1
+    },
+    {
+     "mes": "2026-11",
+     "razon_volumen": 1.06,
+     "dif_horario_pp": 20.5
+    }
+   ],
+   "puesto_control": 8,
+   "estaciones_comparadas": 144,
+   "puesto_min": 3,
+   "puesto_max": 70,
+   "mas_parecidas": "Portal Suba (0.43); Banderas (0.47); Portal Norte (0.50)"
+  }
+ ],
+ "universidades": {
+  "por_dia_semana": [
+   {
+    "dia": 0,
+    "media": 12408.0,
+    "cv_pct": 19.2,
+    "dias": 16
+   },
+   {
+    "dia": 1,
+    "media": 13238.0,
+    "cv_pct": 21.0,
+    "dias": 21
+   },
+   {
+    "dia": 2,
+    "media": 13226.0,
+    "cv_pct": 22.4,
+    "dias": 22
+   },
+   {
+    "dia": 3,
+    "media": 12812.0,
+    "cv_pct": 21.9,
+    "dias": 22
+   },
+   {
+    "dia": 4,
+    "media": 12681.0,
+    "cv_pct": 21.2,
+    "dias": 21
+   }
+  ],
+  "por_mes": [
+   {
+    "mes": "2026-07",
+    "media": 8915.0
+   },
+   {
+    "mes": "2026-08",
+    "media": 14336.0
+   },
+   {
+    "mes": "2026-09",
+    "media": 14272.0
+   },
+   {
+    "mes": "2026-10",
+    "media": 13187.0
+   },
+   {
+    "mes": "2026-11",
+    "media": 13955.0
+   }
+  ]
+ },
+ "hash": {
+  "dia_1": "2026-12-01",
+  "dia_2": "2026-12-02",
+  "tarjetas_dia_1": 1086860,
+  "repiten_dia_2": 657458,
+  "pct_cambian_estacion_mismo_dia": 95.4
+ },
+ "bloques_parecido": [
+  "volumen",
+  "horario",
+  "fin_de_semana",
+  "perfiles"
+ ],
+ "generado": "2026-12-10T22:30Z"
+}

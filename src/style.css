@@ -1,6 +1,6 @@
 :root {
   color-scheme: light;
-  --fondo: #f6f6f4;
+  --fondo: #ffffff;
   --superficie: #ffffff;
   --borde: #e2e2de;
   --texto: #191919;
@@ -11,25 +11,14 @@
   --serie-3: #00b894;
   --rejilla: #ececea;
   --radio: 10px;
+  /* Colores de marca de TransMilenio (2026-12-10) */
+  --tm-rojo: #df2b36;
+  --tm-amarillo: #f8c026;
+  --tm-azul: #00608e;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   line-height: 1.5;
   color: var(--texto);
   background: var(--fondo);
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --fondo: #121212;
-    --superficie: #1c1c1c;
-    --borde: #333333;
-    --texto: #efefef;
-    --texto-2: #a3a3a3;
-    --acento: #6aabf1;
-    --serie-1: #338ced;
-    --serie-2: #e76624;
-    --serie-3: #00a888;
-    --rejilla: #2c2c2c;
-  }
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
@@ -41,13 +30,24 @@ p { margin: 0 0 0.75rem; }
 .saltar { position: absolute; left: -999px; }
 .saltar:focus { left: 1rem; top: 0.5rem; background: var(--superficie); padding: 0.5rem; z-index: 10; }
 
-.cabecera { background: var(--superficie); border-bottom: 1px solid var(--borde); }
+.cabecera { background: var(--tm-rojo); color: #fff; }
 .cabecera__fila { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; flex-wrap: wrap; }
-.marca { display: flex; flex-direction: column; text-decoration: none; color: var(--texto); }
-.marca__titulo { font-weight: 700; }
-.marca__sub { font-size: 0.8rem; color: var(--texto-2); }
-nav a { text-decoration: none; color: var(--texto-2); font-weight: 500; padding: 0.4rem 0.6rem; border-radius: 6px; }
-nav a.router-link-active { color: var(--texto); background: var(--fondo); }
+/* Línea de ruta: hilo blanco con nodos, como en las piezas de TransMilenio */
+.cabecera::after {
+  content: ''; display: block; height: 14px; margin: 0 auto; max-width: 1120px;
+  background:
+    radial-gradient(circle, #fff 2.5px, transparent 3px) left 1rem center / 8px 8px no-repeat,
+    radial-gradient(circle, #fff 2.5px, transparent 3px) right 1rem center / 8px 8px no-repeat,
+    linear-gradient(#fff, #fff) center / calc(100% - 2rem) 1px no-repeat;
+}
+.marca { display: flex; align-items: center; gap: 0.9rem; color: #fff; padding: 0.6rem 0 0.2rem; }
+.marca__logo { height: 44px; width: auto; display: block; }
+.marca__texto { display: flex; flex-direction: column; padding-left: 0.9rem; border-left: 1px solid rgba(255, 255, 255, 0.6); }
+.marca__titulo { font-weight: 800; letter-spacing: 0.01em; }
+.marca__sub { font-size: 0.8rem; opacity: 0.85; }
+nav a { text-decoration: none; color: #fff; font-weight: 500; padding: 0.3rem 0.9rem; border-radius: 999px; border: 1.5px solid transparent; }
+nav a.router-link-active { border-color: var(--tm-amarillo); }
+nav a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 
 .pie { margin-top: 3rem; padding: 1.5rem 0; border-top: 1px solid var(--borde); font-size: 0.85rem; color: var(--texto-2); }
 
@@ -82,3 +82,12 @@ tbody tr:hover td { background: color-mix(in srgb, var(--acento) 6%, transparent
 
 .estado { padding: 2rem 0; color: var(--texto-2); }
 .estado--error { color: #c62828; }
+
+/* Impresión y PDF: conservar los colores de marca y no partir filas de tabla. */
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  @page { size: letter; margin: 12mm 0 14mm; }
+  tr, .pie-nota, dl > * { break-inside: avoid; }
+  h2 { break-after: avoid; }
+  .informe section { break-inside: avoid; }
+}
