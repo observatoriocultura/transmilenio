@@ -1,156 +1,156 @@
 estacion_cod,estacion,linea,dias_con_datos,val_promedio_habil,tarjetas_promedio_habil,val_por_tarjeta_habil
-02000,Portal Norte - Unicervantes,Zona B AutoNorte,150,68755,62954,1.09
-05000,Portal Américas,Zona F Av. Américas,150,68572,65376,1.05
-03000,Portal Suba,Zona C Av. Suba,150,55716,52426,1.06
-07000,Portal Sur JFK Coop. Financiera,Zona G NQS Sur,150,53382,50928,1.05
-04000,Cabecera Calle 80,Zona D Calle 80,150,52594,48889,1.08
-09000,Cabecera Usme,Zona H Caracas Sur,150,50587,48949,1.03
-06000,Portal El Dorado - C.C. NUESTRO BOGOTA,Zona K Calle 26,150,48836,47012,1.04
-10000,Portal 20 de Julio,Zona L Carrera 10,150,41528,39713,1.05
-02300,Calle 100 - Marketmedios,Zona B AutoNorte,150,41195,38826,1.06
-08000,Portal Tunal,Zona H Caracas Sur,150,40583,38670,1.05
-07503,SAN MATEO - C.C. UNISUR,Zona G NQS Sur,150,40077,37627,1.07
-05100,Banderas P. Central,Zona F Av. Américas,150,35100,32922,1.07
+02000,Portal Norte - Unicervantes,Zona B AutoNorte,153,68744,62941,1.09
+05000,Portal Américas,Zona F Av. Américas,153,68610,65412,1.05
+03000,Portal Suba,Zona C Av. Suba,153,55695,52404,1.06
+07000,Portal Sur JFK Coop. Financiera,Zona G NQS Sur,153,53430,50971,1.05
+04000,Cabecera Calle 80,Zona D Calle 80,153,52568,48861,1.08
+09000,Cabecera Usme,Zona H Caracas Sur,153,50570,48931,1.03
+06000,Portal El Dorado - C.C. NUESTRO BOGOTA,Zona K Calle 26,153,48808,46983,1.04
+10000,Portal 20 de Julio,Zona L Carrera 10,153,41516,39701,1.05
+02300,Calle 100 - Marketmedios,Zona B AutoNorte,153,41181,38807,1.06
+08000,Portal Tunal,Zona H Caracas Sur,153,40564,38654,1.05
+07503,SAN MATEO - C.C. UNISUR,Zona G NQS Sur,153,40069,37623,1.07
+05100,Banderas P. Central,Zona F Av. Américas,153,35087,32909,1.07
 09122,Calle 72 - Areandina,Zona A Caracas,103,30583,28859,1.06
-50008,Corral Portal Dorado,Zona K Calle 26,150,30579,29315,1.04
-09123,Calle 76,Zona A Caracas,50,27497,26013,1.06
-02101,Toberin,Zona B AutoNorte,150,27254,26030,1.05
-07504,TERREROS,Zona G NQS Sur,150,27071,25862,1.05
+50008,Corral Portal Dorado,Zona K Calle 26,153,30563,29300,1.04
+09123,Calle 76,Zona A Caracas,53,27385,25895,1.06
+02101,Toberin,Zona B AutoNorte,153,27202,25981,1.05
+07504,TERREROS,Zona G NQS Sur,153,27079,25871,1.05
 09131,Marly - Calle 57,Zona A Caracas,40,24796,23023,1.08
-02200,Alcalá – Colegio S. Tomás Dominicos,Zona B AutoNorte,150,22422,21573,1.04
-09127,Temporal Flores,Zona A Caracas,150,21707,20618,1.05
-10006,SAN VICTORINO - NEOS CENTRO,Zona L Carrera 10,150,21544,19702,1.09
-09126,Temporal Marly,Zona A Caracas,112,21222,19822,1.07
-10002,Av. Primero de Mayo,Zona L Carrera 10,150,20315,19637,1.03
-02202,Calle 127,Zona B AutoNorte,150,19586,18662,1.05
-10009,Museo Nacional - FNG,Zona L Carrera 10,150,19458,18696,1.04
-02304,Heroes - Gel hada,Zona B AutoNorte,150,19313,18330,1.05
-05002,Tintal,Zona F Av. Américas,150,18030,17473,1.03
-57503,Ampliacion San Mateo,Zona G NQS Sur,150,17995,17261,1.04
-09130,Temporal Avenida 39,Zona A Caracas,150,17350,16530,1.05
-09125,Temporal Calle 57,Zona A Caracas,150,17089,16100,1.06
-05105,Pradera – Plaza Central,Zona F Av. Américas,150,16026,14741,1.09
-09001,Molinos,Zona H Caracas Sur,150,15078,14609,1.03
-09114,Calle 26,Zona A Caracas,150,15016,14408,1.04
-02302,Virrey - Cendiatra,Zona B AutoNorte,150,14628,13960,1.05
-02502,Terminal,Zona B AutoNorte,150,14521,13503,1.08
-02204,Pepe Sierra Universidad UTEL,Zona B AutoNorte,150,14476,13937,1.04
-02303,Calle 85 - GATO DUMAS,Zona B AutoNorte,150,13824,13123,1.05
-07103,AV. CHILE,Zona E NQS Central,150,13706,13046,1.05
-10001,Country Sur,Zona L Carrera 10,150,13366,13044,1.02
-03002,SUBA - TV- 91,Zona C Av. Suba,150,13223,12592,1.05
-07107,U. NACIONAL,Zona E NQS Central,150,13112,12577,1.04
-07110,PALOQUEMAO,Zona E NQS Central,150,13013,12356,1.05
-06111,Universidades – CityU,Zona K Calle 26,150,12941,12431,1.04
-02205,Calle 106 - Explora Maletas,Zona B AutoNorte,150,12633,12039,1.05
-14005,Las Aguas - Centro Colombo Americano,Zona J Eje Ambiental,150,12263,11541,1.06
-07505,LEON XIII,Zona G NQS Sur,150,12222,11451,1.07
-06101,El Tiempo - Camara de Comercio de Bogota,Zona K Calle 26,150,12186,11528,1.06
-02103,Mazurén,Zona B AutoNorte,150,12022,11602,1.04
-10007,Las Nieves,Zona L Carrera 10,150,11654,11113,1.05
-03006,NIZA - CALLE 127,Zona C Av. Suba,150,11511,11129,1.03
-07104,7 de Agosto,Zona E NQS Central,150,11257,10697,1.05
-07010,Bosa,Zona G NQS Sur,150,11104,10601,1.05
-09104,Restrepo,Zona H Caracas Sur,150,11095,10635,1.04
-07109,CAD,Zona E NQS Central,150,10942,10458,1.05
-02105,Calle 142,Zona B AutoNorte,150,10882,10461,1.04
-07111,NQS - RICAURTE,Zona E NQS Central,150,10377,9784,1.06
-07106,EL CAMPIN,Zona E NQS Central,150,10347,9768,1.06
-07112,COMUNEROS,Zona G NQS Sur,150,10098,9715,1.04
-07113,SANTA ISABEL,Zona G NQS Sur,150,9955,9556,1.04
-09004,Santa Lucía,Zona H Caracas Sur,150,9907,9559,1.04
-09128,Temporal AV Jimenez - Inter Electricas,Zona A Caracas,150,9727,8784,1.11
-04104,Avenida 68,Zona D Calle 80,150,9723,9332,1.04
-02201,Prado,Zona B AutoNorte,150,9641,9192,1.05
-04102,Avenida Boyaca,Zona D Calle 80,150,9427,8869,1.06
-07002,MADELENA,Zona G NQS Sur,150,9194,8711,1.06
-14004,Museo del Oro,Zona J Eje Ambiental,150,9152,8595,1.06
-06103,CAN - British Council,Zona K Calle 26,150,9064,8679,1.04
-02001,Centro Comercial Santa Fe,Zona B AutoNorte,150,8948,8434,1.06
-09100,Calle 40 Sur,Zona H Caracas Sur,150,8802,8468,1.04
-07004,VENECIA,Zona G NQS Sur,150,8771,8338,1.05
-04003,Avenida Ciudad de Cali,Zona D Calle 80,150,8548,8321,1.03
-06100,Av. Rojas – UNISALESIANA,Zona K Calle 26,150,8535,8246,1.04
-04108,Polo –  FINCOMERCIO,Zona D Calle 80,150,8475,8047,1.05
-05107,Américas - Cr.53,Zona F Av. Américas,150,8404,7979,1.05
-07001,PERDOMO,Zona G NQS Sur,150,8380,7983,1.05
-06102,Salitre El Greco - Vive Claro,Zona K Calle 26,150,8216,7706,1.07
-03009,Av. Suba- Calle 116,Zona C Av. Suba,150,8196,7842,1.05
-06002,Normandía,Zona K Calle 26,150,8090,7759,1.04
-03001,LA CAMPIÑA,Zona C Av. Suba,150,8088,7765,1.04
-03012,SUBA - CALLE 95,Zona C Av. Suba,150,7974,7563,1.05
-07105,MOVISTAR ARENA,Zona E NQS Central,150,7828,7414,1.06
-07006,General Santander,Zona G NQS Sur,150,7529,7312,1.03
-09103,Olaya,Zona H Caracas Sur,150,7525,7116,1.06
-07005,ALQUERIA,Zona G NQS Sur,150,7490,7068,1.06
-07007,Cl38A sur - CENTRO MAYOR,Zona G NQS Sur,150,7294,6766,1.08
-03011,SUBA - CALLE 100,Zona C Av. Suba,150,7261,7014,1.04
-05005,Transversal 86,Zona F Av. Américas,150,7255,6963,1.04
-07200,Tygua-San José,Zona E NQS Central,150,7236,6809,1.06
-03005,SUBA - AV. BOYACA,Zona C Av. Suba,150,7175,6947,1.03
-02104,Calle 146,Zona B AutoNorte,150,7091,6803,1.04
-06001,Modelia,Zona K Calle 26,150,7088,6847,1.04
-07102,NQS Calle 75,Zona E NQS Central,150,7004,6790,1.03
-09005,Danubio,Zona H Caracas Sur,150,6954,6757,1.03
-03010,PUENTE LARGO,Zona C Av. Suba,150,6937,6679,1.04
+02200,Alcalá – Colegio S. Tomás Dominicos,Zona B AutoNorte,153,22365,21519,1.04
+09127,Temporal Flores,Zona A Caracas,153,21771,20674,1.05
+10006,SAN VICTORINO - NEOS CENTRO,Zona L Carrera 10,153,21522,19680,1.09
+09126,Temporal Marly,Zona A Caracas,115,21153,19761,1.07
+10002,Av. Primero de Mayo,Zona L Carrera 10,153,20312,19634,1.03
+02202,Calle 127,Zona B AutoNorte,153,19552,18631,1.05
+10009,Museo Nacional - FNG,Zona L Carrera 10,153,19444,18681,1.04
+02304,Heroes - Gel hada,Zona B AutoNorte,153,19239,18259,1.05
+05002,Tintal,Zona F Av. Américas,153,18058,17502,1.03
+57503,Ampliacion San Mateo,Zona G NQS Sur,153,17982,17250,1.04
+09130,Temporal Avenida 39,Zona A Caracas,153,17352,16528,1.05
+09125,Temporal Calle 57,Zona A Caracas,153,17101,16108,1.06
+05105,Pradera – Plaza Central,Zona F Av. Américas,153,15996,14714,1.09
+09001,Molinos,Zona H Caracas Sur,153,15066,14598,1.03
+09114,Calle 26,Zona A Caracas,153,14993,14384,1.04
+02302,Virrey - Cendiatra,Zona B AutoNorte,153,14555,13892,1.05
+02502,Terminal,Zona B AutoNorte,153,14500,13481,1.08
+02204,Pepe Sierra Universidad UTEL,Zona B AutoNorte,153,14405,13869,1.04
+02303,Calle 85 - GATO DUMAS,Zona B AutoNorte,153,13789,13089,1.05
+07103,AV. CHILE,Zona E NQS Central,153,13722,13058,1.05
+10001,Country Sur,Zona L Carrera 10,153,13363,13042,1.02
+03002,SUBA - TV- 91,Zona C Av. Suba,153,13216,12585,1.05
+07107,U. NACIONAL,Zona E NQS Central,153,13037,12505,1.04
+07110,PALOQUEMAO,Zona E NQS Central,153,13025,12365,1.05
+06111,Universidades – CityU,Zona K Calle 26,153,12899,12389,1.04
+02205,Calle 106 - Explora Maletas,Zona B AutoNorte,153,12610,12016,1.05
+14005,Las Aguas - Centro Colombo Americano,Zona J Eje Ambiental,153,12255,11531,1.06
+07505,LEON XIII,Zona G NQS Sur,153,12225,11452,1.07
+06101,El Tiempo - Camara de Comercio de Bogota,Zona K Calle 26,153,12187,11528,1.06
+02103,Mazurén,Zona B AutoNorte,153,12021,11600,1.04
+10007,Las Nieves,Zona L Carrera 10,153,11650,11108,1.05
+03006,NIZA - CALLE 127,Zona C Av. Suba,153,11507,11124,1.03
+07104,7 de Agosto,Zona E NQS Central,153,11251,10694,1.05
+09104,Restrepo,Zona H Caracas Sur,153,11119,10656,1.04
+07010,Bosa,Zona G NQS Sur,153,11107,10604,1.05
+07109,CAD,Zona E NQS Central,153,10921,10438,1.05
+02105,Calle 142,Zona B AutoNorte,153,10872,10451,1.04
+07111,NQS - RICAURTE,Zona E NQS Central,153,10377,9784,1.06
+07106,EL CAMPIN,Zona E NQS Central,153,10310,9734,1.06
+07112,COMUNEROS,Zona G NQS Sur,153,10102,9718,1.04
+07113,SANTA ISABEL,Zona G NQS Sur,153,9955,9556,1.04
+09004,Santa Lucía,Zona H Caracas Sur,153,9896,9547,1.04
+04104,Avenida 68,Zona D Calle 80,153,9720,9328,1.04
+09128,Temporal AV Jimenez - Inter Electricas,Zona A Caracas,153,9691,8754,1.11
+02201,Prado,Zona B AutoNorte,153,9630,9182,1.05
+04102,Avenida Boyaca,Zona D Calle 80,153,9434,8875,1.06
+07002,MADELENA,Zona G NQS Sur,153,9184,8701,1.06
+14004,Museo del Oro,Zona J Eje Ambiental,153,9139,8583,1.06
+06103,CAN - British Council,Zona K Calle 26,153,9048,8663,1.04
+02001,Centro Comercial Santa Fe,Zona B AutoNorte,153,8947,8433,1.06
+09100,Calle 40 Sur,Zona H Caracas Sur,153,8821,8486,1.04
+07004,VENECIA,Zona G NQS Sur,153,8777,8343,1.05
+04003,Avenida Ciudad de Cali,Zona D Calle 80,153,8547,8320,1.03
+06100,Av. Rojas – UNISALESIANA,Zona K Calle 26,153,8533,8243,1.04
+04108,Polo –  FINCOMERCIO,Zona D Calle 80,153,8460,8033,1.05
+05107,Américas - Cr.53,Zona F Av. Américas,153,8394,7968,1.05
+07001,PERDOMO,Zona G NQS Sur,153,8375,7977,1.05
+06102,Salitre El Greco - Vive Claro,Zona K Calle 26,153,8221,7709,1.07
+03009,Av. Suba- Calle 116,Zona C Av. Suba,153,8202,7847,1.05
+03001,LA CAMPIÑA,Zona C Av. Suba,153,8087,7764,1.04
+06002,Normandía,Zona K Calle 26,153,8082,7752,1.04
+03012,SUBA - CALLE 95,Zona C Av. Suba,153,7983,7570,1.05
+07105,MOVISTAR ARENA,Zona E NQS Central,153,7813,7401,1.06
+07006,General Santander,Zona G NQS Sur,153,7537,7320,1.03
+09103,Olaya,Zona H Caracas Sur,153,7520,7112,1.06
+07005,ALQUERIA,Zona G NQS Sur,153,7482,7059,1.06
+07007,Cl38A sur - CENTRO MAYOR,Zona G NQS Sur,153,7293,6764,1.08
+03011,SUBA - CALLE 100,Zona C Av. Suba,153,7261,7013,1.04
+05005,Transversal 86,Zona F Av. Américas,153,7247,6956,1.04
+07200,Tygua-San José,Zona E NQS Central,153,7246,6818,1.06
+03005,SUBA - AV. BOYACA,Zona C Av. Suba,153,7171,6943,1.03
+02104,Calle 146,Zona B AutoNorte,153,7090,6801,1.04
+06001,Modelia,Zona K Calle 26,153,7078,6838,1.04
+07102,NQS Calle 75,Zona E NQS Central,153,6972,6760,1.03
+09005,Danubio,Zona H Caracas Sur,153,6951,6754,1.03
+03010,PUENTE LARGO,Zona C Av. Suba,153,6931,6673,1.04
 05001,Patio Bonito,Zona F Av. Américas,76,6930,6566,1.06
-04101,Minuto de Dios,Zona D Calle 80,150,6918,6616,1.05
-05103,Marsella,Zona F Av. Américas,150,6858,6494,1.06
-09107,Hortúa,Zona H Caracas Sur,150,6806,6383,1.07
-14001,La Sabana,Zona F Calle 13,150,6454,5982,1.08
-06107,Ciudad Universitaria - Loteria de Bogota,Zona K Calle 26,150,6443,6114,1.05
-04002,Carrera 90,Zona D Calle 80,150,6422,6062,1.06
-07101,CASTELLANA,Zona E NQS Central,150,6343,6208,1.02
-06106,Corferias,Zona K Calle 26,150,6250,5840,1.07
-10008,San Diego,Zona L Carrera 10,150,6214,5902,1.05
-10010,San Bernardo,Zona L Carrera 10,150,5943,5599,1.06
-05102,Av. Américas - Av. Boyacá,Zona F Av. Américas,150,5933,5645,1.05
-04100,Carrera 77,Zona D Calle 80,150,5788,5563,1.04
-12007,Zona Industrial,Zona F Calle 13,150,5785,5496,1.05
-06104,Gobernación,Zona K Calle 26,150,5688,5452,1.04
-09105,Río Fucha,Zona H Caracas Sur,150,5673,5352,1.06
-12004,Carrera 22,Zona F Calle 13,150,5377,4991,1.08
-07108,Av. El Dorado,Zona E NQS Central,150,5340,5157,1.04
-12003,Ricaurte,Zona F Calle 13,150,5208,4921,1.06
-06109,Centro Memoria,Zona K Calle 26,150,5140,4917,1.05
-09110,AV Jimenez - Inter Electricas,Zona A Caracas,150,5135,4574,1.12
-07008,NQS - Calle 30 Sur,Zona G NQS Sur,150,5064,4817,1.05
-10005,Bicentenario,Zona L Carrera 10,150,4902,4718,1.04
-03013,RIO NEGRO,Zona C Av. Suba,150,4627,4406,1.05
-07201,Guatoque -Veraguas,Zona E NQS Central,150,4611,4422,1.04
-12001,Carrera 43 - COMAPAN,Zona F Calle 13,150,4546,4434,1.03
+04101,Minuto de Dios,Zona D Calle 80,153,6891,6589,1.05
+05103,Marsella,Zona F Av. Américas,153,6850,6486,1.06
+09107,Hortúa,Zona H Caracas Sur,153,6809,6385,1.07
+14001,La Sabana,Zona F Calle 13,153,6446,5974,1.08
+06107,Ciudad Universitaria - Loteria de Bogota,Zona K Calle 26,153,6428,6100,1.05
+04002,Carrera 90,Zona D Calle 80,153,6423,6063,1.06
+07101,CASTELLANA,Zona E NQS Central,153,6332,6198,1.02
+06106,Corferias,Zona K Calle 26,153,6260,5849,1.07
+10008,San Diego,Zona L Carrera 10,153,6214,5902,1.05
+10010,San Bernardo,Zona L Carrera 10,153,5938,5595,1.06
+05102,Av. Américas - Av. Boyacá,Zona F Av. Américas,153,5931,5642,1.05
+04100,Carrera 77,Zona D Calle 80,153,5789,5564,1.04
+12007,Zona Industrial,Zona F Calle 13,153,5784,5494,1.05
+06104,Gobernación,Zona K Calle 26,153,5683,5448,1.04
+09105,Río Fucha,Zona H Caracas Sur,153,5678,5356,1.06
+12004,Carrera 22,Zona F Calle 13,153,5380,4994,1.08
+07108,Av. El Dorado,Zona E NQS Central,153,5345,5161,1.04
+12003,Ricaurte,Zona F Calle 13,153,5204,4917,1.06
+06109,Centro Memoria,Zona K Calle 26,153,5134,4912,1.05
+09110,AV Jimenez - Inter Electricas,Zona A Caracas,153,5121,4563,1.12
+07008,NQS - Calle 30 Sur,Zona G NQS Sur,153,5066,4818,1.05
+10005,Bicentenario,Zona L Carrera 10,153,4896,4712,1.04
+07201,Guatoque -Veraguas,Zona E NQS Central,153,4625,4435,1.04
+03013,RIO NEGRO,Zona C Av. Suba,153,4624,4403,1.05
+12001,Carrera 43 - COMAPAN,Zona F Calle 13,153,4539,4428,1.03
 15002,Los Laureles,Zona Z Av. Cali Sur,108,4466,4290,1.04
-09101,Quiroga,Zona H Caracas Sur,150,4337,4132,1.05
-04004,La Granja,Zona D Calle 80,150,4332,4104,1.06
-02102,Calle 161,Zona B AutoNorte,150,4131,3961,1.04
-12002,CDS - Carrera 32,Zona F Calle 13,150,4036,3904,1.03
-09106,Nariño,Zona H Caracas Sur,150,3977,3833,1.04
-07506,DESPENSA,Zona G NQS Sur,150,3955,3669,1.08
-07003,SEVILLANA,Zona G NQS Sur,150,3793,3600,1.05
-04001,Quirigua,Zona D Calle 80,150,3767,3588,1.05
-10004,Policarpa,Zona L Carrera 10,150,3734,3510,1.06
-04105,Carrera 53,Zona D Calle 80,150,3520,3347,1.05
-09002,Consuelo,Zona H Caracas Sur,150,3321,3129,1.06
-09129,Temporal Calle 22,Zona A Caracas,129,3302,3124,1.06
-06105,Quinta Paredes,Zona K Calle 26,150,3252,3087,1.05
-12000,Puente Aranda,Zona F Calle 13,150,3185,3064,1.04
-10003,Ciudad Jardín,Zona L Carrera 10,150,3074,2944,1.04
-04103,Las Ferias,Zona D Calle 80,150,2955,2824,1.05
-04106,Carrera 47,Zona D Calle 80,150,2814,2664,1.06
-03003,21 ANGELES,Zona C Av. Suba,150,2586,2487,1.04
-08002,Biblioteca,Zona H Caracas Sur,150,2576,2468,1.04
+09101,Quiroga,Zona H Caracas Sur,153,4348,4142,1.05
+04004,La Granja,Zona D Calle 80,153,4330,4102,1.06
+02102,Calle 161,Zona B AutoNorte,153,4129,3959,1.04
+12002,CDS - Carrera 32,Zona F Calle 13,153,4034,3902,1.03
+09106,Nariño,Zona H Caracas Sur,153,3974,3830,1.04
+07506,DESPENSA,Zona G NQS Sur,153,3954,3669,1.08
+07003,SEVILLANA,Zona G NQS Sur,153,3794,3602,1.05
+04001,Quirigua,Zona D Calle 80,153,3768,3588,1.05
+10004,Policarpa,Zona L Carrera 10,153,3728,3504,1.06
+04105,Carrera 53,Zona D Calle 80,153,3517,3344,1.05
+09002,Consuelo,Zona H Caracas Sur,153,3314,3124,1.06
+09129,Temporal Calle 22,Zona A Caracas,132,3305,3127,1.06
+06105,Quinta Paredes,Zona K Calle 26,153,3251,3086,1.05
+12000,Puente Aranda,Zona F Calle 13,153,3180,3059,1.04
+10003,Ciudad Jardín,Zona L Carrera 10,153,3073,2943,1.04
+04103,Las Ferias,Zona D Calle 80,153,2955,2824,1.05
+04106,Carrera 47,Zona D Calle 80,153,2812,2663,1.06
+03003,21 ANGELES,Zona C Av. Suba,153,2586,2486,1.04
+08002,Biblioteca,Zona H Caracas Sur,153,2575,2467,1.04
 15003,Islandia,Zona Z Av. Cali Sur,107,2505,2379,1.05
 15001,Tibanica - Primavera,Zona Z Av. Cali Sur,108,2464,2355,1.05
-09003,Socorro,Zona H Caracas Sur,150,2438,2316,1.05
-06108,Concejo de Bogotá,Zona K Calle 26,150,2373,2266,1.05
-08001,Parque el Tunal,Zona H Caracas Sur,150,2369,2293,1.03
-03007,HUMEDAL CORDOBA,Zona C Av. Suba,150,2045,1966,1.04
-05101,Mandalay - Cr.73,Zona F Av. Américas,150,2033,1940,1.05
-03014,SAN MARTIN,Zona C Av. Suba,150,1313,1263,1.04
-04107,Escuela Militar,Zona D Calle 80,150,1112,1047,1.06
-03004,GRATAMIRA,Zona C Av. Suba,150,749,719,1.04
-50003,Corral Molinos,Zona H Caracas Sur,150,234,233,1.01
-02305,Bicicletero Portal Norte,Zona B AutoNorte,149,33,32,1.01
+09003,Socorro,Zona H Caracas Sur,153,2436,2315,1.05
+08001,Parque el Tunal,Zona H Caracas Sur,153,2373,2297,1.03
+06108,Concejo de Bogotá,Zona K Calle 26,153,2370,2263,1.05
+03007,HUMEDAL CORDOBA,Zona C Av. Suba,153,2047,1967,1.04
+05101,Mandalay - Cr.73,Zona F Av. Américas,153,2032,1940,1.05
+03014,SAN MARTIN,Zona C Av. Suba,153,1311,1261,1.04
+04107,Escuela Militar,Zona D Calle 80,153,1111,1046,1.06
+03004,GRATAMIRA,Zona C Av. Suba,153,749,719,1.04
+50003,Corral Molinos,Zona H Caracas Sur,153,234,233,1.01
+02305,Bicicletero Portal Norte,Zona B AutoNorte,152,32,32,1.01
 08100,Portal Tunal Cable,Zona H Caracas Sur,55,2,1,1.21
 50004,Corral Avenida Ciudad de Cali,Zona D Calle 80,1,1,1,1.0
 50006,Corral Carrera 77,Zona D Calle 80,1,1,1,1.0

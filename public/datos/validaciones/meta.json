@@ -3,12 +3,8 @@
   "componente": "troncal",
   "desde": "2026-07-01",
   "hasta": "2026-11-30",
-  "dias_incluidos": 150,
-  "dias_faltantes": [
-    "2026-07-11",
-    "2026-07-30",
-    "2026-07-31"
-  ],
+  "dias_incluidos": 153,
+  "dias_faltantes": [],
   "festivos": [
     "2026-07-13",
     "2026-07-20",
@@ -19,6 +15,6 @@
     "2026-11-16"
   ],
   "estaciones": 156,
-  "validaciones_total": 225827906,
-  "generado": "2026-12-10T17:15Z"
+  "validaciones_total": 230507705,
+  "generado": "2026-12-10T19:53Z"
 }
