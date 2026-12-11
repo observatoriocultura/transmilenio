@@ -18,6 +18,13 @@ import { RouterLink } from 'vue-router'
         los datos abiertos de TransMilenio.
       </p>
     </RouterLink>
+    <RouterLink to="/redes" class="tarjeta enlace-tarjeta">
+      <h2>Escucha social en redes</h2>
+      <p class="nota">
+        Qué publica TransMilenio en X, Instagram y TikTok, qué le responden y cómo aparece colarse en esa
+        conversación, con los hitos de noviembre y diciembre de 2026.
+      </p>
+    </RouterLink>
   </div>
 </template>
 
