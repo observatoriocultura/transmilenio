@@ -23,6 +23,16 @@ const POSTURAS = [
   { id: 'narra_informa', nombre: 'Lo narra o informa', color: C.aqua },
 ]
 const NOMBRE_POSTURA = Object.fromEntries(POSTURAS.map((p) => [p.id, p.nombre]))
+// Emociones agrupadas para las gráficas: miedo y tristeza son pocas y van juntas.
+// Orden validado con el validador de dataviz (2026-12-11).
+const EMO_GRUPOS = [
+  { id: 'ira', ids: ['ira'], nombre: 'Ira', color: C.rojo },
+  { id: 'frustracion', ids: ['frustracion'], nombre: 'Frustración', color: C.amarillo },
+  { id: 'miedo_tristeza', ids: ['miedo', 'tristeza'], nombre: 'Miedo o tristeza', color: C.azul },
+  { id: 'humor', ids: ['humor'], nombre: 'Humor', color: C.violeta },
+  { id: 'alegria_orgullo', ids: ['alegria_orgullo'], nombre: 'Alegría u orgullo', color: C.aqua },
+  { id: 'ninguna', ids: ['ninguna'], nombre: 'Sin emoción clara', color: C.gris },
+]
 const EMOCIONES = { ira: 'Ira', frustracion: 'Frustración', miedo: 'Miedo', tristeza: 'Tristeza', alegria_orgullo: 'Alegría u orgullo', humor: 'Humor', ninguna: 'Ninguna' }
 // Los cinco temas con color; el resto va en gris como «Otros temas».
 const TEMAS_COLOR = [
@@ -176,7 +186,38 @@ const opcionesTemasDia = computed(() => {
   }
 })
 
+const opcionesEmocionesDia = computed(() => ({
+  chart: { type: 'column' },
+  xAxis: { type: 'datetime', plotBands: bandasSaturadas.value },
+  yAxis: { title: { text: null }, max: 100, labels: { format: '{value} %' } },
+  legend: { align: 'left', verticalAlign: 'top' },
+  tooltip: { shared: true, xDateFormat: '%A %e de %B', pointFormat: '<span style="color:{series.color}">●</span> {series.name}: <b>{point.percentage:.0f} %</b> ({point.y})<br/>' },
+  plotOptions: { column: { stacking: 'percent', borderWidth: 0, pointPadding: 0.04, groupPadding: 0.04 } },
+  series: EMO_GRUPOS.map((g) => {
+    const m = porDia(relevantes.value.filter((r) => g.ids.includes(r.emo)))
+    return { name: g.nombre, color: g.color, data: dias.value.map((d) => [ts(d), m.get(d) ?? 0]) }
+  }),
+}))
+
+const emo = computed(() => {
+  const n = (filas, ids) => suma(filas.filter((r) => ids.includes(r.emo)))
+  const nov = relevantes.value.filter((r) => r.dia < '2026-12-01')
+  const dic = relevantes.value.filter((r) => r.dia >= '2026-12-01')
+  return {
+    iraNov: pct(n(nov, ['ira']), suma(nov)), iraDic: pct(n(dic, ['ira']), suma(dic)),
+    fruNov: pct(n(nov, ['frustracion']), suma(nov)), fruDic: pct(n(dic, ['frustracion']), suma(dic)),
+  }
+})
+
 // Mini gráficas del hito seleccionado
+const topEmociones = (conteos, k = 4) => {
+  const tot = Object.values(conteos).reduce((a, b) => a + b, 0)
+  return EMO_GRUPOS.map((g) => ({ ...g, n: g.ids.reduce((s, i) => s + (conteos[i] ?? 0), 0) }))
+    .filter((g) => g.n)
+    .sort((a, b) => b.n - a.n)
+    .slice(0, k)
+    .map((g) => ({ ...g, p: pct(g.n, tot) }))
+}
 const barraSent = (conteos) => {
   const total = SENT.reduce((s, x) => s + (conteos[x.id] ?? 0), 0)
   return SENT.map((x) => ({ ...x, n: conteos[x.id] ?? 0, p: pct(conteos[x.id] ?? 0, total) }))
@@ -457,6 +498,14 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
               <span class="mini-barra__valor">{{ t.p }} %</span>
             </div>
           </div>
+          <div>
+            <div class="mini__titulo">Qué emoción expresan</div>
+            <div v-for="e in topEmociones(hito.emociones)" :key="e.id" class="mini-barra">
+              <span class="mini-barra__nombre">{{ e.nombre }}</span>
+              <span class="mini-barra__pista"><span :style="{ width: `${e.p}%`, background: e.color }" /></span>
+              <span class="mini-barra__valor">{{ e.p }} %</span>
+            </div>
+          </div>
           <div v-if="Object.keys(hito.posturas).length">
             <div class="mini__titulo">Postura frente a colarse</div>
             <div v-for="(n, p) in hito.posturas" :key="p" class="mini-barra">
@@ -473,6 +522,16 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
         <h2>De qué se habla cada día</h2>
         <p class="nota">Porcentaje de los mensajes que hablan del sistema, por tema principal. Los cinco temas más frecuentes van en color.</p>
         <Grafica :opciones="opcionesTemasDia" :alto="320" descripcion="Columnas apiladas al 100 % con la participación diaria de cada tema." />
+      </div>
+
+      <div class="tarjeta bloque">
+        <h2>Qué emoción se expresa cada día</h2>
+        <p class="nota">
+          Porcentaje de los mensajes que hablan del sistema, según la emoción que expresan. La ira pasa del
+          {{ emo.iraNov }} % en noviembre al {{ emo.iraDic }} % en diciembre; la frustración, del {{ emo.fruNov }} % al
+          {{ emo.fruDic }} %.
+        </p>
+        <Grafica :opciones="opcionesEmocionesDia" :alto="320" descripcion="Columnas apiladas al 100 % con la participación diaria de cada emoción." />
       </div>
     </section>
 
@@ -584,6 +643,7 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
           <ul class="lista">
             <li><b>Cada mensaje lo leyeron dos programas de inteligencia artificial, cada uno por su cuenta</b> (dos versiones de Gemini, de Google). Los dos le pusieron las mismas etiquetas, escogidas de una lista fija: de qué habla, qué opina de colarse, si habla bien o mal del sistema y qué emoción expresa.</li>
             <li><b>Casi siempre coincidieron.</b> En {{ Math.round(meta.concordancia.postura) }} de cada 100 mensajes dijeron lo mismo sobre colarse, y en {{ Math.round(meta.concordancia.sentimiento) }} de cada 100, lo mismo sobre si el mensaje habla bien o mal del sistema. En los {{ numero(meta.arbitradas) }} mensajes en que no coincidieron, un tercer programa ({{ meta.modelos.arbitro }}) los leyó y decidió.</li>
+            <li><b>La emoción es la etiqueta menos segura.</b> Los dos programas coincidieron en {{ Math.round(meta.concordancia.emocion) }} de cada 100 mensajes, y ahí no hubo tercer programa: vale la del primero. Sirve para ver tendencias, no para cifras finas.</li>
             <li><b>Las respuestas se leyeron junto con el mensaje al que responden</b>, porque muchas solo se entienden con ese contexto.</li>
             <li><b>El tablero no muestra quién escribió cada mensaje.</b> Solo se citan textualmente TransMilenio, los medios y los cargos públicos; lo demás va resumido.</li>
           </ul>
