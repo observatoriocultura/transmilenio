@@ -1,0 +1,152 @@
+i,estacion_cod,estacion,nombre_corto,troncal,tipo,priorizada,latitud,longitud,num_vag,num_acc
+0,02000,Portal Norte - Unicervantes,Portal Norte,AutoNorte,Portal,1,4.754623,-74.046045,1,1
+1,05000,Portal Américas,Portal Américas,Av. Américas,Portal,1,4.629381,-74.173058,1,1
+2,03000,Portal Suba,Portal Suba,Av. Suba,Portal,1,4.746815,-74.094279,1,1
+3,07000,Portal Sur JFK Coop. Financiera,Portal Sur,NQS Sur,Portal,1,4.59694,-74.169298,1,2
+4,04000,Cabecera Calle 80,Portal 80,Calle 80,Portal,1,4.709829,-74.110506,1,1
+5,09000,Cabecera Usme,Portal Usme,Caracas Sur,Portal,1,4.531715,-74.119391,1,1
+6,06000,Portal El Dorado - C.C. NUESTRO BOGOTA,Portal El Dorado,Calle 26,Portal,1,4.681622,-74.121398,1,1
+7,10000,Portal 20 de Julio,Portal 20 de Julio,Carrera 10,Portal,1,4.565718,-74.097008,1,1
+8,02300,Calle 100 - Marketmedios,Calle 100,AutoNorte,Sencilla,1,4.683949,-74.057712,3,2
+9,08000,Portal Tunal,Portal Tunal,Caracas Sur,Portal,1,4.569571,-74.13924,1,2
+10,07503,SAN MATEO - C.C. UNISUR,SAN MATEO - C.C. UNISUR,NQS Sur,Intermedia,0,4.585961,-74.20545,3,3
+11,05100,Banderas P. Central,Banderas,Av. Américas,Intermedia,1,4.631295,-74.14577,4,2
+12,09122,Calle 72 - Areandina,Calle 72 - Areandina,Caracas,Sencilla,0,4.658238,-74.062068,3,2
+13,50008,Corral Portal Dorado,Corral Portal Dorado,Calle 26,Sin dato en la capa,0,,,,
+14,09123,Calle 76,Calle 76,Caracas,Sencilla,0,4.663029,-74.061261,3,2
+15,02101,Toberin,Toberin,AutoNorte,Sencilla,0,4.746185,-74.047255,5,1
+16,07504,TERREROS,Terreros,NQS Sur,Sencilla,1,4.588963,-74.199523,3,1
+17,09131,Marly - Calle 57,Marly - Calle 57,Caracas,Sin dato en la capa,0,,,,
+18,02200,Alcalá – Colegio S. Tomás Dominicos,Alcalá,AutoNorte,Sencilla,1,4.721158,-74.051459,3,2
+19,09127,Temporal Flores,Temporal Flores,Caracas,Sin dato en la capa,0,,,,
+20,10006,SAN VICTORINO - NEOS CENTRO,San Victorino,Carrera 10,Sencilla,1,4.601029,-74.077422,3,2
+21,09126,Temporal Marly,Temporal Marly,Caracas,Sin dato en la capa,0,,,,
+22,10002,Av. Primero de Mayo,Av. 1 de Mayo,Carrera 10,Intermedia,1,4.576939,-74.093709,3,2
+23,02202,Calle 127,Calle 127,AutoNorte,Sencilla,0,4.70464,-74.054225,2,1
+24,10009,Museo Nacional - FNG,Museo Nacional - FNG,Carrera 10,Sencilla,0,4.615245,-74.06922,2,1
+25,02304,Heroes - Gel hada,Heroes - Gel hada,AutoNorte,Sencilla,0,4.668136,-74.06031,3,1
+26,05002,Tintal,Biblioteca Tintal,Av. Américas,Sencilla,1,4.637908,-74.159352,2,2
+27,57503,Ampliacion San Mateo,Ampliacion San Mateo,NQS Sur,Sin dato en la capa,0,,,,
+28,09130,Temporal Avenida 39,Temporal Avenida 39,Caracas,Sin dato en la capa,0,,,,
+29,09125,Temporal Calle 57,Temporal Calle 57,Caracas,Sin dato en la capa,0,,,,
+30,05105,Pradera – Plaza Central,Pradera – Plaza Central,Av. Américas,Sencilla,0,4.628506,-74.118677,2,1
+31,09001,Molinos,Molinos,Caracas Sur,Intermedia,1,4.557065,-74.121828,2,2
+32,09114,Calle 26,Calle 26,Caracas,Sencilla,0,4.616652,-74.072158,3,2
+33,02302,Virrey - Cendiatra,Virrey - Cendiatra,AutoNorte,Sencilla,0,4.675997,-74.05902,3,1
+34,02502,Terminal,Terminal,AutoNorte,Sencilla,0,4.768819,-74.043573,1,1
+35,02204,Pepe Sierra Universidad UTEL,Pepe Sierra Universidad UTEL,AutoNorte,Sencilla,0,4.698127,-74.055309,2,1
+36,02303,Calle 85 - GATO DUMAS,Calle 85 - GATO DUMAS,AutoNorte,Sencilla,0,4.672313,-74.059644,4,1
+37,07103,AV. CHILE,AV. CHILE,NQS Central,Sencilla,0,4.666353,-74.074575,3,2
+38,10001,Country Sur,Country Sur,Carrera 10,Sencilla,0,4.571417,-74.098634,2,2
+39,03002,SUBA - TV- 91,SUBA - TV- 91,Av. Suba,Sencilla,0,4.738937,-74.086992,4,2
+40,07107,U. NACIONAL,U. NACIONAL,NQS Central,Sencilla,0,4.637121,-74.079326,3,2
+41,07110,PALOQUEMAO,PALOQUEMAO,NQS Central,Sencilla,0,4.616922,-74.089553,2,1
+42,06111,Universidades – CityU,Universidades – CityU,Calle 26,Intercambio,0,4.604646,-74.067316,2,2
+43,02205,Calle 106 - Explora Maletas,Calle 106 - Explora Maletas,AutoNorte,Sencilla,0,4.692983,-74.056182,4,1
+44,14005,Las Aguas - Centro Colombo Americano,Las Aguas - Centro Colombo Americano,Eje Ambiental,Intercambio,0,4.60258,-74.068401,1,3
+45,07505,LEON XIII,LEON XIII,NQS Sur,Sencilla,0,4.592173,-74.193135,2,1
+46,06101,El Tiempo - Camara de Comercio de Bogota,El Tiempo - Camara de Comercio de Bogota,Calle 26,Sencilla,0,4.657067,-74.105647,2,1
+47,02103,Mazurén,Mazurén,AutoNorte,Sencilla,0,4.734589,-74.049226,5,1
+48,10007,Las Nieves,Las Nieves,Carrera 10,Sencilla,0,4.606065,-74.074327,2,2
+49,03006,NIZA - CALLE 127,NIZA - CALLE 127,Av. Suba,Sencilla,0,4.712001,-74.072307,2,2
+50,07104,7 de Agosto,7 de Agosto,NQS Central,Sencilla,0,4.657295,-74.077686,2,1
+51,09104,Restrepo,Restrepo,Caracas Sur,Sencilla,0,4.581849,-74.101429,2,2
+52,07010,Bosa,Bosa,NQS Sur,Sencilla,0,4.596888,-74.181225,2,2
+53,07109,CAD,CAD,NQS Central,Sencilla,0,4.623416,-74.084181,2,2
+54,02105,Calle 142,Calle 142,AutoNorte,Sencilla,0,4.72685,-74.050503,4,1
+55,07111,NQS - RICAURTE,NQS - RICAURTE,NQS Central,Intercambio,0,4.611684,-74.093866,3,2
+56,07106,EL CAMPIN,EL CAMPIN,NQS Central,Sencilla,0,4.645398,-74.07871,2,2
+57,09110,AV Jimenez - Inter Electricas,AV Jimenez - Inter Electricas,Caracas,Intercambio,0,4.602867,-74.08041,3,2
+58,07112,COMUNEROS,COMUNEROS,NQS Sur,Sencilla,0,4.60425,-74.099861,2,2
+59,07113,SANTA ISABEL,SANTA ISABEL,NQS Sur,Sencilla,0,4.601675,-74.102618,2,1
+60,09004,Santa Lucía,Santa Lucía,Caracas Sur,Sencilla,0,4.570968,-74.124709,2,2
+61,04104,Avenida 68,Avenida 68,Calle 80,Sencilla,0,4.686101,-74.080769,2,1
+62,09128,Temporal AV Jimenez - Inter Electricas,Temporal AV Jimenez - Inter Electricas,Caracas,Sin dato en la capa,0,,,,
+63,02201,Prado,Prado,AutoNorte,Sencilla,0,4.714558,-74.052558,3,1
+64,04102,Avenida Boyaca,Avenida Boyaca,Calle 80,Sencilla,0,4.693933,-74.087132,2,1
+65,07002,MADELENA,MADELENA,NQS Sur,Sencilla,0,4.596281,-74.156881,2,1
+66,14004,Museo del Oro,Museo del Oro,Eje Ambiental,Sencilla,0,4.601153,-74.072908,1,2
+67,06103,CAN - British Council,CAN - British Council,Calle 26,Sencilla,0,4.646876,-74.099046,2,1
+68,02001,Centro Comercial Santa Fe,Centro Comercial Santa Fe,AutoNorte,Sencilla,0,4.763337,-74.044444,1,1
+69,09100,Calle 40 Sur,Calle 40 Sur,Caracas Sur,Intermedia,0,4.575794,-74.120079,3,2
+70,07004,VENECIA,VENECIA,NQS Sur,Sencilla,0,4.595563,-74.142649,2,1
+71,04003,Avenida Ciudad de Cali,Avenida Ciudad de Cali,Calle 80,Intermedia,0,4.702483,-74.10029,2,1
+72,06100,Av. Rojas – UNISALESIANA,Av. Rojas – UNISALESIANA,Calle 26,Sencilla,0,4.661944,-74.108772,3,1
+73,04108,Polo –  FINCOMERCIO,Polo,Calle 80,Sencilla,1,4.670163,-74.064339,3,1
+74,05107,Américas - Cr.53,Américas - Cr.53,Av. Américas,Sencilla,0,4.62785,-74.111584,2,1
+75,07001,PERDOMO,PERDOMO,NQS Sur,Sencilla,0,4.595788,-74.16497,2,1
+76,06102,Salitre El Greco - Vive Claro,Salitre El Greco - Vive Claro,Calle 26,Sencilla,0,4.650865,-74.101649,2,1
+77,03009,Av. Suba- Calle 116,Av. Suba- Calle 116,Av. Suba,Sencilla,0,4.699241,-74.069844,2,1
+78,03001,LA CAMPIÑA,LA CAMPIÑA,Av. Suba,Sencilla,0,4.742654,-74.0912,3,1
+79,06002,Normandía,Normandía,Calle 26,Sencilla,0,4.669009,-74.11328,2,1
+80,03012,SUBA - CALLE 95,SUBA - CALLE 95,Av. Suba,Sencilla,0,4.684695,-74.063218,2,1
+81,07105,MOVISTAR ARENA,MOVISTAR ARENA,NQS Central,Sencilla,0,4.65004,-74.078362,2,1
+82,07006,General Santander,General Santander,NQS Sur,Intermedia,0,4.593551,-74.129545,3,1
+83,09103,Olaya,Olaya,Caracas Sur,Sencilla,0,4.578915,-74.107364,3,1
+84,07005,ALQUERIA,ALQUERIA,NQS Sur,Sencilla,0,4.59427,-74.13427,2,1
+85,07007,Cl38A sur - CENTRO MAYOR,Cl38A sur - CENTRO MAYOR,NQS Sur,Sencilla,0,4.593809,-74.123755,2,1
+86,03011,SUBA - CALLE 100,SUBA - CALLE 100,Av. Suba,Sencilla,0,4.686968,-74.064443,2,1
+87,05005,Transversal 86,Transversal 86,Av. Américas,Sencilla,0,4.634195,-74.152068,2,1
+88,07200,Tygua-San José,Tygua-San José,NQS Central,Sencilla,0,4.599787,-74.088761,2,2
+89,03005,SUBA - AV. BOYACA,SUBA - AV. BOYACA,Av. Suba,Sencilla,0,4.721267,-74.074712,2,2
+90,02104,Calle 146,Calle 146,AutoNorte,Sencilla,0,4.730891,-74.049811,3,1
+91,06001,Modelia,Modelia,Calle 26,Sencilla,0,4.675025,-74.117147,2,1
+92,07102,NQS Calle 75,Calle 75 Zona M,NQS Central,Sencilla,1,4.670151,-74.071305,2,1
+93,09005,Danubio,Danubio,Caracas Sur,Sencilla,1,4.543654,-74.120852,0,2
+94,03010,PUENTE LARGO,PUENTE LARGO,Av. Suba,Sencilla,0,4.693401,-74.067209,2,1
+95,05001,Patio Bonito,Patio Bonito,Av. Américas,Sencilla,0,4.63318,-74.164614,2,2
+96,04101,Minuto de Dios,Minuto de Dios,Calle 80,Sencilla,0,4.696882,-74.091933,2,1
+97,05103,Marsella,Marsella,Av. Américas,Sencilla,0,4.629677,-74.130164,3,1
+98,09107,Hortúa,Hortúa,Caracas Sur,Sencilla,0,4.590847,-74.090246,2,2
+99,14001,La Sabana,La Sabana,Calle 13,Sencilla,0,4.605421,-74.081894,2,2
+100,06107,Ciudad Universitaria - Loteria de Bogota,Ciudad Universitaria - Loteria de Bogota,Calle 26,Sencilla,0,4.630875,-74.083527,2,2
+101,04002,Carrera 90,Carrera 90,Calle 80,Sencilla,0,4.704666,-74.10457,2,1
+102,07101,CASTELLANA,CASTELLANA,NQS Central,Sencilla,0,4.675611,-74.064443,4,1
+103,06106,Corferias,Corferias,Calle 26,Sencilla,0,4.634306,-74.089701,2,1
+104,10008,San Diego,San Diego,Carrera 10,Sencilla,0,4.610899,-74.0715,2,2
+105,10010,San Bernardo,San Bernardo,Carrera 10,Sencilla,0,4.590196,-74.084327,2,2
+106,05102,Av. Américas - Av. Boyacá,Av. Américas - Av. Boyacá,Av. Américas,Sencilla,0,4.630118,-74.134225,2,1
+107,04100,Carrera 77,Carrera 77,Calle 80,Intermedia,0,4.699151,-74.096018,4,2
+108,12007,Zona Industrial,Zona Industrial,Calle 13,Sencilla,0,4.620325,-74.098686,2,2
+109,06104,Gobernación,Gobernación,Calle 26,Sencilla,0,4.64283,-74.096538,2,1
+110,09105,Río Fucha,Río Fucha,Caracas Sur,Sencilla,0,4.582973,-74.099402,2,1
+111,12004,Carrera 22,Carrera 22,Calle 13,Sencilla,0,4.609735,-74.086795,2,2
+112,07108,Av. El Dorado,Av. El Dorado,NQS Central,Sencilla,0,4.630668,-74.079879,2,1
+113,12003,Ricaurte,Ricaurte,Calle 13,Intercambio,0,4.613018,-74.090476,6,2
+114,06109,Centro Memoria,Centro Memoria,Calle 26,Sencilla,0,4.620465,-74.076321,2,2
+115,07008,NQS - Calle 30 Sur,NQS - Calle 30 Sur,NQS Sur,Sencilla,0,4.594798,-74.117881,2,1
+116,10005,Bicentenario,Bicentenario,Carrera 10,Intermedia,0,4.594021,-74.081835,3,1
+117,07201,Guatoque -Veraguas,Guatoque -Veraguas,NQS Central,Sencilla,0,4.604171,-74.094933,2,1
+118,03013,RIO NEGRO,RIO NEGRO,Av. Suba,Sencilla,0,4.680351,-74.064817,2,1
+119,12001,Carrera 43 - COMAPAN,Carrera 43 - COMAPAN,Calle 13,Sencilla,0,4.622782,-74.101438,2,2
+120,15002,Los Laureles,Los Laureles,Av. Cali Sur,Sin dato en la capa,0,,,,
+121,09101,Quiroga,Quiroga,Caracas Sur,Sencilla,0,4.57681,-74.114381,2,1
+122,04004,La Granja,La Granja,Calle 80,Sin dato en la capa,0,,,,
+123,02102,Calle 161,Calle 161,AutoNorte,Sencilla,0,4.741915,-74.048,4,1
+124,12002,CDS - Carrera 32,CDS - Carrera 32,Calle 13,Sencilla,0,4.616136,-74.09395,2,2
+125,09106,Nariño,Nariño,Caracas Sur,Sencilla,0,4.586285,-74.093925,2,1
+126,07506,DESPENSA,DESPENSA,NQS Sur,Sencilla,0,4.594594,-74.188112,2,1
+127,07003,SEVILLANA,SEVILLANA,NQS Sur,Sencilla,0,4.595107,-74.14741,2,1
+128,04001,Quirigua,Quirigua,Calle 80,Sencilla,0,4.706725,-74.108739,1,1
+129,10004,Policarpa,Policarpa,Carrera 10,Sencilla,0,4.586116,-74.087017,2,2
+130,04105,Carrera 53,Carrera 53,Calle 80,Sencilla,0,4.681805,-74.077421,1,1
+131,09002,Consuelo,Consuelo,Caracas Sur,Sencilla,0,4.560227,-74.123874,2,1
+132,09129,Temporal Calle 22,Temporal Calle 22,Caracas,Sin dato en la capa,0,,,,
+133,06105,Quinta Paredes,Quinta Paredes,Calle 26,Sencilla,0,4.637504,-74.093132,2,1
+134,12000,Puente Aranda,Puente Aranda,Calle 13,Sencilla,0,4.62567,-74.104639,2,1
+135,10003,Ciudad Jardín,Ciudad Jardín,Carrera 10,Sencilla,0,4.581543,-74.090352,2,1
+136,04103,Las Ferias,Las Ferias,Calle 80,Sencilla,0,4.690886,-74.084601,1,1
+137,04106,Carrera 47,Carrera 47,Calle 80,Sencilla,0,4.677756,-74.073255,2,1
+138,03003,21 ANGELES,21 ANGELES,Av. Suba,Sencilla,0,4.735508,-74.080987,2,1
+139,08002,Biblioteca,Biblioteca,Caracas Sur,Sencilla,0,4.570304,-74.130389,1,1
+140,15003,Islandia,Islandia,Av. Cali Sur,Sin dato en la capa,0,,,,
+141,15001,Tibanica - Primavera,Tibanica - Primavera,Av. Cali Sur,Sin dato en la capa,0,,,,
+142,09003,Socorro,Socorro,Caracas Sur,Sencilla,0,4.564653,-74.125584,2,1
+143,08001,Parque el Tunal,Parque el Tunal,Caracas Sur,Sencilla,0,4.568327,-74.135415,1,2
+144,06108,Concejo de Bogotá,Concejo de Bogotá,Calle 26,Sencilla,0,4.625987,-74.08029,2,1
+145,03007,HUMEDAL CORDOBA,HUMEDAL CORDOBA,Av. Suba,Sencilla,0,4.70669,-74.071174,2,1
+146,05101,Mandalay - Cr.73,Mandalay - Cr.73,Av. Américas,Sencilla,0,4.630864,-74.141298,2,1
+147,03014,SAN MARTIN,SAN MARTIN,Av. Suba,Sencilla,0,4.67639,-74.067177,2,1
+148,04107,Escuela Militar,Escuela Militar,Calle 80,Sencilla,0,4.675535,-74.069802,2,1
+149,03004,GRATAMIRA,GRATAMIRA,Av. Suba,Sencilla,0,4.727456,-74.074723,2,1
+150,50003,Corral Molinos,Corral Molinos,Caracas Sur,Sin dato en la capa,0,,,,

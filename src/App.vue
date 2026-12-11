@@ -1,5 +1,7 @@
 <script setup>
-import { RouterView } from 'vue-router'
+import { RouterView, useRoute } from 'vue-router'
+
+const route = useRoute()
 
 const logo = `${import.meta.env.BASE_URL}marca/logo-transmilenio-blanco.png`
 </script>
@@ -17,7 +19,7 @@ const logo = `${import.meta.env.BASE_URL}marca/logo-transmilenio-blanco.png`
       </div>
     </div>
   </header>
-  <main id="contenido" class="contenedor">
+  <main id="contenido" class="contenedor" :class="{ 'contenedor--ancho': route.meta.ancho }">
     <RouterView />
   </main>
   <footer class="pie">

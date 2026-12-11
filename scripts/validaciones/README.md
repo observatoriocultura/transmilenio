@@ -9,6 +9,7 @@ Bajan los datos abiertos del [portal de validaciones de TransMilenio](https://va
 | `exportar_sitio.py` | Lee los agregados y escribe los CSV y el JSON del tablero en `public/datos/validaciones/`. |
 | `comparabilidad.py` | Indicadores por estación y por par (volumen, ritmo semanal, perfil horario, perfil de usuario, carga por torniquete) y la proporción semanal entre las dos estaciones de cada par. |
 | `exportar_comparabilidad.py` | Escribe `public/datos/comparabilidad/comparabilidad.json`, que lee la página `/comparabilidad`: variación semanal y tendencia de la proporción de cada par, en todo el día y por franja (hora pico y resto del día). |
+| `exportar_explorador.py` | Escribe en `public/datos/explorador/` los datos del tablero de validaciones (`/validaciones/resumen`, `/comparar` y `/encuesta`): validaciones por estación, mes, día de la semana, hora y perfil, y la base publicada de la encuesta 2025 de las 20 estaciones priorizadas. Con `--extras` escribe también tarjetas-día y entradas y salidas por torniquete. Diccionario en `docs/explorador-diccionario.md`. |
 | `verificar_hash.py` | Revisa sobre los archivos diarios originales si el código de la tarjeta se mantiene entre estaciones y entre días. Solo imprime conteos y proporciones: ningún código sale del script. |
 
 ## Tablas agregadas (`datos-locales/agregados/<tabla>/AAAAMMDD.parquet`)

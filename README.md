@@ -9,6 +9,7 @@ Sitio: https://observatoriocultura.github.io/transmilenio/ (se publica solo con 
 | Producto | Ruta del sitio | Datos | Scripts |
 |---|---|---|---|
 | Validaciones por estación | `/validaciones` | `public/datos/validaciones/` | `scripts/validaciones/` |
+| Tablero de validaciones: resumen con filtros, comparar estaciones y encuesta 2025 | `/validaciones/resumen` | `public/datos/explorador/` | `scripts/validaciones/exportar_explorador.py` |
 
 ## Estructura
 
@@ -53,9 +54,13 @@ python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt
 
 # 2. Exportar los archivos del sitio
 .venv/bin/python scripts/validaciones/exportar_sitio.py --desde 2026-07-01 --hasta 2026-11-30
+
+# 3. Exportar los cubos del tablero (pide además la capa de estaciones y la base de la encuesta 2025)
+TM_CAPA_ESTACIONES=datos-locales/estaciones_troncales.csv TM_ENCUESTA_2025=datos-locales/datos_encuestas_2025.xlsx \
+  .venv/bin/python scripts/validaciones/exportar_explorador.py --desde 2026-07-01 --hasta 2026-11-30
 ```
 
-Los agregados quedan en `datos-locales/agregados/` (o donde indique `TM_AGREGADOS`). Detalle de los scripts en `scripts/validaciones/README.md` y de los archivos publicados en `docs/validaciones-diccionario.md`.
+Los agregados quedan en `datos-locales/agregados/` (o donde indique `TM_AGREGADOS`). Detalle de los scripts en `scripts/validaciones/README.md` y de los archivos publicados en `docs/validaciones-diccionario.md` y `docs/explorador-diccionario.md`.
 
 ## Publicación
 
