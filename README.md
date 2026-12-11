@@ -33,7 +33,7 @@ El repositorio es **público**. Aquí solo van conteos y promedios agregados:
 
 ## Sitio en local
 
-Requiere Node 20 o más reciente.
+Requiere Node 24 (la misma versión que usa GitHub Actions).
 
 ```bash
 npm install
@@ -60,3 +60,15 @@ Los agregados quedan en `datos-locales/agregados/` (o donde indique `TM_AGREGADO
 ## Publicación
 
 `.github/workflows/deploy.yml` construye el sitio y lo publica en GitHub Pages con cada push a `master`. En la configuración del repositorio, **Settings → Pages → Source** debe estar en **GitHub Actions**.
+
+El workflow instala las dependencias con `npm ci`, ejecuta `npm run build` y publica `dist/` únicamente si la compilación termina correctamente. Usa el `GITHUB_TOKEN` automático de GitHub; no requiere crear secrets ni un token personal. Incluye `404.html` para que Vue Router pueda cargar las rutas internas al abrirlas directamente.
+
+Para publicar los cambios:
+
+```bash
+git add .github/workflows/deploy.yml README.md
+git commit -m "Configurar deploy automático a GitHub Pages"
+git push origin master
+```
+
+Puedes seguir la ejecución en la pestaña **Actions → Publicar en GitHub Pages**. También puedes ejecutarlo desde **Run workflow**, seleccionando `master`. El sitio se publica en https://observatoriocultura.github.io/transmilenio/.
