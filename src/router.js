@@ -35,6 +35,12 @@ const router = createRouter({
       component: () => import('./views/Comparabilidad.vue'),
       meta: { titulo: 'Comparabilidad de los pares' },
     },
+    {
+      path: '/redes',
+      name: 'redes',
+      component: () => import('./views/Redes.vue'),
+      meta: { titulo: 'Escucha social en redes' },
+    },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   scrollBehavior: (to, from) => (to.path === from.path ? false : { top: 0 }),
