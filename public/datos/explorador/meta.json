@@ -1,0 +1,521 @@
+{
+ "desde": "2026-07-01",
+ "hasta": "2026-11-30",
+ "meses": [
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "dias_semana": [
+  "Lunes",
+  "Martes",
+  "Miércoles",
+  "Jueves",
+  "Viernes",
+  "Sábado",
+  "Domingo",
+  "Festivo"
+ ],
+ "perfiles": [
+  "Adulto",
+  "Anónima",
+  "Adulto Mayor",
+  "Apoyo Ciudadano",
+  "Apoyo Ciudadano Reexpedición",
+  "Adulto PV",
+  "Discapacidad",
+  "Estudiantil"
+ ],
+ "dias": [
+  [
+   0,
+   0,
+   2
+  ],
+  [
+   0,
+   1,
+   4
+  ],
+  [
+   0,
+   2,
+   5
+  ],
+  [
+   0,
+   3,
+   5
+  ],
+  [
+   0,
+   4,
+   5
+  ],
+  [
+   0,
+   5,
+   4
+  ],
+  [
+   0,
+   6,
+   4
+  ],
+  [
+   0,
+   7,
+   2
+  ],
+  [
+   1,
+   0,
+   4
+  ],
+  [
+   1,
+   1,
+   4
+  ],
+  [
+   1,
+   2,
+   4
+  ],
+  [
+   1,
+   3,
+   4
+  ],
+  [
+   1,
+   4,
+   3
+  ],
+  [
+   1,
+   5,
+   5
+  ],
+  [
+   1,
+   6,
+   5
+  ],
+  [
+   1,
+   7,
+   2
+  ],
+  [
+   2,
+   0,
+   4
+  ],
+  [
+   2,
+   1,
+   5
+  ],
+  [
+   2,
+   2,
+   5
+  ],
+  [
+   2,
+   3,
+   4
+  ],
+  [
+   2,
+   4,
+   4
+  ],
+  [
+   2,
+   5,
+   4
+  ],
+  [
+   2,
+   6,
+   4
+  ],
+  [
+   3,
+   0,
+   3
+  ],
+  [
+   3,
+   1,
+   4
+  ],
+  [
+   3,
+   2,
+   4
+  ],
+  [
+   3,
+   3,
+   5
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   3,
+   5,
+   5
+  ],
+  [
+   3,
+   6,
+   4
+  ],
+  [
+   3,
+   7,
+   1
+  ],
+  [
+   4,
+   0,
+   3
+  ],
+  [
+   4,
+   1,
+   4
+  ],
+  [
+   4,
+   2,
+   4
+  ],
+  [
+   4,
+   3,
+   4
+  ],
+  [
+   4,
+   4,
+   4
+  ],
+  [
+   4,
+   5,
+   4
+  ],
+  [
+   4,
+   6,
+   5
+  ],
+  [
+   4,
+   7,
+   2
+  ]
+ ],
+ "festivos": [
+  "2026-07-13",
+  "2026-07-20",
+  "2026-08-07",
+  "2026-08-17",
+  "2026-10-12",
+  "2026-11-02",
+  "2026-11-16"
+ ],
+ "minimo_habil": 200,
+ "estaciones": 151,
+ "encuesta": {
+  "fuente": "Ficha 137 del repositorio del Observatorio (base publicada «Datos de encuestas»)",
+  "campo": "21 de agosto al 19 de septiembre de 2025",
+  "encuestas": 4249,
+  "variables": [
+   {
+    "id": "p01_escala_confianza",
+    "etiqueta": "Confianza de la ciudadanía en los demás (1 a 10)",
+    "bloque": "Confianza",
+    "tipo": "escala",
+    "categorias": null
+   },
+   {
+    "id": "p02_confianza_demas",
+    "etiqueta": "Por lo general, confía en los demás",
+    "bloque": "Confianza",
+    "tipo": "categoria",
+    "categorias": [
+     "Sí",
+     "No",
+     "Ns/Nr"
+    ]
+   },
+   {
+    "id": "p03_confianza_trabajadores_tm",
+    "etiqueta": "Confianza en los trabajadores de las estaciones (1 a 10)",
+    "bloque": "Confianza",
+    "tipo": "escala",
+    "categorias": null
+   },
+   {
+    "id": "p04_confianza_usuarios_tm",
+    "etiqueta": "Confianza en los demás usuarios (1 a 10)",
+    "bloque": "Confianza",
+    "tipo": "escala",
+    "categorias": null
+   },
+   {
+    "id": "p05_confianza_empresa_tm",
+    "etiqueta": "Confianza en TRANSMILENIO S. A. (1 a 10)",
+    "bloque": "Confianza",
+    "tipo": "escala",
+    "categorias": null
+   },
+   {
+    "id": "p06_emocion_alegria",
+    "etiqueta": "Emoción al usar TM: alegría",
+    "bloque": "Apropiación",
+    "tipo": "binaria",
+    "categorias": null
+   },
+   {
+    "id": "p06_emocion_agrado",
+    "etiqueta": "Emoción al usar TM: agrado",
+    "bloque": "Apropiación",
+    "tipo": "binaria",
+    "categorias": null
+   },
+   {
+    "id": "p06_emocion_tranquilidad",
+    "etiqueta": "Emoción al usar TM: tranquilidad",
+    "bloque": "Apropiación",
+    "tipo": "binaria",
+    "categorias": null
+   },
+   {
+    "id": "p06_emocion_tristeza",
+    "etiqueta": "Emoción al usar TM: tristeza",
+    "bloque": "Apropiación",
+    "tipo": "binaria",
+    "categorias": null
+   },
+   {
+    "id": "p06_emocion_enojo",
+    "etiqueta": "Emoción al usar TM: enojo",
+    "bloque": "Apropiación",
+    "tipo": "binaria",
+    "categorias": null
+   },
+   {
+    "id": "p06_emocion_angustia",
+    "etiqueta": "Emoción al usar TM: angustia",
+    "bloque": "Apropiación",
+    "tipo": "binaria",
+    "categorias": null
+   },
+   {
+    "id": "p07_experiencia_viaje",
+    "etiqueta": "Experiencia de viaje del día",
+    "bloque": "Apropiación",
+    "tipo": "categoria",
+    "categorias": [
+     "Excelente",
+     "Buena",
+     "Mala",
+     "Ns/Nr"
+    ]
+   },
+   {
+    "id": "p08_justifica_evasion",
+    "etiqueta": "Se justifica evadir el pago si el servicio no es satisfactorio",
+    "bloque": "Apropiación",
+    "tipo": "categoria",
+    "categorias": [
+     "De acuerdo",
+     "En desacuerdo",
+     "Ns/Nr"
+    ]
+   },
+   {
+    "id": "p09_orgullo_tm_medio_transporte",
+    "etiqueta": "Orgullo de usar TM como medio de transporte",
+    "bloque": "Orgullo",
+    "tipo": "categoria",
+    "categorias": [
+     "Muy orgulloso",
+     "Orgulloso",
+     "Poco orgulloso",
+     "Nada orgulloso",
+     "Ns/Nr"
+    ]
+   },
+   {
+    "id": "p10_orgullo_tm_patrimonio",
+    "etiqueta": "Orgullo de TM como patrimonio de Bogotá",
+    "bloque": "Orgullo",
+    "tipo": "categoria",
+    "categorias": [
+     "Muy orgulloso",
+     "Orgulloso",
+     "Poco orgulloso",
+     "Nada orgulloso",
+     "Ns/Nr"
+    ]
+   },
+   {
+    "id": "p11_tm_es_cultura_bogota",
+    "etiqueta": "TM hace parte importante de la cultura de Bogotá",
+    "bloque": "Orgullo",
+    "tipo": "categoria",
+    "categorias": [
+     "Sí",
+     "No",
+     "Ns/Nr"
+    ]
+   },
+   {
+    "id": "12a_colados",
+    "etiqueta": "Sensación: presenciar colados",
+    "bloque": "Comportamientos",
+    "tipo": "categoria",
+    "categorias": [
+     "Le incomoda",
+     "Le da igual",
+     "Lo entiende, es justificable",
+     "No responde"
+    ]
+   },
+   {
+    "id": "12b_entran_rapido",
+    "etiqueta": "Sensación: no dejan salir por entrar rápido",
+    "bloque": "Comportamientos",
+    "tipo": "categoria",
+    "categorias": [
+     "Le incomoda",
+     "Le da igual",
+     "Lo entiende, es justificable",
+     "No responde"
+    ]
+   },
+   {
+    "id": "12c_danan_infraestructura",
+    "etiqueta": "Sensación: dañar la infraestructura o los buses",
+    "bloque": "Comportamientos",
+    "tipo": "categoria",
+    "categorias": [
+     "Le incomoda",
+     "Le da igual",
+     "Lo entiende, es justificable",
+     "No responde"
+    ]
+   },
+   {
+    "id": "12d_ventas",
+    "etiqueta": "Sensación: ventas en estaciones o buses",
+    "bloque": "Comportamientos",
+    "tipo": "categoria",
+    "categorias": [
+     "Le incomoda",
+     "Le da igual",
+     "Lo entiende, es justificable",
+     "No responde"
+    ]
+   },
+   {
+    "id": "12e_elementos_grandes",
+    "etiqueta": "Sensación: llevar elementos demasiado grandes",
+    "bloque": "Comportamientos",
+    "tipo": "categoria",
+    "categorias": [
+     "Le incomoda",
+     "Le da igual",
+     "Lo entiende, es justificable",
+     "No responde"
+    ]
+   },
+   {
+    "id": "edad",
+    "etiqueta": "Edad (rangos)",
+    "bloque": "Sociodemográficas",
+    "tipo": "categoria",
+    "categorias": [
+     "13 a 17",
+     "18 a 24",
+     "25 a 34",
+     "35 a 44",
+     "45 a 59",
+     "60 o más",
+     "No responde"
+    ]
+   },
+   {
+    "id": "d2_sexo",
+    "etiqueta": "Sexo",
+    "bloque": "Sociodemográficas",
+    "tipo": "categoria",
+    "categorias": [
+     "Mujer",
+     "Hombre",
+     "Intersexual",
+     "No responde"
+    ]
+   },
+   {
+    "id": "d3_nivel_socioeconomico",
+    "etiqueta": "Nivel socioeconómico",
+    "bloque": "Sociodemográficas",
+    "tipo": "categoria",
+    "categorias": [
+     "Bajo (estrato 1 o 2)",
+     "Medio (estrato 3)",
+     "Alto (estrato 4, 5 o 6)",
+     "No responde"
+    ]
+   },
+   {
+    "id": "d4_localidad_residencia",
+    "etiqueta": "Localidad de residencia",
+    "bloque": "Sociodemográficas",
+    "tipo": "categoria",
+    "categorias": [
+     "Kennedy",
+     "Usme",
+     "San Cristóbal",
+     "Engativá",
+     "Bosa",
+     "Suba",
+     "Fuera de Bogotá",
+     "Ciudad Bolívar",
+     "Rafael Uribe Uribe",
+     "Usaquén",
+     "Fontibón",
+     "Barrios Unidos",
+     "Santa Fe",
+     "Puente Aranda",
+     "Tunjuelito",
+     "Antonio Nariño",
+     "Chapinero",
+     "Teusaquillo",
+     "Los Mártires",
+     "No responde",
+     "La Candelaria",
+     "Sumapaz"
+    ]
+   }
+  ]
+ },
+ "fuentes": {
+  "validaciones": "https://validaciones.datosabiertos.transmilenio.gov.co/",
+  "capa_estaciones": "Capa de estaciones troncales de TransMilenio (datos abiertos)"
+ },
+ "generado": "2026-12-11T15:39Z"
+}

@@ -12,6 +12,24 @@ const router = createRouter({
       meta: { titulo: 'Validaciones por estación' },
     },
     {
+      path: '/validaciones/resumen',
+      name: 'resumen',
+      component: () => import('./views/Resumen.vue'),
+      meta: { titulo: 'Validaciones: resumen', ancho: true },
+    },
+    {
+      path: '/validaciones/comparar',
+      name: 'comparar',
+      component: () => import('./views/Comparar.vue'),
+      meta: { titulo: 'Validaciones: comparar estaciones', ancho: true },
+    },
+    {
+      path: '/validaciones/encuesta',
+      name: 'encuesta',
+      component: () => import('./views/Encuesta.vue'),
+      meta: { titulo: 'Validaciones y encuesta 2025', ancho: true },
+    },
+    {
       path: '/comparabilidad',
       name: 'comparabilidad',
       component: () => import('./views/Comparabilidad.vue'),
@@ -19,7 +37,7 @@ const router = createRouter({
     },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
-  scrollBehavior: () => ({ top: 0 }),
+  scrollBehavior: (to, from) => (to.path === from.path ? false : { top: 0 }),
 })
 
 router.afterEach((to) => {

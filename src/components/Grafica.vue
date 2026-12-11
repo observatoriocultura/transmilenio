@@ -2,6 +2,7 @@
 // Envoltura mínima de Highcharts: toma los colores del CSS (claro u oscuro) y se
 // vuelve a dibujar cuando cambian las opciones o el modo del sistema.
 import Highcharts from 'highcharts'
+import 'highcharts/modules/heatmap'
 import 'highcharts/modules/accessibility'
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 
@@ -37,7 +38,7 @@ function tema() {
     title: { style: { color: v('--texto-2') } },
   }
   return {
-    colors: [v('--serie-1'), v('--serie-2'), v('--serie-3')],
+    colors: [1, 2, 3, 4, 5, 6, 7, 8].map((i) => v(`--serie-${i}`)),
     chart: { backgroundColor: 'transparent', style: { fontFamily: 'inherit' }, spacing: [8, 8, 8, 8] },
     title: { text: null },
     credits: { enabled: false },

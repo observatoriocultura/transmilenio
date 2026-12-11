@@ -18,6 +18,13 @@ import { RouterLink } from 'vue-router'
         los datos abiertos de TransMilenio.
       </p>
     </RouterLink>
+    <RouterLink to="/validaciones/resumen" class="tarjeta enlace-tarjeta">
+      <h2>Tablero de validaciones</h2>
+      <p class="nota">
+        Validaciones por mes, hora y estación con filtros como en Power BI; comparación de estaciones y la encuesta 2025 en
+        las 20 estaciones priorizadas.
+      </p>
+    </RouterLink>
   </div>
 </template>
 

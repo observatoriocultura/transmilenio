@@ -34,3 +34,10 @@ export const decimal = (n, d = 1) =>
 
 const fmtFecha = new Intl.DateTimeFormat('es-CO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 export const fecha = (iso) => fmtFecha.format(new Date(`${iso}T00:00:00Z`))
+
+const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic']
+/** «2026-07» → «jul 2026» */
+export const mesCorto = (ym) => `${MESES[Number(ym.slice(5)) - 1]} ${ym.slice(0, 4)}`
+/** Cifras cortas para etiquetas: 1,51 M · 58 mil · 950 */
+export const compacto = (n) =>
+  n == null || Number.isNaN(n) ? '—' : n >= 1e6 ? `${decimal(n / 1e6, 2)} M` : n >= 1e4 ? `${decimal(n / 1e3, 0)} mil` : numero(n)
