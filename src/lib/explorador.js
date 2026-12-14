@@ -261,3 +261,15 @@ export function agregarGrupos(datos, f, grupos) {
   }
   return r
 }
+
+let promesaCtx = null
+/** Contexto de validaciones de las 20 estaciones de la encuesta (scripts/validaciones/exportar_contexto_encuesta.py). */
+export function cargarContextoEncuesta() {
+  if (!promesaCtx) {
+    promesaCtx = fetch(BASE + 'encuesta_contexto.json').then((r) => {
+      if (!r.ok) throw new Error(`No se pudo leer encuesta_contexto.json (${r.status})`)
+      return r.json()
+    })
+  }
+  return promesaCtx
+}
