@@ -50,6 +50,9 @@ def convertir(xlsx: Path) -> str:
     m = pd.read_excel(xlsx, sheet_name="Validaciones Tullave", header=6).iloc[:, 1:]
     m = m[m["Fase"].notna() & (m["Fase"] != "Total general")]
     dias = [c for c in m.columns if not isinstance(c, str)]
+    # En los meses de menos de 31 días la plantilla trae también el día 1 del mes siguiente, en ceros.
+    meses = pd.Series(pd.to_datetime(dias)).dt.to_period("M")
+    dias = [d for d, p in zip(dias, meses) if p == meses.mode()[0]]
     m = m.rename(columns={"Fase": "fase", "Línea": "linea", "Estación": "estacion_txt",
                           "Acceso de Estación": "acceso", "Intervalo": "intervalo"})
     m["intervalo"] = m["intervalo"].astype(str).str[:5]
