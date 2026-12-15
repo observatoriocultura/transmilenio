@@ -4,7 +4,9 @@
 import { computed, onMounted, ref } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import Grafica from '../components/Grafica.vue'
+import LogoRed from '../components/LogoRed.vue'
 import { decimal, fecha, json, numero } from '../lib/datos.js'
+import { rotuloRed } from '../lib/redes.js'
 
 // Paletas validadas con el validador de dataviz (2026-12-11), colores de TransMilenio.
 const C = { azul: '#00608e', rojo: '#df2b36', amarillo: '#d99a00', aqua: '#2a9d8f', violeta: '#7a4fd0', gris: '#b9b9b3', vino: '#8f1d24' }
@@ -155,7 +157,7 @@ const opcionesTiempo = computed(() => ({
   chart: { type: 'column' },
   xAxis: { type: 'datetime', plotBands: bandasSaturadas.value, crosshair: true },
   yAxis: { title: { text: null }, min: 0, stackLabels: { enabled: false } },
-  legend: { align: 'left', verticalAlign: 'top' },
+  legend: { align: 'left', verticalAlign: 'top', useHTML: true, labelFormatter() { return rotuloRed(this.name) } },
   tooltip: { shared: true, xDateFormat: '%A %e de %B' },
   plotOptions: { column: { stacking: 'normal', borderWidth: 0, borderRadius: 2, pointPadding: 0.04, groupPadding: 0.04 } },
   series: [
@@ -270,7 +272,7 @@ const brechas = computed(() => {
 const postsTop = computed(() => (D.value?.posts ?? []).filter((p) => p.red !== 'X' && enRed(p)).slice(0, 10))
 const opcionesPosts = computed(() => ({
   chart: { type: 'bar' },
-  xAxis: { categories: postsTop.value.map((p) => `${corta(p.dia)} · ${p.red}`), reversed: true },
+  xAxis: { categories: postsTop.value.map((p) => `${corta(p.dia)} · ${p.red}`), reversed: true, labels: { useHTML: true, formatter() { const p = postsTop.value[this.pos]; return p ? rotuloRed(p.red, corta(p.dia)) : this.value } } },
   yAxis: { title: { text: 'Comentarios que reporta la plataforma' }, min: 0 },
   legend: { enabled: false },
   tooltip: { useHTML: true, formatter() { const p = postsTop.value[this.index]; return `<div style="max-width:280px;white-space:normal"><b>${numero(p.comentarios)} comentarios</b><br/>${p.texto}…</div>` } },
@@ -460,7 +462,7 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
           :aria-pressed="hito?.id === h.id" @click="hitoSel = h.id"
         >
           <span class="hito-chip__num">{{ numHito(h.id) }}</span>
-          <span class="hito-chip__txt"><span class="hito-chip__fecha">{{ fecha(h.fecha).replace(' de 2026', '') }}</span>{{ h.titulo }}</span>
+          <span class="hito-chip__txt"><span class="hito-chip__fecha">{{ fecha(h.fecha).replace(' de 2026', '') }}<LogoRed v-for="r in h.redes" :key="r" :red="r" /></span>{{ h.titulo }}</span>
         </button>
       </div>
 
@@ -468,7 +470,7 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
         <div class="hito__cabeza">
           <span class="hito__num">{{ numHito(hito.id) }}</span>
           <div>
-            <div class="hito__meta">{{ fecha(hito.fecha) }} · {{ hito.redes.join(' y ') }} · {{ hito.quien }}</div>
+            <div class="hito__meta">{{ fecha(hito.fecha) }} · <template v-for="(r, i) in hito.redes" :key="r">{{ i ? ' ' : '' }}<LogoRed :red="r" /></template> · {{ hito.quien }}</div>
             <h2 class="hito__titulo">{{ hito.titulo }}</h2>
           </div>
         </div>
@@ -627,7 +629,7 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
             <thead><tr><th>Mensajes</th><th>Red</th><th>Quién habla</th><th class="num">Bajados</th><th class="num">Leídos</th><th class="num">Hablan de TransMilenio</th></tr></thead>
             <tbody>
               <tr v-for="e in embudo" :key="e.poblacion">
-                <td>{{ e.nombre }}</td><td>{{ e.red }}</td><td>{{ VOZ[e.voz] }}</td>
+                <td>{{ e.nombre }}</td><td><LogoRed :red="e.red" /></td><td>{{ VOZ[e.voz] }}</td>
                 <td class="num">{{ numero(e.capturado) }}</td>
                 <td class="num">{{ numero(e.analisis) }}</td><td class="num">{{ numero(e.relevantes) }}</td>
               </tr>
@@ -687,7 +689,7 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
 .hito-chip.activo { border-color: var(--tm-rojo); box-shadow: inset 0 0 0 1px var(--tm-rojo); }
 .hito-chip__num, .hito__num { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #191919; color: #fff; font-weight: 700; font-size: 0.8rem; }
 .hito-chip.activo .hito-chip__num { background: var(--tm-rojo); }
-.hito-chip__fecha { display: block; color: var(--texto-2); font-size: 0.75rem; }
+.hito-chip__fecha { display: flex; align-items: center; gap: 0.35rem; color: var(--texto-2); font-size: 0.75rem; }
 
 .hito { margin-top: 0.5rem; border-left: 5px solid var(--tm-rojo); }
 .hito__cabeza { display: flex; gap: 0.75rem; align-items: center; }

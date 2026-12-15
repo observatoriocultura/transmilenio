@@ -16,6 +16,9 @@ const el = ref(null)
 let grafica = null
 const oscuro = window.matchMedia('(prefers-color-scheme: dark)')
 
+// Sin esto Highcharts borra el viewBox de los logos que van en los rótulos.
+Highcharts.AST.allowedAttributes.push('viewBox')
+
 Highcharts.setOptions({
   lang: {
     decimalPoint: ',',
