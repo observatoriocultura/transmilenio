@@ -3,9 +3,11 @@
 // redes/exportar_tablero.py: solo conteos, sin usuarios ni textos de particulares.
 import { computed, onMounted, ref } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import CampoMensajes from '../components/CampoMensajes.vue'
 import Grafica from '../components/Grafica.vue'
 import LogoRed from '../components/LogoRed.vue'
 import { decimal, fecha, json, numero } from '../lib/datos.js'
+import { ARGUMENTO } from '../lib/argumentos.js'
 import { rotuloRed } from '../lib/redes.js'
 
 // Paletas validadas con el validador de dataviz (2026-12-11), colores de TransMilenio.
@@ -311,26 +313,6 @@ const col = computed(() => {
   return { n, viol, por, dic, rel: suma(relevantes.value), cuchillo: hitoN('cuchillo'), polemica: hitoN('polemica') }
 })
 
-const opcionesPostura = computed(() => {
-  const filas = POSTURAS.map((p) => ({
-    ...p,
-    sin: suma(colarse.value.filter((r) => r.postura === p.id && !r.violencia)),
-    con: suma(colarse.value.filter((r) => r.postura === p.id && r.violencia)),
-  })).sort((a, b) => b.sin + b.con - (a.sin + a.con))
-  return {
-    chart: { type: 'bar' },
-    xAxis: { categories: filas.map((f) => f.nombre), reversed: true },
-    yAxis: { title: { text: null }, min: 0, maxPadding: 0.12, stackLabels: { enabled: true, style: { textOutline: 'none', fontWeight: '600', color: '#191919' } } },
-    legend: { align: 'left', verticalAlign: 'top' },
-    tooltip: { shared: true },
-    plotOptions: { bar: { stacking: 'normal', borderWidth: 1, borderColor: '#fff', borderRadius: 3, pointPadding: 0.08, groupPadding: 0.06 } },
-    series: [
-      { name: 'Pide o celebra violencia contra quien se cuela', color: C.vino, data: filas.map((f) => f.con), index: 1 },
-      { name: 'Sin llamado a la violencia', data: filas.map((f) => ({ y: f.sin, color: f.color })), color: C.gris, index: 0 },
-    ],
-  }
-})
-
 const opcionesColarseDia = computed(() => {
   const tot = porDia(colarse.value)
   const marcas = serieHitos(tot)
@@ -352,29 +334,6 @@ const opcionesColarseDia = computed(() => {
   }
 })
 
-const opcionesConcentracion = computed(() => {
-  const ids = (D.value?.hitos ?? []).map((h) => h.id)
-  const filas = ids
-    .map((id) => ({ id, n: suma(colarse.value.filter((r) => r.hito === id)), v: suma(colarse.value.filter((r) => r.hito === id && r.violencia)) }))
-    .filter((f) => f.n > 0)
-    .sort((a, b) => b.n - a.n)
-  const resto = colarse.value.filter((r) => !r.hito)
-  filas.push({ id: '', n: suma(resto), v: suma(resto.filter((r) => r.violencia)) })
-  const nombre = (id) => (id ? `${numHito(id)}. ${D.value.hitos.find((h) => h.id === id).titulo}` : 'Fuera de los hitos')
-  return {
-    chart: { type: 'bar' },
-    xAxis: { categories: filas.map((f) => nombre(f.id)), reversed: true, labels: { style: { width: '230px', fontSize: '11px', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } } },
-    yAxis: { title: { text: null }, min: 0, maxPadding: 0.4, stackLabels: { enabled: true, style: { textOutline: 'none', fontWeight: '600', color: '#191919' }, formatter() { return `${numero(this.total)} (${pct(this.total, col.value.n)} %)` } } },
-    legend: { align: 'left', verticalAlign: 'top' },
-    tooltip: { shared: true },
-    plotOptions: { bar: { stacking: 'normal', borderWidth: 1, borderColor: '#fff', borderRadius: 3, pointPadding: 0.08, groupPadding: 0.06 } },
-    series: [
-      { name: 'Con llamado a la violencia', color: C.vino, data: filas.map((f) => f.v) },
-      { name: 'Sin llamado a la violencia', color: C.gris, data: filas.map((f) => f.n - f.v) },
-    ],
-  }
-})
-
 const emociones = computed(() => {
   const ems = Object.keys(EMOCIONES)
   const filas = POSTURAS.map((p) => {
@@ -385,6 +344,35 @@ const emociones = computed(() => {
   return { ems, filas }
 })
 const fondoCelda = (p) => `color-mix(in srgb, ${C.azul} ${Math.round(p * 0.9)}%, white)`
+
+// De la publicación que abrió la discusión al argumento de la respuesta. Los hitos con pocos
+// mensajes van juntos, y los mensajes sin un argumento claro quedan por fuera.
+const COLOR_FLUJO = { cuchillo: C.rojo, polemica: C.azul, centro_memoria: C.amarillo }
+const opcionesFlujo = computed(() => {
+  const filas = colarse.value.filter((r) => ARGUMENTO[r.argumento].familia !== 'sin')
+  const m = new Map()
+  filas.forEach((r) => {
+    const h = COLOR_FLUJO[r.hito] ? r.hito : 'resto'
+    const k = `${h}|${r.argumento}`
+    m.set(k, (m.get(k) ?? 0) + r.n)
+  })
+  const titulo = (h) => (h === 'resto' ? 'Todo lo demás' : `${numHito(h)}. ${D.value.hitos.find((x) => x.id === h).titulo}`)
+  const hs = [...Object.keys(COLOR_FLUJO), 'resto'].filter((h) => filas.some((r) => (COLOR_FLUJO[r.hito] ? r.hito : 'resto') === h))
+  const args = Object.values(ARGUMENTO).map((a) => a.id).filter((a) => filas.some((r) => r.argumento === a))
+  return {
+    chart: { type: 'sankey', spacing: [8, 4, 8, 4], marginRight: 215 },
+    tooltip: { pointFormat: '{point.fromNode.name} → {point.toNode.name}: <b>{point.weight}</b>', nodeFormat: '{point.name}: <b>{point.sum}</b> mensajes', headerFormat: '' },
+    plotOptions: { sankey: { nodeWidth: 14, nodePadding: 12, linkOpacity: 0.45, borderRadius: 2, dataLabels: { allowOverlap: true, crop: false, overflow: 'allow', style: { textOutline: 'none', fontSize: '12px', fontWeight: '500', color: '#191919' }, nodeFormat: '{point.name} · {point.sum}', format: '' } } },
+    series: [{
+      name: 'Mensajes',
+      data: hs.flatMap((h) => args.filter((a) => m.get(`${h}|${a}`)).map((a) => ({ from: h, to: a, weight: m.get(`${h}|${a}`), color: COLOR_FLUJO[h] ?? C.gris }))),
+      nodes: [
+        ...hs.map((h) => ({ id: h, name: titulo(h), color: COLOR_FLUJO[h] ?? C.gris, dataLabels: { align: 'left', x: 18 } })),
+        ...args.map((a) => ({ id: a, name: ARGUMENTO[a].nombre, color: '#191919', dataLabels: { align: 'left', x: 18 } })),
+      ],
+    }],
+  }
+})
 
 const norma = computed(() => {
   const n = (v) => suma(colarse.value.filter((r) => r.norma_descriptiva === v))
@@ -407,10 +395,7 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
 <template>
   <h1>Escucha social: TransMilenio en redes</h1>
   <p class="entradilla">
-    Qué publica TransMilenio en X, Instagram y TikTok, qué le responden y cómo aparece colarse en esa
-    conversación<template v-if="meta">, del {{ fecha(meta.desde).replace(' de 2026', '') }} al {{ fecha(meta.hasta) }}</template>. Es una exploración: sirve
-    de línea base de la conversación antes de la estrategia Parche Anticolados, no mide la opinión de las personas
-    usuarias.
+    Lo que se publica y conversa en X, Instagram y TikTok sobre colarse, desde el 10 de noviembre hasta el 8 de diciembre de 2026.
   </p>
 
   <div v-if="cargando" class="estado" role="status">Cargando los datos…</div>
@@ -574,17 +559,16 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
         <div class="cifra"><div class="cifra__valor">{{ numero(col.por.justifica) }}</div><div class="cifra__etiqueta">lo justifican ({{ pct(col.por.justifica, col.n) }} %)</div></div>
       </div>
 
-      <div class="rejilla rejilla--2 bloque">
-        <div class="tarjeta">
-          <h2>Postura frente a colarse</h2>
-          <p class="nota">En vino, los mensajes que además piden o celebran violencia física (revisados a mano).</p>
-          <Grafica :opciones="opcionesPostura" :alto="340" descripcion="Barras por postura, con la parte que pide violencia apilada." />
-        </div>
-        <div class="tarjeta">
-          <h2>De dónde sale la conversación sobre colarse</h2>
-          <p class="nota">Mensajes con postura según el hito al que responden.</p>
-          <Grafica :opciones="opcionesConcentracion" :alto="340" descripcion="Barras por hito con el número de mensajes sobre colarse." />
-        </div>
+      <div class="tarjeta bloque">
+        <h2>Qué dice la gente cuando habla de colarse</h2>
+        <p class="nota">Cada punto es un mensaje. Cambie la agrupación para ver cómo se reacomodan y haga clic en un grupo para ver qué dicen.</p>
+        <CampoMensajes :filas="colarse" :posturas="POSTURAS" :hitos="D.hitos" :fecha="corta" />
+      </div>
+
+      <div class="tarjeta bloque">
+        <h2>De la publicación al argumento</h2>
+        <p class="nota">A la izquierda, la publicación que abrió la discusión; a la derecha, lo que la gente argumentó. No incluye los mensajes sin un argumento claro.</p>
+        <Grafica :opciones="opcionesFlujo" :alto="520" descripcion="Flujo de mensajes desde cada publicación hasta el argumento de las respuestas." />
       </div>
 
       <div class="tarjeta bloque">
@@ -647,6 +631,7 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
             <li><b>Casi siempre coincidieron.</b> En {{ Math.round(meta.concordancia.postura) }} de cada 100 mensajes dijeron lo mismo sobre colarse, y en {{ Math.round(meta.concordancia.sentimiento) }} de cada 100, lo mismo sobre si el mensaje habla bien o mal del sistema. En los {{ numero(meta.arbitradas) }} mensajes en que no coincidieron, un tercer programa ({{ meta.modelos.arbitro }}) los leyó y decidió.</li>
             <li><b>La emoción es la etiqueta menos segura.</b> Los dos programas coincidieron en {{ Math.round(meta.concordancia.emocion) }} de cada 100 mensajes, y ahí no hubo tercer programa: vale la del primero. Sirve para ver tendencias, no para cifras finas.</li>
             <li><b>Las respuestas se leyeron junto con el mensaje al que responden</b>, porque muchas solo se entienden con ese contexto.</li>
+            <li><b>Los argumentos sobre colarse se sacaron leyendo los {{ numero(col.n) }} mensajes uno por uno</b> con un programa de inteligencia artificial ({{ meta.modelos.arbitro }}). Cada mensaje quedó con un solo argumento, el que más pesa, y no hubo una segunda lectura: sirven para ver qué se dice, no para cifras finas.</li>
             <li><b>El tablero no muestra quién escribió cada mensaje.</b> Solo se citan textualmente TransMilenio, los medios y los cargos públicos; lo demás va resumido.</li>
           </ul>
         </div>

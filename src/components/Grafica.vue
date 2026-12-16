@@ -3,6 +3,7 @@
 // vuelve a dibujar cuando cambian las opciones o el modo del sistema.
 import Highcharts from 'highcharts'
 import 'highcharts/modules/heatmap'
+import 'highcharts/modules/sankey'
 import 'highcharts/modules/accessibility'
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 
