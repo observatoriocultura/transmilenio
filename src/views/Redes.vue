@@ -393,9 +393,13 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
 </script>
 
 <template>
-  <h1>Escucha social: TransMilenio en redes</h1>
-  <p class="entradilla">
-    Lo que se publica y conversa en X, Instagram y TikTok sobre colarse, desde el 10 de noviembre hasta el 8 de diciembre de 2026.
+  <h1>Qué se dice en redes sobre TransMilenio</h1>
+  <p class="entradilla">Escucha social exploratoria</p>
+  <p class="aviso aviso--alcance" role="note">
+    Este ejercicio resume publicaciones y comentarios públicos de X, Instagram y TikTok, del 10 de noviembre al 8 de
+    diciembre de 2026. Muestra lo que se conversa en redes: no representa la opinión de todas las personas usuarias ni la
+    posición de las entidades del convenio. Los mensajes de particulares se presentan resumidos y sin identificar a quienes
+    los escribieron.
   </p>
 
   <div v-if="cargando" class="estado" role="status">Cargando los datos…</div>
@@ -661,6 +665,7 @@ const VOZ = { tm: 'Publica TransMilenio', le_dicen: 'Le dicen', otros: 'Otros vi
 .filtro-red { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--texto-2); padding-bottom: 0.5rem; }
 .filtro-red select { min-width: 140px; }
 .bloque { margin-top: 1rem; }
+.aviso--alcance { margin: 0.75rem 0 0; font-size: 0.95rem; color: var(--texto); }
 
 .cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 1rem; }
 .cifra { border-top: 4px solid var(--texto); padding-top: 0.5rem; }
