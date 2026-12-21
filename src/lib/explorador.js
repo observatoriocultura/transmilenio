@@ -273,3 +273,48 @@ export function cargarContextoEncuesta() {
   }
   return promesaCtx
 }
+
+// ------------------------------------------------------------------ un día suelto (scripts/validaciones/exportar_por_fecha.py)
+// Un archivo por estación con las validaciones de cada fecha y hora (f = días desde `desde`, h, v).
+// Se bajan solo los de las estaciones que se comparan.
+
+let promesaFechas = null
+/** Rango y fechas con datos: { desde, hasta, fechas: ['2026-07-01', …] }. */
+export function cargarFechas() {
+  if (!promesaFechas) {
+    promesaFechas = fetch(BASE + 'por_fecha/fechas.json').then((r) => {
+      if (!r.ok) throw new Error(`No se pudo leer por_fecha/fechas.json (${r.status})`)
+      return r.json()
+    })
+    promesaFechas.catch(() => (promesaFechas = null))
+  }
+  return promesaFechas
+}
+
+const porFecha = new Map()
+/** Validaciones de una estación por fecha y hora. */
+export function cargarPorFecha(i) {
+  if (!porFecha.has(i)) {
+    const p = cuboNumerico(`por_fecha/${i}.csv`, { f: Uint16Array, h: Uint8Array })
+    p.catch(() => porFecha.delete(i))
+    porFecha.set(i, p)
+  }
+  return porFecha.get(i)
+}
+
+/** Días entre dos fechas ISO (AAAA-MM-DD). */
+export const diasEntre = (a, b) => Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 864e5)
+
+/** Validaciones por hora (24 valores) de una estación en el día `f`. */
+export function horasDelDia(cubo, f) {
+  const r = new Float64Array(24)
+  for (let i = 0; i < cubo.filas; i++) if (cubo.f[i] === f) r[cubo.h[i]] += cubo.v[i]
+  return r
+}
+
+/** Validaciones de cada día (índice f) contando solo las horas que pasan el filtro `h` (Set vacío = todas). */
+export function totalesPorDia(cubo, nDias, h) {
+  const r = new Float64Array(nDias)
+  for (let i = 0; i < cubo.filas; i++) if (pasa(h, cubo.h[i]) && cubo.f[i] < nDias) r[cubo.f[i]] += cubo.v[i]
+  return r
+}

@@ -39,6 +39,18 @@ Una fila por estación, mes, día de la semana, hora y perfil de tarjeta, solo c
 | `v` | entero | Validaciones (suma de todos los días de esa combinación). |
 | `z` | entero | Validaciones que el archivo registra con valor 0. Qué casos incluye está por validar con TransMilenio. |
 
+## `por_fecha/<i>.csv` y `por_fecha/fechas.json`
+
+Los genera `scripts/validaciones/exportar_por_fecha.py`, que corre después de `exportar_explorador.py` porque usa su índice de estaciones. Los lee `/validaciones/comparar` cuando se escoge un «Día específico», y solo baja los archivos de las estaciones que se comparan (unos 30 KB cada uno). Hay un archivo por estación, nombrado con su `i` de `estaciones.csv`, con una fila por fecha y hora con validaciones mayores que 0. No trae perfil de tarjeta: suma todos los perfiles.
+
+| Columna | Tipo | Descripción |
+|---|---|---|
+| `f` | entero | Día, contado desde `desde` de `fechas.json` (0 es el primer día). |
+| `h` | entero | Hora de inicio (0 a 23). |
+| `v` | entero | Validaciones de esa hora ese día. |
+
+`fechas.json` trae `desde`, `hasta` y `fechas`, la lista de fechas con datos. La suma de todos los archivos da las mismas validaciones que `cubo_validaciones.csv` (230.499.995 de julio a noviembre de 2026).
+
 ## `cubo_tarjetas.csv` (solo con `--extras`)
 
 Una fila por estación, mes y día de la semana.
