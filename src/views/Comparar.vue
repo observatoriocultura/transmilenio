@@ -8,7 +8,8 @@ import MarcoTablero from '../components/MarcoTablero.vue'
 import Segmentador from '../components/Segmentador.vue'
 import { agregarGrupos, cargarExplorador, cargarFechas, cargarPorFecha, diasEntre, diasSeleccion, horasDelDia, totalesPorDia } from '../lib/explorador.js'
 import { compacto, decimal, fecha, mesCorto, numero } from '../lib/datos.js'
-import { FRANJAS, TIPOS_DIA, useSegmentos } from '../lib/segmentos.js'
+import { COL, FUENTE, filtrosPanel, hojaDetalle, hojaFiltros, nombreArchivo, periodo, porDia, uno } from '../lib/hojas.js'
+import { FRANJAS, TIPOS_DIA, franjaDeHora, useSegmentos } from '../lib/segmentos.js'
 
 const MAXIMO = 5
 const { sel, filtros, poner, limpiar, hayFiltros, route } = useSegmentos(['ver', 'dia'])
@@ -242,6 +243,132 @@ const opcionesDiaADia = computed(() => {
   return o
 })
 
+// ------------------------------------------------------------------ datos de la vista para el Excel
+const hayDatos = computed(() => elegidas.value.length > 0 && (!diaPedido.value || listoDia.value || diaSinDatos.value))
+const COL_PCT = { titulo: '% del día', ancho: 11, formato: 'decimal' }
+const horasFiltro = () => [...Array(24).keys()].filter(pasaHora)
+
+function libroPromedios() {
+  const d = datos.value
+  const f = filtros.value
+  const n = nDias.value
+  const est = elegidas.value
+  const ids = new Set(est.map((e) => e.i))
+  const porGrupo = (fila) => est.flatMap((e, k) => fila(e, ag.value[k]))
+  return {
+    nombre: nombreArchivo('comparar'),
+    hojas: [
+      hojaFiltros('Comparar estaciones', [
+        ['Estaciones que se comparan', est.map((e) => e.nombre_corto).join(', ')],
+        ...filtrosPanel(d, sel.value, { estacion: false }),
+        periodo(d.meta),
+      ], [
+        '«Validaciones por día» es el total de validaciones dividido entre los días que entran en los filtros de mes y tipo de día (columna «Días»).',
+        '«% del día» es la parte de las validaciones de la estación en las 24 horas que ocurre en esa hora, aunque haya una franja escogida.',
+        'Los festivos van con los domingos. La hora 8 va de 8:00 a 8:59.',
+        FUENTE,
+      ]),
+      {
+        nombre: 'Por estación',
+        columnas: [COL.codigo, COL.estacion, COL.troncal, COL.validaciones, COL.dias, COL.porDia],
+        filas: porGrupo((e, g) => [[e.estacion_cod, e.nombre_corto, e.troncal, g.v, n, porDia(g.v, n)]]),
+      },
+      {
+        nombre: 'Por hora',
+        columnas: [COL.estacion, COL.hora, COL.franja, COL.validaciones, COL.dias, COL.porDia, COL_PCT],
+        filas: porGrupo((e, g) => {
+          const t = suma(g.h)
+          return horasFiltro().map((h) => [e.nombre_corto, h, franjaDeHora(h).nombre, g.h[h], n, porDia(g.h[h], n), t ? uno((100 * g.h[h]) / t) : null])
+        }),
+      },
+      {
+        nombre: 'Por tipo de día',
+        columnas: [COL.estacion, COL.tipoDia, COL.validaciones, COL.dias, COL.porDia],
+        filas: porGrupo((e, g) =>
+          TIPOS_DIA.filter((t) => !sel.value.td.size || sel.value.td.has(t.id)).map((t) => {
+            const v = suma(t.dias.map((x) => g.d[x]))
+            const k = suma(t.dias.map((x) => diasSeleccion(d, f, { d: x })))
+            return [e.nombre_corto, t.nombre, v, k, porDia(v, k)]
+          }),
+        ),
+      },
+      {
+        nombre: 'Por mes',
+        columnas: [COL.estacion, COL.mes, COL.validaciones, COL.dias, COL.porDia],
+        filas: porGrupo((e, g) =>
+          d.meta.meses.flatMap((m, mi) => {
+            const k = diasSeleccion(d, f, { m: mi })
+            return !f.m.size || f.m.has(mi) ? [[e.nombre_corto, m, g.m[mi], k, porDia(g.m[mi], k)]] : []
+          }),
+        ),
+      },
+      hojaDetalle(d, f, (e) => ids.has(e.i)),
+    ],
+  }
+}
+
+/** Con un día escogido: ese día por estación y por hora, y todos los días de su mes. */
+function libroDia() {
+  const est = elegidas.value
+  const t = tipico.value
+  const conPromedio = t && t.n > 1
+  const franja = filtrosPanel(datos.value, sel.value, { estacion: false }).find(([k]) => k === 'Franja')
+  const ym = dia.value.slice(0, 7)
+  const nTotal = diasEntre(fechas.value.desde, fechas.value.hasta) + 1
+  const delMes = fechas.value.fechas.filter((x) => x.startsWith(ym))
+  return {
+    nombre: nombreArchivo(`comparar_dia_${dia.value}`),
+    hojas: [
+      hojaFiltros('Comparar estaciones, día específico', [
+        ['Estaciones que se comparan', est.map((e) => e.nombre_corto).join(', ')],
+        ['Día específico', diaLargo.value],
+        franja,
+      ], [
+        'Son las validaciones de ese día, no promedios, y suman todos los perfiles de tarjeta. Los filtros de mes, tipo de día y perfil no aplican.',
+        conPromedio
+          ? `La hoja «Por estación» compara con el promedio de ${grupoTipico.value} (${t.n} días, este incluido).`
+          : `Es ${unicoTipico.value} con datos: no hay promedio con qué compararlo.`,
+        '«% del día» es la parte de las validaciones de la estación en las 24 horas que ocurre en esa hora, aunque haya una franja escogida.',
+        'La hora 8 va de 8:00 a 8:59.',
+        FUENTE,
+      ]),
+      {
+        nombre: 'Por estación',
+        columnas: [
+          COL.codigo, COL.estacion, COL.troncal, COL.validaciones,
+          ...(conPromedio ? [{ titulo: `Promedio de ${grupoTipico.value}`, ancho: 36, formato: 'decimal' }, { titulo: 'Diferencia (%)', ancho: 15, formato: 'decimal' }] : []),
+        ],
+        filas: est.map((e, k) => {
+          const v = totalDia.value[k]
+          const p = t?.prom[k]
+          return [e.estacion_cod, e.nombre_corto, e.troncal, v, ...(conPromedio ? [uno(p), p ? uno((100 * (v - p)) / p) : null] : [])]
+        }),
+      },
+      {
+        nombre: 'Por hora',
+        columnas: [COL.estacion, COL.hora, COL.franja, COL.validaciones, COL_PCT],
+        filas: est.flatMap((e, k) => {
+          const horas = horasDia.value[k]
+          const total = suma(horas)
+          return horasFiltro().map((h) => [e.nombre_corto, h, franjaDeHora(h).nombre, horas[h], total ? uno((100 * horas[h]) / total) : null])
+        }),
+      },
+      {
+        nombre: 'Día a día',
+        columnas: [COL.estacion, { titulo: 'Fecha', ancho: 12 }, { titulo: 'Día', ancho: 20 }, COL.validaciones],
+        filas: est.flatMap((e) => {
+          const totales = totalesPorDia(cubos.value.get(e.i), nTotal, filtros.value.h)
+          return delMes.map((x) => {
+            const c = calendario(x)
+            return [e.nombre_corto, x, `${DIAS_SEMANA[c.sem]}${c.festivo ? ' (festivo)' : ''}`, totales[diasEntre(fechas.value.desde, x)]]
+          })
+        }),
+      },
+    ],
+  }
+}
+const libro = () => (modoDia.value ? libroDia() : libroPromedios())
+
 const cinco = () => poner('e', [0, 1, 2, 3, 4])
 const cambiarDia = (ev) => poner('dia', ev.target.value)
 </script>
@@ -250,7 +377,7 @@ const cambiarDia = (ev) => poner('dia', ev.target.value)
   <div v-if="error" class="estado estado--error" role="alert">No se pudieron cargar los datos: {{ error }}</div>
   <div v-else-if="!datos" class="estado" role="status">Cargando los datos…</div>
 
-  <MarcoTablero v-else titulo="Validaciones en TransMilenio" :hay-filtros="hayFiltros" @limpiar="limpiar">
+  <MarcoTablero v-else titulo="Validaciones en TransMilenio" :hay-filtros="hayFiltros" :libro="libro" :hay-datos="hayDatos" @limpiar="limpiar">
     <template #filtros>
       <Segmentador
         titulo="Estaciones que se comparan"

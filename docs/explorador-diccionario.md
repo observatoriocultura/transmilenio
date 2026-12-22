@@ -11,6 +11,10 @@ Archivos de `public/datos/explorador/`, que genera `scripts/validaciones/exporta
 - **Día de la semana:** 0 es lunes y 6 domingo; 7 es festivo, caiga el día que caiga. El tablero los junta en tipos de día (hábil, sábado, domingo o festivo) y las horas en franjas (`src/lib/segmentos.js`). Los festivos son los de Colombia según el paquete `holidays` y van en `meta.json`.
 - **Cubos con índices:** para que pesen poco, los cubos usan enteros. `e` es la fila de `estaciones.csv` (columna `i`); `m`, la posición del mes en `meta.meses`; `p`, la del perfil en `meta.perfiles`.
 
+## Descarga en Excel
+
+El botón «Descargar datos (Excel)» de las tres páginas arma el libro en el navegador (`src/lib/excel.js` y `src/lib/hojas.js`) solo con lo que pasa los filtros de la vista. La hoja `Filtros` dice con qué filtros se bajó y trae el enlace a la vista; las demás siguen las gráficas de cada página. En Resumen y Comparar, `Detalle` trae una fila por estación, mes, tipo de día, hora y perfil de tarjeta. Con «Día específico», el libro trae ese día por estación y por hora, y todos los días de su mes. En Encuesta 2025, `Respuestas` trae la pregunta escogida con sexo, edad y nivel socioeconómico.
+
 ## `estaciones.csv`
 
 Una fila por estación, ordenadas de más a menos validaciones en día hábil.

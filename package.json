@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "fflate": "^0.8.4",
     "highcharts": "^12.5.0",
     "maplibre-gl": "^6.22.0",
     "papaparse": "^5.5.3",

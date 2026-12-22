@@ -7,6 +7,7 @@ import MarcoTablero from '../components/MarcoTablero.vue'
 import Segmentador from '../components/Segmentador.vue'
 import { agregar, cargarExplorador, diasSeleccion } from '../lib/explorador.js'
 import { compacto, decimal, fecha, mesCorto, numero } from '../lib/datos.js'
+import { COL, FUENTE, filtrosPanel, hojaDetalle, hojaFiltros, nombreArchivo, periodo, porDia as promedio } from '../lib/hojas.js'
 import { FRANJAS, TIPOS_DIA, franjaDeHora, useSegmentos } from '../lib/segmentos.js'
 
 const { sel, filtros, poner, alternar, limpiar, hayFiltros, route } = useSegmentos()
@@ -143,13 +144,52 @@ function descargar() {
   a.click()
   URL.revokeObjectURL(a.href)
 }
+
+/** Datos de la vista para el Excel: solo lo que pasa todos los filtros, también en las gráficas que muestran el resto atenuado. */
+function libro() {
+  const d = datos.value
+  const f = filtros.value
+  const s = sel.value
+  const n = nDias.value
+  const entra = (e) => activo(s.e, e.i) && activo(s.troncal, e.troncal) && (!s.prio || e.priorizada === 1)
+  const estaciones = d.estaciones.filter((e) => entra(e) && ag.value.e[e.i] > 0).sort((a, b) => ag.value.e[b.i] - ag.value.e[a.i])
+  return {
+    nombre: nombreArchivo('resumen'),
+    hojas: [
+      hojaFiltros('Resumen', [...filtrosPanel(d, s), periodo(d.meta)], [
+        '«Validaciones por día» es el total de validaciones dividido entre los días que entran en los filtros de mes y tipo de día (columna «Días»).',
+        'Los festivos van con los domingos. La hora 8 va de 8:00 a 8:59.',
+        FUENTE,
+      ]),
+      {
+        nombre: 'Por estación',
+        columnas: [COL.codigo, COL.estacion, COL.troncal, COL.tipo, COL.priorizada, COL.validaciones, COL.dias, COL.porDia],
+        filas: estaciones.map((e) => [e.estacion_cod, e.nombre_corto, e.troncal, e.tipo, e.priorizada === 1 ? 'Sí' : 'No', ag.value.e[e.i], n, promedio(ag.value.e[e.i], n)]),
+      },
+      {
+        nombre: 'Por mes',
+        columnas: [COL.mes, COL.validaciones, COL.dias, COL.porDia],
+        filas: d.meta.meses.flatMap((m, mi) => {
+          const k = diasSeleccion(d, f, { m: mi })
+          return activo(f.m, mi) ? [[m, ag.value.m[mi], k, promedio(ag.value.m[mi], k)]] : []
+        }),
+      },
+      {
+        nombre: 'Por hora',
+        columnas: [COL.hora, COL.franja, COL.validaciones, COL.dias, COL.porDia],
+        filas: [...Array(24).keys()].filter((h) => activo(f.h, h)).map((h) => [h, franjaDeHora(h).nombre, ag.value.h[h], n, promedio(ag.value.h[h], n)]),
+      },
+      hojaDetalle(d, f, entra),
+    ],
+  }
+}
 </script>
 
 <template>
   <div v-if="error" class="estado estado--error" role="alert">No se pudieron cargar los datos: {{ error }}</div>
   <div v-else-if="!datos" class="estado" role="status">Cargando los datos…</div>
 
-  <MarcoTablero v-else titulo="Validaciones en TransMilenio" :hay-filtros="hayFiltros" @limpiar="limpiar">
+  <MarcoTablero v-else titulo="Validaciones en TransMilenio" :hay-filtros="hayFiltros" :libro="libro" @limpiar="limpiar">
     <template #filtros>
       <Segmentador titulo="Estación" :opciones="opEstaciones" :seleccion="sel.e" buscar @cambiar="(s) => poner('e', s)" />
       <Segmentador titulo="Troncal" :opciones="opTroncales" :seleccion="sel.troncal" @cambiar="(s) => poner('troncal', s)" />

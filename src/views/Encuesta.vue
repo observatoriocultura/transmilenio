@@ -8,6 +8,7 @@ import MarcoTablero from '../components/MarcoTablero.vue'
 import Segmentador from '../components/Segmentador.vue'
 import { cargarContextoEncuesta, cargarEncuesta, cargarExplorador } from '../lib/explorador.js'
 import { decimal, numero } from '../lib/datos.js'
+import { COL, hojaFiltros, nombreArchivo, uno } from '../lib/hojas.js'
 import { useSegmentos } from '../lib/segmentos.js'
 
 const { sel, poner, alternar, limpiar, route } = useSegmentos(['sexo', 'edad', 'nse'])
@@ -243,13 +244,62 @@ const tablaCtx = computed(() =>
 )
 const pct1 = (x) => (x == null || Number.isNaN(x) ? '—' : `${decimal(x, 1)} %`)
 
+/** Datos de la vista para el Excel: la pregunta escogida, con las personas y estaciones que pasan los filtros. */
+function libro() {
+  const v = pregunta.value
+  const h = horario.value
+  const enc = datos.value.meta.encuesta
+  const estacion = (i) => datos.value.estaciones[i]
+  const indicadorCol = { titulo: indicador.value.nombre, ancho: 34, formato: 'decimal' }
+  const pctCol = (titulo) => ({ titulo, ancho: 26, formato: 'decimal' })
+  return {
+    nombre: nombreArchivo('encuesta_2025'),
+    hojas: [
+      hojaFiltros('Encuesta 2025', [
+        ['Pregunta', v.etiqueta],
+        ['Indicador', indicador.value.nombre],
+        ['Estación', sel.value.e.size ? [...sel.value.e].map((i) => estacion(i).nombre_corto).join(', ') : 'Las 20 priorizadas'],
+        ...SOCIO.map((s) => [s.nombre, [...valoresSocio(s.q)].join(', ') || 'Todas las personas']),
+        ['Fechas de campo', enc.campo],
+        ['Total del indicador', uno(total.value.valor)],
+        ['Respuestas', total.value.n],
+      ], [
+        `Encuesta: ${enc.fuente}, sin ponderar. Con menos de ${MINIMO_N} respuestas, la cifra de una estación es poco estable.`,
+        `Validaciones: datos abiertos de TransMilenio, ${contexto.value.periodo_validaciones}. Perfiles de tarjeta: ${contexto.value.periodo_perfil}.`,
+        'La hoja «Por hora» no cambia con los filtros de personas, solo con los de estación.',
+        'La encuesta no se puede unir persona a persona con las validaciones.',
+      ]),
+      {
+        nombre: 'Por estación',
+        columnas: [
+          COL.codigo, COL.estacion, COL.troncal, indicadorCol, { titulo: 'Respuestas', ancho: 12, formato: 'entero' },
+          { titulo: 'Validaciones en un día hábil (2025)', ancho: 34, formato: 'entero' },
+          pctCol('% en hora pico'), pctCol('% en las horas de la encuesta'), pctCol('% tarjetas anónimas (2026)'), pctCol('% tarjetas con subsidio (2026)'),
+        ],
+        filas: tablaCtx.value
+          .filter((f) => activo(f.i))
+          .map((f) => [estacion(f.i).estacion_cod, f.nombre, estacion(f.i).troncal, uno(f.valor), f.n, f.val_dia, uno(f.pct_pico), uno(f.pct_jornadas), uno(f.pct_anonima), uno(f.pct_subsidio)]),
+      },
+      {
+        nombre: 'Por hora',
+        columnas: [COL.hora, pctCol('% de las encuestas'), pctCol('% de las validaciones')],
+        filas: HORAS.map((x) => [x, uno(h.enc[x]), uno(h.val[x])]),
+      },
+      {
+        nombre: 'Respuestas',
+        columnas: [COL.codigo, COL.estacion, ...SOCIO.map((s) => ({ titulo: s.nombre, ancho: 24 })), { titulo: v.etiqueta, ancho: 50 }],
+        filas: filas.value.filter((f) => activo(f.e)).map((f) => [estacion(f.e).estacion_cod, estacion(f.e).nombre_corto, ...SOCIO.map((s) => f[s.id]), f[v.id]]),
+      },
+    ],
+  }
+}
 </script>
 
 <template>
   <div v-if="error" class="estado estado--error" role="alert">No se pudieron cargar los datos: {{ error }}</div>
   <div v-else-if="!encuesta || !contexto" class="estado" role="status">Cargando los datos…</div>
 
-  <MarcoTablero v-else titulo="Validaciones en TransMilenio" :hay-filtros="hayFiltros" @limpiar="limpiar">
+  <MarcoTablero v-else titulo="Validaciones en TransMilenio" :hay-filtros="hayFiltros" :libro="libro" @limpiar="limpiar">
     <template #filtros>
       <Segmentador
         titulo="Pregunta"
